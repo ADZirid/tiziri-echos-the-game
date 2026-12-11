@@ -4,8 +4,12 @@ Mini-jeu 2D pixel art top-down (Unity 6000.6.4f1 — projet mis à niveau depuis
 
 LANCER LE JEU
 -------------
-1) Version exécutable (aucun Unity nécessaire) :
-   Builds\Windows\Tiziri.exe  (garder tout le dossier Builds\Windows ensemble)
+1) Build Windows de test (aucun Unity nécessaire) :
+   Builds\Windows-20261211\Tiziri.exe
+   Garder le dossier complet ensemble. L'archive distribuable est :
+   Builds\Tiziri-Windows-20261211.zip
+   Cette build est une préversion ; le parcours complet et la compatibilité
+   sur toutes les machines ne sont pas encore validés.
 
 2) Depuis Unity :
    Ouvrir le projet TiziriUnity dans Unity Hub, puis
@@ -41,12 +45,13 @@ Les réglages sont mémorisés d'une session à l'autre (indépendamment de la s
 SAUVEGARDE
 ----------
 Méditer près d'un marabout sauvegarde la partie (ou menu Échap > Options > Sauvegarder maintenant).
-Fichier : %USERPROFILE%\AppData\LocalLow\<entreprise>\Tiziri - Echos du Tamazgha\tiziri_save.json
+Fichier : %USERPROFILE%\AppData\LocalLow\Tamazgha Studio\Tiziri - Echos du Tamazgha\tiziri_save.json
 (menu Tiziri > Ouvrir le dossier des sauvegardes / Effacer la sauvegarde)
 
 PARCOURS
 --------
-Ksar de Tighremt n'Wass (village) -> 4 régions :
-  Agadir n'Yelli (grottes, Ifri, lampe) · oasis (Aïcha Qandicha, gasba)
-  Adrar (Atlas, Anzar, corde) · Tiniri (désert, Gurzil, tapis)
--> 4 reliques -> porte du nord -> citadelle -> Antée (boss final) -> fin.
+Le monde comprend 8 régions et 72 salles :
+  Tighremt n'Wass · Agadir n'Yelli · Targa n'Tziri · Adrar n'Udfel ·
+  Tiniri n'Tumlast · Ighrem n'Wakal · Corniche d'Alger · Ahaggar.
+Gardiens principaux : Ifri, Aïcha Qandicha, Anzar, Gurzil, Tanit corrompue,
+Ahilal et Antée (boss final).

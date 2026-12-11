@@ -6,10 +6,11 @@ Site vitrine **one-page**, bilingue **FR / EN**, pour le jeu vidéo
 > Stack : **HTML5 sémantique + CSS3 + JavaScript vanilla**, sans dépendance
 > externe (hors Google Fonts). Statique : aucun outil de build.
 
-**Principe du site : honnêteté totale.** Le jeu est en développement actif,
-il n'est pas téléchargeable : aucune plateforme, aucun lien de téléchargement,
-aucune fausse démo n'est affiché. Les images de la galerie sont de **vraies
-captures du jeu** ; les seules illustrations sont signalées comme telles.
+**Principe du site : honnêteté totale.** Le jeu est en développement actif.
+Une build de test Windows 64 bits est proposée dans `assets/downloads/` ; elle
+n'est pas la version finale et le parcours complet n'est pas encore validé.
+Les images de la galerie sont de **vraies captures du jeu** ; les seules
+illustrations sont signalées comme telles.
 
 ---
 
@@ -47,8 +48,10 @@ tiziri-site/
 │   ├── rgpd.html
 │   ├── about.html
 │   ├── gameplay.html
-│   └── telechargement.html  # « Bientôt disponible » (aucun faux lien)
+│   └── telechargement.html  # Build Windows de test + empreinte SHA-256
 ├── assets/
+│   ├── downloads/
+│   │   └── Tiziri-Windows-20261211.zip  # Build de test (Windows 64 bits)
 │   ├── screenshots/         # ★ VRAIES captures du jeu, WebP 800×450 (galerie)
 │   │   ├── titre.webp  village.webp  oasis.webp
 │   │   ├── desert.webp  estran.webp  cratere.webp
@@ -93,9 +96,13 @@ régénération des anciens placeholders. La one-page n'utilise que
 
 - Statut du projet : `data-i18n="status.badge"` (hero) et
   `data-i18n="dev.statusText"` (section Développement).
-- Si le jeu devient un jour téléchargeable : créer la section/le lien
-  **après** validation réelle du lien, puis retirer la phrase
-  « le jeu n'est pas encore téléchargeable ».
+- Le lien de téléchargement pointe vers
+  `assets/downloads/Tiziri-Windows-20261211.zip`, inclus dans ce dossier statique.
+- Cette archive est une préversion, pas une version finale. Vérifier son SHA-256
+  (`7EA51429A136703BEF32CBFAF9613010D937921785C4B3CD973AF75FCC6C9585`)
+  après toute copie ou régénération.
+- Une présence dans les fichiers du dépôt ne signifie pas que le site est en
+  ligne : la publication et la destination d'hébergement restent à configurer.
 
 ---
 
