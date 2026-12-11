@@ -65,19 +65,17 @@ Pour vérifier les liens locaux des pages HTML :
 node check-links.js
 ```
 
-## Déploiement sur Vercel
+## Publication gratuite sur GitHub Pages
 
-Le site est statique et ne nécessite pas de compilation. Configurer le projet
-Vercel avec :
+Le dépôt public utilise une action GitHub Pages définie dans
+`.github/workflows/deploy-pages.yml`. À chaque mise à jour de `master`, elle
+publie le contenu de `tiziri-site/` sans compilation. GitHub Pages est configuré
+pour utiliser **GitHub Actions**. Après une exécution réussie, le site de projet est accessible à
+`https://adzirid.github.io/tiziri-echos-the-game/`.
 
-- **Root Directory** : `tiziri-site`
-- **Framework Preset** : `Other`
-- **Build Command** : aucune
-- **Output Directory** : `.`
-
-Il n’y a pas de `vercel.json` ni de configuration de déploiement versionnée
-dans ce dossier. Ces réglages décrivent la configuration à choisir dans
-Vercel ; ils ne prouvent pas qu’un déploiement ou un domaine est déjà actif.
+La préversion Windows se trouve dans `assets/downloads/` et son bouton de
+téléchargement sert directement l’archive depuis le site publié. Le dépôt
+contient également le projet Unity dans `thiziri/TiziriUnity/`.
 
 ## Langues, thème et accessibilité
 
@@ -167,9 +165,9 @@ illustrative. Pour la remplacer, déposer une nouvelle capture dans
 - Les pages « À propos » et « Gameplay » ont été limitées aux informations de
   projet vérifiables ici ; les noms, chiffres, partenaires et fonctionnalités
   non confirmés ne doivent pas être réintroduits sans validation.
-- Aucun domaine de production n’est configuré dans les métadonnées. `robots.txt`
-  ne déclare pas de sitemap et `sitemap.xml` reste vide jusqu’à confirmation du
-  domaine canonique.
+- L’URL publique GitHub Pages est `https://adzirid.github.io/tiziri-echos-the-game/`.
+  `robots.txt` et `sitemap.xml` utilisent cette URL ; aucun domaine personnalisé
+  n’est configuré.
 - Aucune coordonnée directe ni aucun formulaire de contact n’est configuré ;
   la section Contact conserve seulement le lien vers le dépôt GitHub public du
   jeu. Le site ne propose pas de formulaire opérationnel de newsletter ou de
@@ -179,13 +177,13 @@ illustrative. Pour la remplacer, déposer une nouvelle capture dans
   coordonnées, l’hébergeur, les traitements réels et les modalités de contact
   restent à confirmer avant production. Les services tiers chargés par les pages
   doivent aussi être évalués.
-- Aucun déploiement de production ni domaine actif n’est confirmé par les
-  fichiers du dépôt. La configuration Vercel n’est pas versionnée ; vérifier
-  le tableau de bord du compte avant toute publication.
+- Le premier déploiement doit réussir avant que le site soit publiquement
+  accessible. Aucun domaine personnalisé n’est requis.
 
-Avant un déploiement, fournir et vérifier le domaine et les coordonnées réels,
-finaliser les documents légaux selon l’activité et la juridiction applicables,
-et confirmer l’hébergeur et les services tiers. Vérifier ensuite les traductions,
+Les coordonnées de contact et formulaires restent absents tant qu’ils ne sont
+pas fournis et opérationnels. Les documents légaux sont provisoires et ne doivent
+pas être présentés comme définitifs. Vérifier les traitements réels, l’hébergeur
+et les services tiers avant de les finaliser. Vérifier ensuite les traductions,
 les liens locaux et le rendu sur plusieurs tailles d’écran (les styles prévoient
 notamment des seuils autour de 400, 767, 1023 et 1440 px). Tester aussi la
 navigation clavier et le réglage de réduction des animations ; ne pas annoncer

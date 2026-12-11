@@ -1,4 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Add canonical URLs after the production domain is confirmed. -->
+  <url>
+    <loc>https://adzirid.github.io/tiziri-echos-the-game/</loc>
+  </url>
+  <url>
+    <loc>https://adzirid.github.io/tiziri-echos-the-game/pages/about.html</loc>
+  </url>
+  <url>
+    <loc>https://adzirid.github.io/tiziri-echos-the-game/pages/gameplay.html</loc>
+  </url>
+  <url>
+    <loc>https://adzirid.github.io/tiziri-echos-the-game/pages/telechargement.html</loc>
+  </url>
 </urlset>

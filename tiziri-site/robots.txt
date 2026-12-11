@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-# Add a Sitemap directive after confirming the production domain.
+Sitemap: https://adzirid.github.io/tiziri-echos-the-game/sitemap.xml
