@@ -1,0 +1,35 @@
+Génère les descriptions musicales détaillées pour chaque biome du jeu, prêtes à être utilisées comme prompts pour Suno v4.
+
+5 MORCEAUX :
+
+1. TIGHREMt N'WASS (village) :
+   Style : folk amazigh paisible
+   Instruments : guembri doux, gasba, petit bendir
+   Ambiance : chaleureuse, accueillante, vie quotidienne au ksar
+   Tempo : 80 BPM
+
+2. AGADIR N'YELLI (grottes) :
+   Style : musique souterraine mystérieuse
+   Instruments : guembri en drone, échos de gasba, percussions lointaines
+   Ambiance : oppressante, ancienne, secrète
+   Tempo : 70 BPM
+
+3. TARGA N'TZIRI (oasis) :
+   Style : musique andaluso-maghrébine enchantée
+   Instruments : oud, qanun, violon, darbouka
+   Ambiance : magique, luxuriante, sereine
+   Tempo : 95 BPM
+
+4. ADRAR N'UDFEL (Atlas) :
+   Style : chant de montagne berbère
+   Instruments : gasba solo, bendir, chants polyphoniques
+   Ambiance : froide, sacrée, vertigineuse
+   Tempo : 75 BPM
+
+5. TINIRI N'TUMLAST (désert) :
+   Style : desert blues touareg (inspiration Tinariwen)
+   Instruments : guitare électrique avec reverb, guembri, percussions
+   Ambiance : vaste, mélancolique, hypnotique
+   Tempo : 100 BPM
+
+Pour chaque morceau, donne : titre en tamazight + traduction, description du prompt Suno, structure détaillée.

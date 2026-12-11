@@ -1,0 +1,1306 @@
+{
+ "dialogues": [
+  {
+   "id": "village_arrival",
+   "speaker": "",
+   "lines": [
+    "*Tighremt n'Wass* (le Ksar du Jour) s'éveille sous un soleil blanc.",
+    "Depuis des lunes, l'eau manque. Les villageois parlent bas.",
+    "Thamin, l'*amghar* (l'ancien), t'attend sur la place."
+   ],
+   "portrait": ""
+  },
+  {
+   "id": "thamin_intro",
+   "speaker": "thamin",
+   "lines": [
+    "*Azul* (bonjour), Tiziri. Approche, mon enfant.",
+    "Tu portes le nom du clair de lune. Ce n'est pas un hasard.",
+    "L'*aguerssif* (source sacrée) se meurt. Le village a soif.",
+    "Les Jnoun, nos anciens protecteurs, sont devenus hostiles.",
+    "Un voile d'oubli les a corrompus. Ils ne nous reconnaissent plus.",
+    "Toi seule, gardienne, peux retrouver les quatre reliques.",
+    "Va voir Massin, l'*aḥeddad* (le forgeron). Il t'attend."
+   ],
+   "actions": [
+    "flag:met_thamin",
+    "quest:start:aguerssif",
+    "quest:start:flissa"
+   ]
+  },
+  {
+   "id": "thamin_aguerssif",
+   "speaker": "thamin",
+   "lines": [
+    "Jadis, l'*aguerssif* chantait nuit et jour.",
+    "Anzar, le dieu de la pluie, la remplissait de ses larmes.",
+    "Gurzil gardait nos guerriers, Tanit nos récoltes, Ifri nos grottes.",
+    "Aujourd'hui, la source se tait. Comme si le ciel nous oubliait."
+   ]
+  },
+  {
+   "id": "thamin_jnoun",
+   "speaker": "thamin",
+   "lines": [
+    "Les Jnoun ne sont pas mauvais, Tiziri. Ils ont oublié.",
+    "Quand tu en vaincras un, tu le libéreras du voile.",
+    "Frappe sans haine. Ce sont nos anciens alliés."
+   ]
+  },
+  {
+   "id": "thamin_flissa",
+   "speaker": "thamin",
+   "lines": [
+    "La flissa de Massin brille à ta ceinture. Bien.",
+    "À l'est, la porte du ksar mène à *Agadir n'Yelli*.",
+    "Le dieu des cavernes, Ifri, y garde la première relique.",
+    "Médite près des marabouts : les esprits se souviendront de toi."
+   ],
+   "actions": [
+    "flag:thamin_after_flissa"
+   ]
+  },
+  {
+   "id": "thamin_progress",
+   "speaker": "thamin",
+   "lines": [
+    "Chaque relique réveille un peu la source. Je l'entends.",
+    "Continue, Tiziri. Le Tamazgha tout entier t'attend."
+   ]
+  },
+  {
+   "id": "thamin_citadel",
+   "speaker": "thamin",
+   "lines": [
+    "Les quatre reliques ! Les signes de la porte du nord brillent.",
+    "Au-delà dort Antée, fils de la Terre. C'est lui qui tisse le voile.",
+    "Il se relève chaque fois qu'il touche le sol.",
+    "Souviens-toi du vent, mon enfant. Le vent soulève même les géants."
+   ]
+  },
+  {
+   "id": "thamin_adieu",
+   "speaker": "thamin",
+   "lines": [
+    "Pars, Tiziri. Que la lune guide tes pas.",
+    "Et reviens-nous. Le ksar a besoin de sa gardienne."
+   ]
+  },
+  {
+   "id": "yemna_accueil",
+   "speaker": "yemna",
+   "lines": [
+    "Tiziri ! Entre, entre. Tu as l'air fatiguée.",
+    "La chaleur est lourde, et l'eau si rare...",
+    "Je soigne qui je peux avec mes herbes."
+   ],
+   "actions": [
+    "flag:met_yemna"
+   ],
+   "next": "yemna_the"
+  },
+  {
+   "id": "yemna_the",
+   "speaker": "yemna",
+   "lines": [
+    "Tiens, bois ce thé à la menthe. C'est le dernier que j'ai pu faire.",
+    "Garde-le pour la route. Il te redonnera des forces."
+   ],
+   "actions": [
+    "give:the_menthe:2",
+    "flag:got_the"
+   ]
+  },
+  {
+   "id": "yemna_herbes",
+   "speaker": "yemna",
+   "lines": [
+    "Le romarin calme la fièvre, l'argan guérit les plaies.",
+    "Les figues de Barbarie chassent les poisons.",
+    "Veux-tu quelques remèdes pour ton voyage ?"
+   ],
+   "choices": [
+    "Voir les remèdes|shop:yemna",
+    "Non merci|"
+   ]
+  },
+  {
+   "id": "yemna_tatouages",
+   "speaker": "yemna",
+   "lines": [
+    "Tes tatouages ont pâli, Tiziri. Laisse-moi voir.",
+    "La ligne du menton, c'est la protection de ta grand-mère.",
+    "Le signe du front, c'est la lune. Ils te gardent.",
+    "Nos mères les portaient pour se souvenir. Ne l'oublie pas."
+   ]
+  },
+  {
+   "id": "yemna_atlas",
+   "speaker": "yemna",
+   "lines": [
+    "Tu reviens de l'*agadir* avec la Pierre d'Ifri ! Je le savais.",
+    "Plus loin, il te faudra franchir les cimes de l'Atlas.",
+    "Le froid y tue plus sûrement qu'un Jinn.",
+    "Prends ce burnous et cette tenue tissés par les femmes du ksar."
+   ],
+   "actions": [
+    "outfit:atlas",
+    "give:burnous",
+    "flag:has_outfit_atlas"
+   ]
+  },
+  {
+   "id": "massin_attente",
+   "speaker": "massin",
+   "lines": [
+    "Thamin te cherche, Tiziri. Va le voir d'abord.",
+    "Moi, j'ai du métal à battre."
+   ]
+  },
+  {
+   "id": "massin_flissa",
+   "speaker": "massin",
+   "lines": [
+    "Ah, la gardienne ! J'ai travaillé toute la nuit.",
+    "Voici ta flissa. Lame longue, poignée de laiton.",
+    "Elle a été trempée dans la dernière eau de l'*aguerssif*.",
+    "Tiziri dégaine la flissa !",
+    "Frappe avec J ou Espace. Roule avec K quand ça chauffe."
+   ],
+   "actions": [
+    "give:flissa",
+    "quest:done:flissa",
+    "flag:got_flissa",
+    "sfx:flissa_draw"
+   ]
+  },
+  {
+   "id": "massin_armes",
+   "speaker": "massin",
+   "lines": [
+    "Chaque arme du Maghreb a son âme, tu sais.",
+    "La flissa des Kabyles, longue et fière.",
+    "La koumiya, poignard courbe porté à la ceinture.",
+    "Et le tabarzin, petite hache qui renverse les géants."
+   ]
+  },
+  {
+   "id": "massin_takouba",
+   "speaker": "massin",
+   "lines": [
+    "La takouba des Touaregs est droite comme l'horizon.",
+    "La nimcha du Rif est courbe, rapide comme un faucon.",
+    "Rapporte-moi du fer, du cuir, de l'argent...",
+    "et je te forgerai ce que tu voudras."
+   ]
+  },
+  {
+   "id": "massin_forge",
+   "speaker": "massin",
+   "lines": [
+    "Alors, gardienne, on forge ?"
+   ],
+   "choices": [
+    "Ouvrir la forge|forge",
+    "Plus tard|"
+   ]
+  },
+  {
+   "id": "tafsut_bonjour",
+   "speaker": "tafsut",
+   "lines": [
+    "Tiziri ! Tiziri ! Tu joues avec moi ?",
+    "J'ai fait des tresses avec des perles, comme toi !"
+   ]
+  },
+  {
+   "id": "tafsut_caillou",
+   "speaker": "tafsut",
+   "lines": [
+    "Attends ! J'ai un cadeau pour toi.",
+    "C'est un caillou porte-bonheur. J'ai peint un losange dessus.",
+    "Comme ça, tu reviendras. Promis ?"
+   ],
+   "actions": [
+    "give:caillou",
+    "quest:start:caillou",
+    "quest:done:caillou"
+   ]
+  },
+  {
+   "id": "tafsut_depart",
+   "speaker": "tafsut",
+   "lines": [
+    "Tu pars vraiment ? Tout le monde dit que c'est dangereux...",
+    "Garde bien mon caillou. Et reviens vite.",
+    "Je garderai la maison, moi. Je suis grande maintenant."
+   ]
+  },
+  {
+   "id": "tafsut_jeu",
+   "speaker": "tafsut",
+   "lines": [
+    "Quand l'eau reviendra, on ira se baigner à la source !",
+    "Tu me raconteras les Jnoun ?"
+   ]
+  },
+  {
+   "id": "merchant_bonjour",
+   "speaker": "merchant",
+   "lines": [
+    "*Azul*, gardienne ! Mon âne et moi arrivons de Figuig.",
+    "Thé, dattes, couscous, cuir... J'ai tout ce qu'il te faut."
+   ],
+   "next": "merchant_monnaie"
+  },
+  {
+   "id": "merchant_monnaie",
+   "speaker": "merchant",
+   "lines": [
+    "Ici, on paie en dirhams d'argent.",
+    "Un dinar d'or vaut dix dirhams. Les Jnoun en laissent parfois.",
+    "Les ressources, je te les rachète à moitié prix."
+   ]
+  },
+  {
+   "id": "merchant_shop",
+   "speaker": "merchant",
+   "lines": [
+    "Alors, qu'est-ce qui te ferait plaisir ?"
+   ],
+   "choices": [
+    "Acheter / vendre|shop:merchant",
+    "Parler de la monnaie|talk:merchant_monnaie",
+    "Au revoir|"
+   ]
+  },
+  {
+   "id": "v1_a",
+   "speaker": "villager1",
+   "lines": [
+    "Mon olivier perd ses feuilles. Même la terre a soif.",
+    "On dit que la gardienne va partir. C'est vrai ?"
+   ]
+  },
+  {
+   "id": "v1_b",
+   "speaker": "villager1",
+   "lines": [
+    "Le soir, sur la terrasse, on entend les Jnoun pleurer.",
+    "Avant, ils chantaient avec nous."
+   ]
+  },
+  {
+   "id": "v2_a",
+   "speaker": "villager2",
+   "lines": [
+    "Je tisse un tapis pour la fête de la source.",
+    "Des losanges pour la protection, des chevrons pour l'eau."
+   ]
+  },
+  {
+   "id": "v2_b",
+   "speaker": "villager2",
+   "lines": [
+    "Quand l'*aguerssif* chantera de nouveau, on dansera l'*ahidous* !"
+   ]
+  },
+  {
+   "id": "v3_a",
+   "speaker": "villager3",
+   "lines": [
+    "Je suis Amazigh. Ça veut dire « homme libre » !",
+    "Plus tard, je serai gardien comme toi."
+   ]
+  },
+  {
+   "id": "v3_b",
+   "speaker": "villager3",
+   "lines": [
+    "Massin m'a laissé tenir le soufflet de la forge !"
+   ]
+  },
+  {
+   "id": "berger_village",
+   "speaker": "berger_village",
+   "lines": [
+    "Je suis Amellal, berger du grand désert.",
+    "Je repars vers *Tiniri n'Tumlast* avec mon troupeau.",
+    "Si tes pas t'y mènent, cherche-moi à l'entrée des dunes."
+   ]
+  },
+  {
+   "id": "berger_desert",
+   "speaker": "berger",
+   "lines": [
+    "La gardienne ! Les dunes t'ont menée jusqu'à moi.",
+    "Le sable de la Fiancée aveugle ceux qui ne se couvrent pas.",
+    "Prends ce *tagelmust* et ces voiles. Et cette lance de berger.",
+    "On l'appelle *tazrut*. Elle garde les troupeaux... et les gardiennes."
+   ],
+   "actions": [
+    "outfit:desert",
+    "give:lance",
+    "flag:has_outfit_desert"
+   ]
+  },
+  {
+   "id": "berger_conseil",
+   "speaker": "berger",
+   "lines": [
+    "Le temple des sables cache un tapis qui vole.",
+    "Avec lui, les gouffres ne t'arrêteront plus."
+   ]
+  },
+  {
+   "id": "dev_bonjour",
+   "speaker": "devineresse",
+   "lines": [
+    "Je ne vois plus avec mes yeux, Tiziri. Mais je vois.",
+    "Je vois quatre lumières dispersées dans le Tamazgha.",
+    "Reviens me voir quand la première brillera dans ta main."
+   ],
+   "actions": [
+    "flag:met_dev"
+   ]
+  },
+  {
+   "id": "dev_osselets",
+   "speaker": "devineresse",
+   "lines": [
+    "La Pierre d'Ifri... Je sens sa chaleur d'ici.",
+    "Prends mes osselets. Les *ijawdiyan* révèlent ce qui se cache.",
+    "Jette-les près d'un mur fissuré : il te dira son secret."
+   ],
+   "actions": [
+    "give:osselets"
+   ]
+  },
+  {
+   "id": "dev_ceremonie",
+   "speaker": "devineresse",
+   "lines": [
+    "Les quatre lumières sont réunies. Le moment est venu.",
+    "Revêts la robe des mariées de nos ancêtres, le collier *tikhersaline*.",
+    "On ne combat pas la Terre en simple voyageuse.",
+    "On l'affronte en gardienne, parée comme pour une fête."
+   ],
+   "actions": [
+    "outfit:ceremony",
+    "flag:has_outfit_ceremony",
+    "maxhp:1"
+   ]
+  },
+  {
+   "id": "dev_indice1",
+   "speaker": "devineresse",
+   "lines": [
+    "Va à l'est, dans les grottes de l'*agadir*. Le feu t'y attend."
+   ]
+  },
+  {
+   "id": "dev_indice2",
+   "speaker": "devineresse",
+   "lines": [
+    "L'oasis du clair de lune... Méfie-toi d'une beauté aux pieds étranges."
+   ]
+  },
+  {
+   "id": "dev_indice3",
+   "speaker": "devineresse",
+   "lines": [
+    "Sur les cimes, le dieu de la pluie s'est figé de colère."
+   ]
+  },
+  {
+   "id": "dev_indice4",
+   "speaker": "devineresse",
+   "lines": [
+    "Dans le désert, un taureau d'or attend son adversaire."
+   ]
+  },
+  {
+   "id": "dev_indice5",
+   "speaker": "devineresse",
+   "lines": [
+    "Au nord du ksar, la citadelle de la Terre. Le vent, Tiziri. Le vent."
+   ]
+  },
+  {
+   "id": "marabout_rest",
+   "speaker": "",
+   "lines": [
+    "Tiziri médite près du marabout.",
+    "Une paix ancienne l'enveloppe. Ses blessures se referment."
+   ],
+   "choices": [
+    "Sauvegarder la progression|save",
+    "Arbre de capacités|skills",
+    "Repartir|"
+   ],
+   "portrait": ""
+  },
+  {
+   "id": "ifru_caves",
+   "speaker": "ifru_caves",
+   "lines": [
+    "Je suis l'*ifru* de ce foyer. Je garde le feu des ancêtres.",
+    "Les gardiens comme moi protègent les trésors des foyers.",
+    "Va, gardienne. Le chemin est encore long."
+   ],
+   "actions": [
+    "give:argan:2",
+    "give:fer:1",
+    "flag:ifru_caves_done",
+    "heal"
+   ]
+  },
+  {
+   "id": "ifru_oasis",
+   "speaker": "ifru_oasis",
+   "lines": [
+    "L'eau de cette oasis m'a vu naître. Prends ce cadeau.",
+    "Les gardiens comme moi protègent les trésors des foyers.",
+    "Va, gardienne. Le chemin est encore long."
+   ],
+   "actions": [
+    "give:khomsa",
+    "flag:ifru_oasis_done",
+    "heal"
+   ]
+  },
+  {
+   "id": "ifru_atlas",
+   "speaker": "ifru_atlas",
+   "lines": [
+    "Brrr... Même un *ifru* a froid ici ! Tiens, réchauffe-toi.",
+    "Les gardiens comme moi protègent les trésors des foyers.",
+    "Va, gardienne. Le chemin est encore long."
+   ],
+   "actions": [
+    "give:couscous:2",
+    "give:cedre:2",
+    "flag:ifru_atlas_done",
+    "heal"
+   ]
+  },
+  {
+   "id": "ifru_desert",
+   "speaker": "ifru_desert",
+   "lines": [
+    "Le sable entre partout, même dans ma lampe !",
+    "Les gardiens comme moi protègent les trésors des foyers.",
+    "Va, gardienne. Le chemin est encore long."
+   ],
+   "actions": [
+    "give:tarsga",
+    "flag:ifru_desert_done",
+    "heal"
+   ]
+  },
+  {
+   "id": "ifru_citadel",
+   "speaker": "ifru_citadel",
+   "lines": [
+    "Tu es arrivée jusqu'ici ! Les ancêtres t'offrent ceci.",
+    "Les gardiens comme moi protègent les trésors des foyers.",
+    "Va, gardienne. Le chemin est encore long."
+   ],
+   "actions": [
+    "give:eau_aguerssif:2",
+    "give:miel:1",
+    "flag:ifru_citadel_done",
+    "heal"
+   ]
+  },
+  {
+   "id": "ifru_generic",
+   "speaker": "",
+   "lines": [
+    "L'*ifru* sourit et remonte la mèche de sa lampe.",
+    "Ta fatigue s'envole."
+   ],
+   "actions": [
+    "heal"
+   ],
+   "portrait": "ifru"
+  },
+  {
+   "id": "captive1_rescue",
+   "speaker": "captive1",
+   "lines": [
+    "Gardienne ! Tu es venue jusqu'ici ?",
+    "Les Jnoun de feu m'ont enfermé ici avec mes jarres...",
+    "Le voile se déchire... Je me souviens de mon nom !",
+    "Tiens, un bouclier de terre cuite. Je l'ai fait moi-même."
+   ],
+   "actions": [
+    "give:pise",
+    "flag:rescued_captive1",
+    "baraka:1",
+    "quest:start:captifs"
+   ]
+  },
+  {
+   "id": "captive1_merci",
+   "speaker": "captive1",
+   "lines": [
+    "*Tanemmirt* (merci), gardienne. Je rentre chez moi."
+   ]
+  },
+  {
+   "id": "captive2_rescue",
+   "speaker": "captive2",
+   "lines": [
+    "Gardienne ! Tu es venue jusqu'ici ?",
+    "Je soignais les grenadiers de l'oasis quand le voile est tombé.",
+    "Le voile se déchire... Je me souviens de mon nom !",
+    "Prends ces figues et ce miel. Ils viennent de mon jardin."
+   ],
+   "actions": [
+    "give:figues:3",
+    "give:miel:1",
+    "flag:rescued_captive2",
+    "baraka:1",
+    "quest:start:captifs"
+   ]
+  },
+  {
+   "id": "captive2_merci",
+   "speaker": "captive2",
+   "lines": [
+    "*Tanemmirt* (merci), gardienne. Je rentre chez moi."
+   ]
+  },
+  {
+   "id": "captive3_rescue",
+   "speaker": "captive3",
+   "lines": [
+    "Gardienne ! Tu es venue jusqu'ici ?",
+    "Je gardais mes chèvres près des cairns. Puis l'orage m'a pris.",
+    "Le voile se déchire... Je me souviens de mon nom !",
+    "Cette arme kabyle était à mon père. Elle tire loin."
+   ],
+   "actions": [
+    "give:djaffa",
+    "flag:rescued_captive3",
+    "baraka:1",
+    "quest:start:captifs"
+   ]
+  },
+  {
+   "id": "captive3_merci",
+   "speaker": "captive3",
+   "lines": [
+    "*Tanemmirt* (merci), gardienne. Je rentre chez moi."
+   ]
+  },
+  {
+   "id": "captive4_rescue",
+   "speaker": "captive4",
+   "lines": [
+    "Gardienne ! Tu es venue jusqu'ici ?",
+    "Ma caravane s'est perdue dans la tempête. Les brigands m'ont laissé ici.",
+    "Le voile se déchire... Je me souviens de mon nom !",
+    "Prends ces dinars. Ils ne servent à rien à un homme mort."
+   ],
+   "actions": [
+    "money:120",
+    "give:sel:2",
+    "flag:rescued_captive4",
+    "baraka:1",
+    "quest:start:captifs"
+   ]
+  },
+  {
+   "id": "captive4_merci",
+   "speaker": "captive4",
+   "lines": [
+    "*Tanemmirt* (merci), gardienne. Je rentre chez moi."
+   ]
+  },
+  {
+   "id": "captive5_rescue",
+   "speaker": "captive5",
+   "lines": [
+    "Gardienne ! Tu es venue jusqu'ici ?",
+    "Antée m'a enfermée pour que personne ne se souvienne de Tanit.",
+    "Le voile se déchire... Je me souviens de mon nom !",
+    "Prends le souffle de la déesse. Il te gardera en vie."
+   ],
+   "actions": [
+    "maxhp:1",
+    "give:eau_aguerssif:2",
+    "flag:rescued_captive5",
+    "baraka:1",
+    "quest:start:captifs"
+   ]
+  },
+  {
+   "id": "captive5_merci",
+   "speaker": "captive5",
+   "lines": [
+    "*Tanemmirt* (merci), gardienne. Je rentre chez moi."
+   ]
+  },
+  {
+   "id": "dz_arrivee",
+   "speaker": "",
+   "lines": [
+    "L'air sent le sel et le jasmin. Les ruelles blanches de la Casbah descendent en escaliers vers la mer.",
+    "Au loin, une mandole égrène un air de *chaâbi*. Mais sous la musique, quelque chose gronde dans les grottes."
+   ],
+   "actions": [
+    "quest:start:echo_tanit"
+   ]
+  },
+  {
+   "id": "chaabi_1",
+   "speaker": "chaabi",
+   "lines": [
+    "Ah, une voyageuse ! Assieds-toi, l'air de la mer ne coûte rien.",
+    "Ma mandole, je l'ai depuis quarante ans. Ces temps-ci, elle se désaccorde toute seule, la nuit.",
+    "Les pêcheurs disent qu'une femme chante sous les falaises, d'une voix si triste que les cordes en pleurent.",
+    "Autrefois, à Carthage et sur toute cette côte, on honorait *Tanit*, la dame de la lune et des sources.",
+    "Si c'est elle qui pleure, gardienne... il faudra lui rendre la paix."
+   ]
+  },
+  {
+   "id": "chaabi_2",
+   "speaker": "chaabi",
+   "lines": [
+    "Le *chaâbi*, c'est la mémoire de la ville : on y chante l'exil, la mer et ceux qu'on attend.",
+    "Descends par les ruines, puis longe les falaises. Les grottes s'ouvrent au pied de la craie."
+   ]
+  },
+  {
+   "id": "chaabi_merci",
+   "speaker": "chaabi",
+   "lines": [
+    "La mer s'est calmée, et ma mandole a retrouvé sa voix. Écoute !",
+    "Merci, gardienne. Ce soir, toute la Casbah chantera pour toi."
+   ]
+  },
+  {
+   "id": "pecheuse_1",
+   "speaker": "pecheuse",
+   "lines": [
+    "Ne descends pas dans les grottes sans surveiller la marée ! L'eau monte d'un coup et ne prévient pas.",
+    "Regarde le sable mouillé, l'*estran* : quand la mer se retire, on y passe. Quand elle revient, sors-en vite.",
+    "Et les marins noyés se relèvent tant que la marée est haute. Attends qu'elle baisse pour en finir avec eux."
+   ]
+  },
+  {
+   "id": "pecheuse_2",
+   "speaker": "pecheuse",
+   "lines": [
+    "Les crabes ont une carapace très dure devant. Frappe-les de côté, ou juste après leur coup de pince.",
+    "Les sirènes plongent quand on approche. Frappe-les quand elles sortent la tête pour chanter."
+   ]
+  },
+  {
+   "id": "ah_arrivee",
+   "speaker": "",
+   "lines": [
+    "Le sable devient rouge, puis noir. Devant toi se dressent les monts de basalte de l'*Ahaggar*.",
+    "Au pied des orgues de pierre, un campement veille autour d'un feu."
+   ],
+   "actions": [
+    "quest:start:echo_lune"
+   ]
+  },
+  {
+   "id": "amghar_1",
+   "speaker": "amghar_ehen",
+   "lines": [
+    "Sois la bienvenue sous nos tentes, voyageuse. Ici, on offre d'abord le thé, en trois verres.",
+    "Depuis plusieurs lunes, la nuit est devenue trop noire. Même les étoiles semblent s'éteindre.",
+    "Nos grands-mères disaient que la lune, *ayur*, verse la fraîcheur et la rosée sur le désert.",
+    "Aujourd'hui, une ombre boit sa lumière au fond du cratère. Nous l'appelons *Ahilal*.",
+    "Ta lampe sera ta meilleure arme. Là où elle éclaire, l'ombre se fendille."
+   ]
+  },
+  {
+   "id": "amghar_2",
+   "speaker": "amghar_ehen",
+   "lines": [
+    "La nuit, ne t'éloigne pas du feu sans ta lampe.",
+    "Les *Kel Essuf*, les gens de la solitude, rôdent dans les lieux vides. Le jour, ils se cachent ; la lumière les blesse."
+   ]
+  },
+  {
+   "id": "amghar_merci",
+   "speaker": "amghar_ehen",
+   "lines": [
+    "Regarde le ciel : la lune est revenue, et avec elle les étoiles qui guident les caravanes.",
+    "Notre tente sera toujours la tienne, gardienne."
+   ]
+  },
+  {
+   "id": "imzad_1",
+   "speaker": "imzad",
+   "lines": [
+    "Chut... écoute. L'*imzad* n'a qu'une seule corde, mais elle sait tout dire.",
+    "Chez nous, ce sont les femmes qui en jouent, le soir, pour donner du courage et garder la mémoire des anciens.",
+    "Depuis que la lune noircit, ma corde ne chante plus juste. Rends-nous la lumière, et je jouerai pour toi."
+   ]
+  },
+  {
+   "id": "imzad_merci",
+   "speaker": "imzad",
+   "lines": [
+    "La lune est revenue. Écoute : ma corde chante de nouveau.",
+    "Cette mélodie est pour toi, Tiziri. On la jouera longtemps sous les tentes."
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "thamin",
+   "name": "Thamin",
+   "voice": "old",
+   "sheet": "npc_thamin",
+   "portrait": "thamin",
+   "talk": [
+    {
+     "if": "!met_thamin",
+     "d": "thamin_intro"
+    },
+    {
+     "if": "!has:flissa,!seen_thamin_aguerssif",
+     "d": "thamin_aguerssif"
+    },
+    {
+     "if": "!has:flissa",
+     "d": "thamin_jnoun"
+    },
+    {
+     "if": "has:flissa,!thamin_after_flissa",
+     "d": "thamin_flissa"
+    },
+    {
+     "if": "relics>=4",
+     "d": "thamin_citadel"
+    },
+    {
+     "if": "has:pierre_ifri",
+     "d": "thamin_progress"
+    },
+    {
+     "if": "",
+     "d": "thamin_adieu"
+    }
+   ]
+  },
+  {
+   "id": "yemna",
+   "name": "Yemna",
+   "voice": "soft",
+   "sheet": "npc_yemna",
+   "portrait": "yemna",
+   "talk": [
+    {
+     "if": "!met_yemna",
+     "d": "yemna_accueil"
+    },
+    {
+     "if": "!got_the",
+     "d": "yemna_the"
+    },
+    {
+     "if": "has:pierre_ifri,!has_outfit_atlas",
+     "d": "yemna_atlas"
+    },
+    {
+     "if": "!seen_yemna_tatouages",
+     "d": "yemna_tatouages"
+    },
+    {
+     "if": "",
+     "d": "yemna_herbes"
+    }
+   ]
+  },
+  {
+   "id": "massin",
+   "name": "Massin",
+   "voice": "young",
+   "sheet": "npc_massin",
+   "portrait": "massin",
+   "talk": [
+    {
+     "if": "!met_thamin",
+     "d": "massin_attente"
+    },
+    {
+     "if": "!has:flissa",
+     "d": "massin_flissa"
+    },
+    {
+     "if": "!seen_massin_armes",
+     "d": "massin_armes"
+    },
+    {
+     "if": "!seen_massin_takouba",
+     "d": "massin_takouba"
+    },
+    {
+     "if": "",
+     "d": "massin_forge"
+    }
+   ]
+  },
+  {
+   "id": "tafsut",
+   "name": "Tafsut",
+   "voice": "child",
+   "sheet": "npc_tafsut",
+   "portrait": "tafsut",
+   "talk": [
+    {
+     "if": "!seen_tafsut_bonjour",
+     "d": "tafsut_bonjour"
+    },
+    {
+     "if": "!has:caillou",
+     "d": "tafsut_caillou"
+    },
+    {
+     "if": "has:flissa,!seen_tafsut_depart",
+     "d": "tafsut_depart"
+    },
+    {
+     "if": "",
+     "d": "tafsut_jeu"
+    }
+   ]
+  },
+  {
+   "id": "merchant",
+   "name": "L'azarif",
+   "voice": "mid",
+   "sheet": "npc_merchant",
+   "portrait": "merchant",
+   "talk": [
+    {
+     "if": "!seen_merchant_bonjour",
+     "d": "merchant_bonjour"
+    },
+    {
+     "if": "",
+     "d": "merchant_shop"
+    }
+   ]
+  },
+  {
+   "id": "villager1",
+   "name": "Idir",
+   "voice": "mid",
+   "sheet": "npc_villager1",
+   "portrait": "villager1",
+   "talk": [
+    {
+     "if": "!seen_v1_a",
+     "d": "v1_a"
+    },
+    {
+     "if": "",
+     "d": "v1_b"
+    }
+   ]
+  },
+  {
+   "id": "villager2",
+   "name": "Tassadit",
+   "voice": "soft",
+   "sheet": "npc_villager2",
+   "portrait": "villager2",
+   "talk": [
+    {
+     "if": "!seen_v2_a",
+     "d": "v2_a"
+    },
+    {
+     "if": "",
+     "d": "v2_b"
+    }
+   ]
+  },
+  {
+   "id": "villager3",
+   "name": "Amazigh",
+   "voice": "child",
+   "sheet": "npc_villager3",
+   "portrait": "villager3",
+   "talk": [
+    {
+     "if": "!seen_v3_a",
+     "d": "v3_a"
+    },
+    {
+     "if": "",
+     "d": "v3_b"
+    }
+   ]
+  },
+  {
+   "id": "berger_village",
+   "name": "Amellal",
+   "voice": "deep",
+   "sheet": "npc_berger",
+   "portrait": "berger",
+   "talk": [
+    {
+     "if": "",
+     "d": "berger_village"
+    }
+   ]
+  },
+  {
+   "id": "berger",
+   "name": "Amellal",
+   "voice": "deep",
+   "sheet": "npc_berger",
+   "portrait": "berger",
+   "talk": [
+    {
+     "if": "!has_outfit_desert",
+     "d": "berger_desert"
+    },
+    {
+     "if": "",
+     "d": "berger_conseil"
+    }
+   ]
+  },
+  {
+   "id": "devineresse",
+   "name": "La devineresse",
+   "voice": "old",
+   "sheet": "npc_devineresse",
+   "portrait": "devineresse",
+   "talk": [
+    {
+     "if": "!met_dev",
+     "d": "dev_bonjour"
+    },
+    {
+     "if": "has:pierre_ifri,!has:osselets",
+     "d": "dev_osselets"
+    },
+    {
+     "if": "relics>=4,!has_outfit_ceremony",
+     "d": "dev_ceremonie"
+    },
+    {
+     "if": "!has:pierre_ifri",
+     "d": "dev_indice1"
+    },
+    {
+     "if": "!has:miroir_tanit",
+     "d": "dev_indice2"
+    },
+    {
+     "if": "!has:larme_anzar",
+     "d": "dev_indice3"
+    },
+    {
+     "if": "!has:corne_gurzil",
+     "d": "dev_indice4"
+    },
+    {
+     "if": "",
+     "d": "dev_indice5"
+    }
+   ]
+  },
+  {
+   "id": "ifru_caves",
+   "name": "L'ifru gardien",
+   "voice": "child",
+   "sheet": "npc_ifru",
+   "portrait": "ifru",
+   "talk": [
+    {
+     "if": "!ifru_caves_done",
+     "d": "ifru_caves"
+    },
+    {
+     "if": "",
+     "d": "ifru_generic"
+    }
+   ]
+  },
+  {
+   "id": "ifru_oasis",
+   "name": "L'ifru gardien",
+   "voice": "child",
+   "sheet": "npc_ifru",
+   "portrait": "ifru",
+   "talk": [
+    {
+     "if": "!ifru_oasis_done",
+     "d": "ifru_oasis"
+    },
+    {
+     "if": "",
+     "d": "ifru_generic"
+    }
+   ]
+  },
+  {
+   "id": "ifru_atlas",
+   "name": "L'ifru gardien",
+   "voice": "child",
+   "sheet": "npc_ifru",
+   "portrait": "ifru",
+   "talk": [
+    {
+     "if": "!ifru_atlas_done",
+     "d": "ifru_atlas"
+    },
+    {
+     "if": "",
+     "d": "ifru_generic"
+    }
+   ]
+  },
+  {
+   "id": "ifru_desert",
+   "name": "L'ifru gardien",
+   "voice": "child",
+   "sheet": "npc_ifru",
+   "portrait": "ifru",
+   "talk": [
+    {
+     "if": "!ifru_desert_done",
+     "d": "ifru_desert"
+    },
+    {
+     "if": "",
+     "d": "ifru_generic"
+    }
+   ]
+  },
+  {
+   "id": "ifru_citadel",
+   "name": "L'ifru gardien",
+   "voice": "child",
+   "sheet": "npc_ifru",
+   "portrait": "ifru",
+   "talk": [
+    {
+     "if": "!ifru_citadel_done",
+     "d": "ifru_citadel"
+    },
+    {
+     "if": "",
+     "d": "ifru_generic"
+    }
+   ]
+  },
+  {
+   "id": "captive1",
+   "name": "Ameziane le potier",
+   "voice": "mid",
+   "sheet": "npc_captive1",
+   "portrait": "captive1",
+   "talk": [
+    {
+     "if": "!rescued_captive1",
+     "d": "captive1_rescue"
+    },
+    {
+     "if": "",
+     "d": "captive1_merci"
+    }
+   ]
+  },
+  {
+   "id": "captive2",
+   "name": "Tinhinane la jardinière",
+   "voice": "mid",
+   "sheet": "npc_captive2",
+   "portrait": "captive2",
+   "talk": [
+    {
+     "if": "!rescued_captive2",
+     "d": "captive2_rescue"
+    },
+    {
+     "if": "",
+     "d": "captive2_merci"
+    }
+   ]
+  },
+  {
+   "id": "captive3",
+   "name": "L'ermite des cimes",
+   "voice": "mid",
+   "sheet": "npc_captive3",
+   "portrait": "captive3",
+   "talk": [
+    {
+     "if": "!rescued_captive3",
+     "d": "captive3_rescue"
+    },
+    {
+     "if": "",
+     "d": "captive3_merci"
+    }
+   ]
+  },
+  {
+   "id": "captive4",
+   "name": "Ag Akhamouk le caravanier",
+   "voice": "mid",
+   "sheet": "npc_captive4",
+   "portrait": "captive4",
+   "talk": [
+    {
+     "if": "!rescued_captive4",
+     "d": "captive4_rescue"
+    },
+    {
+     "if": "",
+     "d": "captive4_merci"
+    }
+   ]
+  },
+  {
+   "id": "captive5",
+   "name": "La prêtresse de Tanit",
+   "voice": "mid",
+   "sheet": "npc_captive5",
+   "portrait": "captive5",
+   "talk": [
+    {
+     "if": "!rescued_captive5",
+     "d": "captive5_rescue"
+    },
+    {
+     "if": "",
+     "d": "captive5_merci"
+    }
+   ]
+  },
+  {
+   "id": "chaabi",
+   "name": "Ammi Saïd, joueur de mandole",
+   "voice": "old",
+   "sheet": "npc_chaabi",
+   "portrait": "chaabi",
+   "talk": [
+    {
+     "d": "chaabi_merci",
+     "if": "boss_tanit_dead"
+    },
+    {
+     "d": "chaabi_1",
+     "if": "!seen_chaabi_1"
+    },
+    {
+     "d": "chaabi_2",
+     "if": ""
+    }
+   ]
+  },
+  {
+   "id": "pecheuse",
+   "name": "Tassadit la pêcheuse",
+   "voice": "mid",
+   "sheet": "npc_pecheuse",
+   "portrait": "pecheuse",
+   "talk": [
+    {
+     "d": "pecheuse_1",
+     "if": "!seen_pecheuse_1"
+    },
+    {
+     "d": "pecheuse_2",
+     "if": ""
+    }
+   ]
+  },
+  {
+   "id": "amghar_ehen",
+   "name": "Amastan, l'amghar du campement",
+   "voice": "deep",
+   "sheet": "npc_amghar_ehen",
+   "portrait": "amghar_ehen",
+   "talk": [
+    {
+     "d": "amghar_merci",
+     "if": "boss_ahilal_dead"
+    },
+    {
+     "d": "amghar_1",
+     "if": "!seen_amghar_1"
+    },
+    {
+     "d": "amghar_2",
+     "if": ""
+    }
+   ]
+  },
+  {
+   "id": "imzad",
+   "name": "Tafat, la joueuse d'imzad",
+   "voice": "soft",
+   "sheet": "npc_imzad",
+   "portrait": "imzad",
+   "talk": [
+    {
+     "d": "imzad_merci",
+     "if": "boss_ahilal_dead"
+    },
+    {
+     "d": "imzad_1",
+     "if": ""
+    }
+   ]
+  }
+ ],
+ "texts": {
+  "draw": "Tiziri dégaine la flissa !",
+  "crit": "Attaque critique !",
+  "dodge": "Tiziri esquive !",
+  "carpet": "Tiziri utilise le tapis magique !",
+  "gasba": "Tiziri joue de la gasba !",
+  "jinn_defeated": "Le Jinn est vaincu !",
+  "faint": "Tiziri perd conscience...",
+  "revive": "Tiziri se relève !",
+  "use_the_menthe": "Tiziri boit le thé à la menthe.",
+  "use_dattes": "Tiziri mange des dattes.",
+  "use_couscous": "Tiziri savoure un bol de couscous.",
+  "use_tabunt": "Tiziri croque une galette de tabunt.",
+  "use_lait_chamelle": "Tiziri boit le lait de chamelle.",
+  "use_miel": "Tiziri goûte le miel de jujubier.",
+  "use_figues": "Tiziri mange des figues de Barbarie.",
+  "use_argan": "Tiziri applique l'huile d'argan.",
+  "use_henne": "Tiziri trace des motifs de henné sur ses mains.",
+  "use_sel_atlas": "Tiziri serre le cristal de sel de l'Atlas.",
+  "use_eau_aguerssif": "Tiziri boit l'eau d'aguerssif.",
+  "use_benjoin": "Tiziri allume le benjoin.",
+  "quest_new": "Nouvelle quête : Retrouver l'aguerssif, la source sacrée",
+  "quest_flissa": "Quête accomplie : La flissa de Massin",
+  "relic_anzar": "Relique obtenue : Larme d'Anzar",
+  "env_desert": "Un vent chaud souffle du désert...",
+  "env_caves": "Des gravures Tifinagh ornent la paroi.",
+  "env_oasis": "L'eau de la seguia chante doucement.",
+  "env_atlas": "Le silence de l'Atlas est pesant.",
+  "env_citadel": "Une odeur de benjoin flotte dans l'air.",
+  "meditate": "Tiziri médite près du marabout.",
+  "save_ask": "Sauvegarder la progression ?",
+  "saved": "Les esprits se souviennent de ton voyage.",
+  "title": "TIZIRI",
+  "subtitle": "Échos du Tamazgha",
+  "title_new": "Nouvelle partie",
+  "title_continue": "Continuer",
+  "title_options": "Options",
+  "title_quit": "Quitter",
+  "melody_memoire": "Chant de la mémoire",
+  "melody_vent": "Chant du vent",
+  "melody_pluie": "Chant d'Anzar"
+ }
+}

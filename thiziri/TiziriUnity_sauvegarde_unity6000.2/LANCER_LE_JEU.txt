@@ -1,0 +1,52 @@
+TIZIRI - ÉCHOS DU TAMAZGHA
+Mini-jeu 2D pixel art top-down (Unity 6000.2.12f1)
+=====================================================
+
+LANCER LE JEU
+-------------
+1) Version exécutable (aucun Unity nécessaire) :
+   Builds\Windows\Tiziri.exe  (garder tout le dossier Builds\Windows ensemble)
+
+2) Depuis Unity :
+   Ouvrir le projet TiziriUnity dans Unity Hub, puis
+   menu Tiziri > Lancer le jeu (Play)   [Ctrl+Maj+T]
+   La scène Assets/Scenes/Tiziri.unity est créée et réglée automatiquement.
+
+3) Reconstruire l'exécutable :
+   menu Tiziri > Construire l'exécutable Windows
+
+COMMANDES PAR DÉFAUT (modifiables dans Paramètres > Commandes)
+--------------------------------------------------------------
+Déplacement ........ ZQSD (AZERTY) / WASD (QWERTY) / flèches
+Sprint ............. Maj
+Roulade (esquive) .. K ou Ctrl
+Attaque ............ J ou Espace
+Interagir / valider  E (ou Entrée)
+Objet rapide ....... F       Emplacements : 1-6, C (suivant)
+Sort ............... R       Changer de sort : T
+Menu ............... Échap / Tab      Carte : M
+Plein écran ........ F11
+Souris : clic sur les boutons, les onglets, les curseurs et les touches des menus.
+
+PARAMÈTRES (écran titre ou menu Échap > onglet Paramètres)
+----------------------------------------------------------
+Son ....... volume général, musique, effets, voix des dialogues, ambiance,
+            muet quand la fenêtre est en arrière-plan.
+Affichage . plein écran, mise à l'échelle (Remplir l'écran / Pixels nets / Étirer),
+            luminosité avec aperçu, secousses de l'écran, synchro verticale.
+Commandes . deux touches par action ; Entrée ou clic pour changer, Suppr pour effacer.
+            Échap, Entrée, flèches, 1-6 et F11 restent toujours actifs.
+Les réglages sont mémorisés d'une session à l'autre (indépendamment de la sauvegarde).
+
+SAUVEGARDE
+----------
+Méditer près d'un marabout sauvegarde la partie (ou menu Échap > Options > Sauvegarder maintenant).
+Fichier : %USERPROFILE%\AppData\LocalLow\<entreprise>\Tiziri - Echos du Tamazgha\tiziri_save.json
+(menu Tiziri > Ouvrir le dossier des sauvegardes / Effacer la sauvegarde)
+
+PARCOURS
+--------
+Ksar de Tighremt n'Wass (village) -> 4 régions :
+  Agadir n'Yelli (grottes, Ifri, lampe) · oasis (Aïcha Qandicha, gasba)
+  Adrar (Atlas, Anzar, corde) · Tiniri (désert, Gurzil, tapis)
+-> 4 reliques -> porte du nord -> citadelle -> Antée (boss final) -> fin.

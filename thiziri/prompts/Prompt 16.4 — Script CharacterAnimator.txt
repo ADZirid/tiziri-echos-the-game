@@ -1,0 +1,8 @@
+Agis comme un développeur Unity expert. Écris le script "CharacterAnimator.cs" qui :
+- Détecte les mouvements du joueur
+- Change l'animation en conséquence (Idle, Walk 4 directions, Attack)
+- Gère les transitions fluides
+- Synchronise l'attaque avec l'animation
+- Compatible avec le PlayerController.cs existant
+
+Code propre, commenté en français, compatible Unity 2022 LTS.

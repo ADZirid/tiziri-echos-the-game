@@ -1,0 +1,32 @@
+Agis comme un chef de projet. Mets à jour la checklist du projet "Tiziri" avec les nouvelles tâches pour le style Sea of Stars.
+
+NOUVELLES TÂCHES À AJOUTER :
+
+PHASE 15 — UI SEA OF STARS :
+- Refonte complète de l'UI
+- Création des effets de glow
+- Animation de l'UI
+- Intégration des shaders UI
+
+PHASE 16 — PERSONNAGES DANS UNITY :
+- Création des sprites dans éditeur pixel art
+- Import et slicing dans Unity
+- Création des animations
+- Configuration de l'Animator
+- Test des animations
+
+PHASE 17 — TILESETS DANS UNITY :
+- Création des tiles dans éditeur pixel art
+- Configuration du Tilemap
+- Création des Rule Tiles
+- Dessin des niveaux
+
+PHASE 18 — SHADERS HD-2D :
+- Installation URP
+- Création des shaders custom
+- Configuration du Pixel Perfect Camera
+- Configuration du post-processing
+- Configuration du 2D Lighting
+- Tests et optimisation
+
+Mets à jour l'ordre de production et les dépendances.

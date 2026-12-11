@@ -1,0 +1,22 @@
+Prompt 7.5 — Monnaie et ressources
+
+Sprite sheet pixel art 16-bit d'icônes de monnaie et ressources (24x24, fond transparent).
+
+MONNAIE :
+1. DIRHAM D'ARGENT (pièce ronde avec motif Tifinagh)
+2. DINAR D'OR (pièce plus grande, soleil gravé)
+3. SAC DE 10 DIRHAMS
+4. SAC DE 10 DINARS
+
+RESSOURCES :
+1. LAINES (touffe de laine brute)
+2. CUIR TANNÉ (rouleau de cuir)
+3. FER BRUT (minerai)
+4. ARGENT BRUT (pépite)
+5. BOIS DE CÈDRE (bûche)
+6. HERBES SÈCHES (botte)
+7. CRISTAUX DE SEL
+8. SABLE MAGIQUE (fiole dorée)
+9. ESSENCE DE DJINN (fiole violette, drop d'ennemis)
+
+Rendu pixel art net et lisible à petite taille.

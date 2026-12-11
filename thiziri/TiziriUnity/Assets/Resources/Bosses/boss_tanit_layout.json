@@ -1,0 +1,42 @@
+{
+ "ppu": 32,
+ "bones": [
+  {"name": "hanche", "x": 48, "y": 72},
+  {"name": "cuisseG", "x": 43, "y": 70},
+  {"name": "tibiaG", "x": 43, "y": 52},
+  {"name": "cuisseD", "x": 53, "y": 70},
+  {"name": "tibiaD", "x": 53, "y": 52},
+  {"name": "torse", "x": 48, "y": 74},
+  {"name": "tete", "x": 48, "y": 105},
+  {"name": "tresse0", "x": 48, "y": 127},
+  {"name": "tresse1", "x": 48, "y": 113},
+  {"name": "tresse2", "x": 48, "y": 99},
+  {"name": "epauleG", "x": 36, "y": 102},
+  {"name": "coudeG", "x": 36, "y": 86},
+  {"name": "bouclier", "x": 36, "y": 71},
+  {"name": "epauleD", "x": 60, "y": 102},
+  {"name": "coudeD", "x": 60, "y": 86},
+  {"name": "lance", "x": 60, "y": 71}
+ ],
+ "pieces": [
+  {"name": "tresse2.braid2", "x": 44, "y": 81, "w": 9, "h": 19},
+  {"name": "tresse1.braid1", "x": 43, "y": 95, "w": 10, "h": 19},
+  {"name": "tresse0.braid0", "x": 43, "y": 109, "w": 11, "h": 19},
+  {"name": "cuisseG.thigh", "x": 42, "y": 46, "w": 7, "h": 25},
+  {"name": "tibiaG.shin", "x": 38, "y": 31, "w": 12, "h": 22},
+  {"name": "cuisseD.thigh", "x": 52, "y": 46, "w": 7, "h": 25},
+  {"name": "tibiaD.shin", "x": 48, "y": 31, "w": 12, "h": 22},
+  {"name": "hanche.skirt", "x": 35, "y": 52, "w": 30, "h": 21},
+  {"name": "torse.torso", "x": 35, "y": 73, "w": 29, "h": 45},
+  {"name": "torse.torso_glow", "x": 35, "y": 73, "w": 27, "h": 34},
+  {"name": "epauleD.arm", "x": 53, "y": 81, "w": 10, "h": 32},
+  {"name": "coudeD.forearm", "x": 56, "y": 65, "w": 11, "h": 37},
+  {"name": "epauleG.arm", "x": 28, "y": 81, "w": 10, "h": 32},
+  {"name": "coudeG.forearm", "x": 31, "y": 65, "w": 11, "h": 37},
+  {"name": "tete.head_calm", "x": 35, "y": 102, "w": 28, "h": 34},
+  {"name": "tete.head_wrath", "x": 35, "y": 102, "w": 28, "h": 34},
+  {"name": "bouclier.shield", "x": 20, "y": 55, "w": 31, "h": 31},
+  {"name": "bouclier.shield_glow", "x": 18, "y": 53, "w": 35, "h": 35},
+  {"name": "lance.spear", "x": 55, "y": 55, "w": 27, "h": 19}
+ ]
+}

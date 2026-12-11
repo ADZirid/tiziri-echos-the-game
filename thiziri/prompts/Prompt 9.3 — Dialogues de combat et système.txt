@@ -1,0 +1,47 @@
+Rédige TOUS les textes système du jeu "Tiziri : Échos du Tamazgha".
+
+TEXTES À RÉDIGER :
+
+1. MESSAGES DE COMBAT :
+   - "Tiziri dégaine la flissa !"
+   - "Attaque critique !"
+   - "Tiziri esquive !"
+   - "Tiziri utilise le tapis magique !"
+   - "Tiziri joue de la gasba !"
+   - "Le Jinn est vaincu !"
+   - "Tiziri perd conscience..."
+   - "Tiziri se relève !"
+
+2. MESSAGES D'INVENTAIRE :
+   - "Tiziri boit le thé à la menthe. PV restaurés."
+   - "Tiziri mange des dattes. Énergie restaurée."
+   - "Tiziri équipe la flissa."
+   - "Tiziri équipe la takouba."
+   - "Tiziri équipe le bouclier tarsga."
+
+3. MESSAGES DE QUÊTE :
+   - "Nouvelle quête : Retrouver l'aguerssif sacrée"
+   - "Quête accomplie : La flissa de Massin"
+   - "Relique obtenue : Larme d'Anzar"
+
+4. MESSAGES D'ENVIRONNEMENT :
+   - "Un vent chaud souffle du désert..."
+   - "Des gravures Tifinagh ornent la paroi."
+   - "L'eau de la seguia chante doucement."
+   - "Le silence de l'Atlas est pesant."
+   - "Une odeur de benjoin flotte dans l'air."
+
+5. MESSAGES DE SAUVEGARDE :
+   - "Tiziri médite près du marabout."
+   - "Sauvegarder la progression ?"
+   - "Les esprits se souviennent de ton voyage."
+
+6. ÉCRANS TITRE :
+   - Titre principal "TIZIRI"
+   - Sous-titre "Échos du Tamazgha"
+   - "Nouvelle partie"
+   - "Continuer"
+   - "Options"
+   - "Quitter"
+
+Style poétique, immersif, authentique.

@@ -1,0 +1,18 @@
+Sprite sheet pixel art 16-bit d'icônes des 4 reliques sacrées (48x48, fond transparent, effet magique).
+
+1. LARME D'ANZAR (relique de l'eau) :
+   goutte d'eau cristallisée en saphir, flottant dans une petite cage d'argent, effet de pluie autour
+
+2. CORNE DE GURZIL (relique de la guerre) :
+   corne de taureau en or massif, gravée de Tifinagh, lueur rouge
+
+3. MIROIR DE TANIT (relique de la fertilité) :
+   miroir circulaire en bronze avec symbole de Tanit (triangle avec barre et cercle), reflet mystique
+
+4. PIERRE D'IFRI (relique des cavernes) :
+   cristal de lave noire avec veines de feu, gravé d'un Tifinagh ancien
+
+5. SCEPTRE DU TAMAZGHA (relique finale, assemblage des 4) :
+   bâton sacré combinant les 4 éléments, brillance dorée
+
+Effet de lueur magique autour de chaque relique.

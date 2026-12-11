@@ -1,0 +1,16 @@
+Sprite sheet pixel art 16-bit top-down (128x128) du boss "Anzar", divinité berbère de la pluie et du ciel.
+
+DESCRIPTION :
+- Entité céleste androgyne, corps fait de nuages d'orage et d'éclairs
+- Visage masqué par la pluie, couronne d'éclairs
+- Cape de ciel nocturne étoilé
+- Tient un bâton de foudre
+
+PHASES :
+- Phase pluie (4 frames, invoque des flaques)
+- Phase foudre (4 frames, éclairs ciblés)
+- Phase tempête (4 frames, tornade)
+- Phase finale : ciel déchiré (4 frames)
+- Mort : se dissipe en bruine (6 frames)
+
+Fond transparent, ambiance orageuse.

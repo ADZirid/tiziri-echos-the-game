@@ -1,0 +1,22 @@
+Dans Unity :
+
+1. IMPORTER LA SPRITE SHEET :
+   - Glisse le PNG dans Assets/Sprites/Characters/
+   - Clique sur le sprite dans l'Inspector
+   - Sprite Mode : Multiple
+   - Pixels Per Unit : 32 (pour pixel art net)
+   - Filter Mode : Point (pas de lissage)
+   - Compression : None
+   - Clique sur "Sprite Editor"
+
+2. DÉCOUPER LA SPRITE SHEET :
+   - Dans le Sprite Editor : Slice → Grid by Cell Size
+   - Size : X=32, Y=48
+   - Clique sur "Slice" puis "Apply"
+   - Unity crée automatiquement tous les sous-sprites
+
+3. CRÉER L'ANIMATOR :
+   - Window → Animation → Animator
+   - Crée un Animator Controller pour Tiziri
+   - Crée les states : Idle, Walk, Attack, Hurt, Death
+   - Crée les transitions entre les states

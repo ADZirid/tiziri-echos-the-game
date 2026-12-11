@@ -1,0 +1,57 @@
+Génère la liste complète de TOUS les effets sonores nécessaires pour le jeu "Tiziri : Échos du Tamazgha", avec pour chaque SFX un prompt détaillé pour ElevenLabs SFX ou similaire.
+
+CATÉGORIES :
+
+1. PAS (6 types) :
+   - pas sur sable
+   - pas sur pierre
+   - pas sur bois
+   - pas sur eau peu profonde
+   - pas sur neige
+   - pas sur herbe
+
+2. COMBAT (8 types) :
+   - flissa qui dégaine
+   - coup de flissa tranchant
+   - coup de flissa qui touche
+   - takouba qui frappe
+   - esquive (sifflement)
+   - Tiziri blessée
+   - ennemi blessé
+   - ennemi vaincu (disparition en fumée)
+
+3. MAGIE (6 types) :
+   - activation stèle Tifinagh
+   - sort de guérison
+   - sort de feu
+   - sort de glace
+   - sort de sable
+   - tapis magique qui s'envole
+
+4. ENVIRONNEMENT (10 types) :
+   - vent du désert
+   - vent de montagne
+   - eau qui coule (seguias)
+   - feu de camp
+   - porte en bois qui grince
+   - porte en pierre qui roule
+   - poterie qui se brise
+   - pièce qui tombe (dirham)
+   - coffret qui s'ouvre
+   - cri de hyène au loin
+
+5. UI (5 types) :
+   - sélection menu
+   - validation
+   - ouverture inventaire
+   - dialogue qui s'affiche
+   - notification quête
+
+6. PNJ (4 types) :
+   - voix masculine grave (ancien)
+   - voix féminine douce (guérisseuse)
+   - voix masculine jeune (forgeron)
+   - voix d'enfant (sœur)
+   (sons type "blip-blip" Pokémon, pas de vraies voix)
+
+Pour chaque SFX, donne : nom, description du prompt en anglais, durée cible.

@@ -1,0 +1,12 @@
+Génère une police pixel art inspirée de l'alphabet Tifinagh (alphabet amazigh) pour le jeu.
+
+CARACTÈRES À GÉNÉRER (chaque glyphe 16x16 pixels) :
+- Les 26 lettres latines A-Z stylisées en Tifinagh (ⴰ ⴱ ⴳ ⴷ ⴹ ⴻ ⴼ ⴽ ⵀ ⵃ ⵄ ⵅ ⵇ ⵉ ⵊ ⵍ ⵎ ⵏ ⵓ ⵔ ⵕ ⵖ ⵙ ⵚ ⵛ ⵜ ⵟ ⵠ ⵡ ⵢ ⵣ ⵥ)
+- Chiffres 0-9
+- Ponctuation de base
+- Symboles spéciaux : cœur, étoile, flèche, épée, bouclier
+
+Style : pixel art net, lisible à petite taille, inspiré des gravures rupestres et des bijoux amazighs.
+Fond transparent.
+
+Génère aussi 4 icônes de touches de clavier style berbère (A, B, X, Y) avec motifs géométriques.

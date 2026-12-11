@@ -1,0 +1,22 @@
+Agis comme un développeur Unity expert C#. Écris le script complet "DialogueSystem.cs" pour le jeu "Tiziri : Échos du Tamazgha", style Pokémon DS.
+
+FONCTIONNALITÉS :
+- Affichage de boîtes de dialogue en bas de l'écran
+- Texte qui s'affiche lettre par lettre (typewriter effect)
+- Portrait du PNJ à gauche
+- Nom du PNJ en haut de la boîte
+- Appui sur touche pour passer à la phrase suivante
+- Appui sur touche pour accélérer l'affichage
+- Fermeture automatique à la fin
+- Support de plusieurs dialogues enchaînés
+- Déclenchement de quêtes via dialogue
+- Variables pour stocker l'état des dialogues
+
+EXIGENCES :
+- Code C# propre, commenté en français
+- Compatible Unity 2022 LTS
+- Utilise TextMeshPro pour le texte
+- Utilise un fichier JSON ou ScriptableObject pour stocker les dialogues
+- Variables exposées dans l'Inspector
+
+Donne le script complet + exemple de structure de dialogue en JSON.

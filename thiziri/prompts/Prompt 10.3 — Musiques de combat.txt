@@ -1,0 +1,26 @@
+Génère les descriptions musicales pour les combats du jeu, prêtes pour Suno v4.
+
+3 MORCEAUX :
+
+1. COMBAT STANDARD (vs Jnoun, ghoules) :
+   Style : musique de combat amazighe dynamique
+   Instruments : tbel rapide, guembri rythmique, qraqeb, gasba stridente
+   Ambiance : tendue, rythmée, héroïque
+   Tempo : 130 BPM
+   Titre : "Amennuɣ n'Jnoun" (Combat des esprits)
+
+2. COMBAT DE BOSS (divinités) :
+   Style : musique épique de boss mythologique
+   Instruments : tous les instruments + chœurs berbères + percussions de guerre massives
+   Ambiance : grandiose, terrifiante, sacrée
+   Tempo : 140 BPM
+   Titre : "Amennuɣ n'Igellil" (Combat du héros)
+
+3. COMBAT FINAL (Antée) :
+   Style : apocalyptique + traditionnel
+   Instruments : orchestre complet + instruments traditionnels + chœurs
+   Ambiance : épique, désespérée, triomphale
+   Tempo : 150 BPM avec variations
+   Titre : "Amennuɣ n'Wakal" (Combat de la Terre)
+
+Pour chaque morceau, donne le prompt Suno complet en anglais.

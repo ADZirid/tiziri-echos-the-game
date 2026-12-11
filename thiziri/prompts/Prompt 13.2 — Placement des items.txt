@@ -1,0 +1,19 @@
+Agis comme un level designer. Propose le placement COMPLET de tous les items dans le jeu "Tiziri : Échos du Tamazgha".
+
+DONNE-MOI UN TABLEAU AVEC :
+- Nom de l'item
+- Localisation précise (biome, room, condition d'obtention)
+- Utilité
+- Rareté
+
+CATÉGORIES :
+1. Armes (flissa, takouba, nimcha, koumiya, djaffa, lance, tabarzin)
+2. Boucliers (tarsga, adourrif, bouclier de pisé)
+3. Armures (burnous, gilet de cuir, cotte d'argent, tagelmust béni)
+4. Amulettes (khomsa, collier d'ambre)
+5. Outils (lampe, corde, tapis, gasba, osselets)
+6. Consommables (répartis dans le monde)
+7. Reliques (1 par boss)
+8. Items de quête
+
+Sois exhaustif et logique dans la progression.

@@ -1,0 +1,25 @@
+Avant d'importer dans Unity, tu dois créer le sprite de base dans un éditeur pixel art :
+
+OPTIONS GRATUITES :
+- Aseprite (payant mais excellent, ~20€)
+- Piskel (gratuit en ligne : piskelapp.com)
+- LibreSprite (gratuit, fork d'Aseprite)
+- GraphicsGale (gratuit)
+
+ÉTAPES DANS L'ÉDITEUR :
+1. Crée un canvas de 32x48 pixels (pour Tiziri)
+2. Dessine le sprite de base (idle face)
+3. Duplique le calque pour chaque frame d'animation
+4. Anime frame par frame :
+   - Idle : 4 frames (respiration légère)
+   - Marche : 6 frames par direction
+   - Attaque : 4 frames
+5. Exporte en sprite sheet PNG (toutes les frames sur une grille)
+
+STRUCTURE DE LA SPRITE SHEET :
+- Ligne 1 : Idle (face, dos, gauche, droite) × 4 frames
+- Ligne 2 : Marche (face, dos, gauche, droite) × 6 frames
+- Ligne 3 : Attaque (face, dos, côté) × 4 frames
+- Ligne 4 : Hurt + Mort
+
+TAILLE FINALE : 512x192 pixels (16 frames × 32px de large, 4 lignes × 48px de haut)

@@ -1,0 +1,20 @@
+Sprite sheet pixel art 16-bit top-down (48x48) des PNJ du village "Tighremt n'Wass".
+
+5 PNJ :
+
+1. THAMIN (l'ancien du village, amnay) :
+   vieil homme à longue barbe blanche, djellaba beige, burnous, bâton de marche sculpté, animation idle + parler (4 frames)
+
+2. YEMNA (la guérisseuse, tamrayt) :
+   femme mature, foulard coloré sur la tête, robe brodée, panier d'herbes, animation idle + offrir (4 frames)
+
+3. MASSIN (le forgeron, amnay n'wurzigh) :
+   homme costaud, tablier de cuir, bras nus, marteau à la main, animation idle + forger (4 frames)
+
+4. TIZIRI (la petite sœur du héros) :
+   fillette, tresses avec perles, robe rouge, animation idle + jouer (4 frames)
+
+5. LE MARCHAND AMBULANT (azarif) :
+   homme sur un âne chargé de ballots, tagelmust, animation idle + montrer marchandises (4 frames)
+
+Fond transparent, style chaleureux.

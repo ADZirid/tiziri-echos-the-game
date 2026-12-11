@@ -1,0 +1,16 @@
+Sprite sheet pixel art 16-bit top-down (128x128) du boss final "Antée" (Antinos), géant berbère de la mythologie.
+
+DESCRIPTION :
+- Géant de 3 mètres, fils de Gaia (la terre), peau couleur argile
+- Cheveux de racines, yeux verts profonds
+- Porte une armure de pierre et d'os
+- Quand il touche le sol, il se régénère (mécanique clé du combat)
+
+PHASES :
+- Phase 1 : combat au sol (4 frames idle, 4 frames attaque)
+- Phase 2 : invocation de racines (4 frames)
+- Phase 3 : se soulève (4 frames, devient invulnérable tant qu'il touche le sol)
+- Phase finale : le joueur doit le soulever du sol (mécanique spéciale)
+- Mort : se désagrège en argile (8 frames)
+
+Fond transparent.

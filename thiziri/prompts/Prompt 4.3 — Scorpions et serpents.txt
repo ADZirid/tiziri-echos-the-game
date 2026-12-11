@@ -1,0 +1,14 @@
+Sprite sheet pixel art 16-bit top-down (48x48) de la faune hostile du désert maghrébin.
+
+3 CRÉATURES :
+
+1. Scorpion géant noir (Aqrab) :
+   carapace brillante, dard levé, animation marche latérale (4 frames) + attaque dard (3 frames)
+
+2. Vipère cornue du Sahara (Af'as) :
+   serpent sableux à cornes au-dessus des yeux, enroulé puis frappe rapide, animation idle (2 frames) + attaque (3 frames)
+
+3. Hyène des ruines (Baba Yuch) :
+   hyène tachetée, dos voûté, rire menaçant, animation idle (4 frames) + morsure (3 frames) + fuite (4 frames)
+
+Fond transparent.

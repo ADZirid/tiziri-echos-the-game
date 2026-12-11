@@ -1,0 +1,1105 @@
+fileFormatVersion: 2
+guid: 53e2016090c4f8a40a887cbfaf590407
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: b2a9591990af98743ba3ff7cf1000886, type: 3}
+  textureImporterSettings:
+    alphaSource: 1
+    mipMapMode: 0
+    enableMipMap: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+    convertToNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+    swizzle: 50462976
+    isReadable: 1
+    streamingMipmaps: 0
+    streamingMipmapsPriority: 0
+    vTOnly: 0
+    ignoreMipmapLimit: 0
+    nPOTScale: 0
+    sRGBTexture: 1
+    spriteMode: 2
+    spriteExtrude: 1
+    spriteMeshType: 0
+    alignment: 0
+    spritePivot: {x: 0.5, y: 0.5}
+    spritePixelsToUnits: 32
+    spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+    spriteGenerateFallbackPhysicsShape: 0
+    generateCubemap: 6
+    cubemapConvolution: 0
+    seamlessCubemap: 0
+    alphaIsTransparency: 1
+    spriteTessellationMethod: 0
+    spriteTessellationDetail: -1
+    spriteGeometrySubdivision: 0
+    textureType: 8
+    textureShape: 1
+    singleChannelComponent: 0
+    flipbookRows: 0
+    flipbookColumns: 0
+    ignorePngGamma: 0
+    cookieMode: 0
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+    normalMap: 0
+    textureFormat: 0
+    maxTextureSize: 0
+    lightmap: 0
+    compressionQuality: 0
+    linearTexture: 0
+    grayScaleToAlpha: 0
+    rGBM: 0
+    cubemapConvolutionSteps: 0
+    cubemapConvolutionExponent: 0
+    maxTextureSizeSet: 0
+    compressionQualitySet: 0
+    textureFormatSet: 0
+    applyGammaDecoding: 0
+  singleSpriteImportData:
+  - name: 
+    originalName: 
+    pivot: {x: 0, y: 0}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    spriteID: 59beb21cbd85aa346a896bc5cd3b9713
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 0, y: 0}
+    spritePosition: {x: 0, y: 0}
+  multiSpriteImportData: []
+  layeredSpriteImportData:
+  - name: lance.spear
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 47
+      y: 4
+      width: 27
+      height: 19
+    spriteID: 48811e2bc223e7a488789dfaae01cc98
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 20, y: 4}
+    spritePosition: {x: 55, y: 55}
+  - name: bouclier.shield_glow
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 4
+      width: 35
+      height: 35
+    spriteID: a7d479e654dfa2448adae7b6eda6292e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -10, y: -10}
+    spritePosition: {x: 18, y: 53}
+  - name: bouclier.shield
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 47
+      width: 31
+      height: 31
+    spriteID: 8613677efd362ef4ba75cbc86e9d7785
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -12, y: 31}
+    spritePosition: {x: 20, y: 55}
+  - name: tete.head_wrath
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 86
+      width: 28
+      height: 34
+    spriteID: 87ce867e37f58e14991abd2276346c23
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -15, y: 71}
+    spritePosition: {x: 35, y: 102}
+  - name: tete.head_calm
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 128
+      width: 28
+      height: 34
+    spriteID: 72e78712e596b1747a646f15a541af74
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -15, y: 113}
+    spritePosition: {x: 35, y: 102}
+  - name: coudeG.forearm
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 86
+      y: 97
+      width: 11
+      height: 37
+    spriteID: 2dd2755eb2dfd2e4a989e636468a3ab2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 59, y: 70}
+    spritePosition: {x: 31, y: 65}
+  - name: epauleG.arm
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 66
+      y: 33
+      width: 10
+      height: 32
+    spriteID: f7ab7dc5c45749f41aa4127b7900f395
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 42, y: 6}
+    spritePosition: {x: 28, y: 81}
+  - name: coudeD.forearm
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 86
+      y: 127
+      width: 11
+      height: 37
+    spriteID: 74466eff3fcc06549982b800d093b6f3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 58, y: 100}
+    spritePosition: {x: 56, y: 65}
+  - name: epauleD.arm
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 66
+      y: 65
+      width: 10
+      height: 32
+    spriteID: 3956c9e6271ed754b99f93e4730e42c4
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 41, y: 38}
+    spritePosition: {x: 53, y: 81}
+  - name: torse.torso_glow
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 170
+      width: 27
+      height: 34
+    spriteID: b18aefc0ac107bc4fa4cd4826564642d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -15, y: 157}
+    spritePosition: {x: 35, y: 73}
+  - name: torse.torso
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 212
+      width: 29
+      height: 45
+    spriteID: c3a83fa9a92580e4bbd513d0be0f07ec
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -15, y: 199}
+    spritePosition: {x: 35, y: 73}
+  - name: hanche.skirt
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 66
+      y: 4
+      width: 30
+      height: 21
+    spriteID: 7d7c2ed7e5845a844917bc6cf116b662
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 47, y: -20}
+    spritePosition: {x: 35, y: 52}
+  - name: tibiaD.shin
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 66
+      y: 97
+      width: 12
+      height: 22
+    spriteID: 808c7ee2d1cb89c4ea14b7c387caa8d6
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 39, y: 70}
+    spritePosition: {x: 48, y: 31}
+  - name: cuisseD.thigh
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 66
+      y: 211
+      width: 7
+      height: 25
+    spriteID: c1edefcaacecaab4393a3e90b7923d4a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 35, y: 187}
+    spritePosition: {x: 52, y: 46}
+  - name: tibiaG.shin
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 66
+      y: 127
+      width: 12
+      height: 22
+    spriteID: 3e2220c1fb3aa64418e8e77c3b4fa02e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 39, y: 100}
+    spritePosition: {x: 38, y: 31}
+  - name: cuisseG.thigh
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 85
+      y: 157
+      width: 7
+      height: 25
+    spriteID: 813179b8847d2db41a5bd0c085b98894
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 54, y: 133}
+    spritePosition: {x: 42, y: 46}
+  - name: tresse0.braid0
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 66
+      y: 157
+      width: 11
+      height: 19
+    spriteID: f794fc2b469836a47a1f23d27d4fe57b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 39, y: 127}
+    spritePosition: {x: 43, y: 109}
+  - name: tresse1.braid1
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 66
+      y: 184
+      width: 10
+      height: 19
+    spriteID: 2c5b6cd0ecbc7dc47a14a70ad5e52835
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 39, y: 154}
+    spritePosition: {x: 43, y: 95}
+  - name: tresse2.braid2
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 85
+      y: 190
+      width: 9
+      height: 19
+    spriteID: 25ca6682a08e423468938a6fa319e88d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 57, y: 160}
+    spritePosition: {x: 44, y: 81}
+  spriteImportData: []
+  rigSpriteImportData: []
+  sharedRigSpriteImportData: []
+  mosaicSpriteImportData: []
+  sharedRigCharacterData:
+    bones: []
+    parts: []
+    dimension: {x: 0, y: 0}
+    characterGroups: []
+    pivot: {x: 0, y: 0}
+    boneReadOnly: 0
+  characterData:
+    bones:
+    - name: hanche
+      guid: 161c496742195674bb03ca884ee6c8e1
+      position: {x: 48, y: 72, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      length: 6
+      parentId: -1
+      color:
+        serializedVersion: 2
+        rgba: 4283484415
+    - name: cuisseG
+      guid: e3cac4c1ea0295e49bc21ec648fa3281
+      position: {x: -5, y: -2, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      length: 6
+      parentId: 0
+      color:
+        serializedVersion: 2
+        rgba: 4283484415
+    - name: tibiaG
+      guid: 523d02ed544c2494484ba2a50346a39f
+      position: {x: 0, y: -18, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      length: 6
+      parentId: 1
+      color:
+        serializedVersion: 2
+        rgba: 4283484415
+    - name: cuisseD
+      guid: 958726a67f6c9364ca855649fdeaff5d
+      position: {x: 5, y: -2, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      length: 6
+      parentId: 0
+      color:
+        serializedVersion: 2
+        rgba: 4283484415
+    - name: tibiaD
+      guid: 7a4f82ef974e999439f7dd451eca5607
+      position: {x: 0, y: -18, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      length: 6
+      parentId: 3
+      color:
+        serializedVersion: 2
+        rgba: 4283484415
+    - name: torse
+      guid: e61abdc057190584086fec198be47701
+      position: {x: 0, y: 2, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      length: 6
+      parentId: 0
+      color:
+        serializedVersion: 2
+        rgba: 4283484415
+    - name: tete
+      guid: 5c1bf2a1eb3124d4b83c84b047819611
+      position: {x: 0, y: 31, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      length: 6
+      parentId: 5
+      color:
+        serializedVersion: 2
+        rgba: 4283484415
+    - name: tresse0
+      guid: cd0a0552fdd995c44883785c0a8315ae
+      position: {x: 0, y: 22, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      length: 6
+      parentId: 6
+      color:
+        serializedVersion: 2
+        rgba: 4283484415
+    - name: tresse1
+      guid: 3c950a11f1873c446b8f9a6d549ba583
+      position: {x: 0, y: -14, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      length: 6
+      parentId: 7
+      color:
+        serializedVersion: 2
+        rgba: 4283484415
+    - name: tresse2
+      guid: eb64de94ac4bd1444872b8bef4143e34
+      position: {x: 0, y: -14, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      length: 6
+      parentId: 8
+      color:
+        serializedVersion: 2
+        rgba: 4283484415
+    - name: epauleG
+      guid: bb78ed575feeeec4ea545a2476bfb074
+      position: {x: -12, y: 28, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      length: 6
+      parentId: 5
+      color:
+        serializedVersion: 2
+        rgba: 4283484415
+    - name: coudeG
+      guid: 8b1bc2c206128284a82565004a22f234
+      position: {x: 0, y: -16, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      length: 6
+      parentId: 10
+      color:
+        serializedVersion: 2
+        rgba: 4283484415
+    - name: bouclier
+      guid: b078538da63dc7943b5a7599a2914880
+      position: {x: 0, y: -15, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      length: 6
+      parentId: 11
+      color:
+        serializedVersion: 2
+        rgba: 4283484415
+    - name: epauleD
+      guid: e5e2e8844a1a59247b8b46888e24668b
+      position: {x: 12, y: 28, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      length: 6
+      parentId: 5
+      color:
+        serializedVersion: 2
+        rgba: 4283484415
+    - name: coudeD
+      guid: 6df303b796ac54840a38e2d10320034b
+      position: {x: 0, y: -16, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      length: 6
+      parentId: 13
+      color:
+        serializedVersion: 2
+        rgba: 4283484415
+    - name: lance
+      guid: 52c171910cd39584da2dc205ba2723f0
+      position: {x: 0, y: -15, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      length: 6
+      parentId: 14
+      color:
+        serializedVersion: 2
+        rgba: 4283484415
+    parts:
+    - spritePosition:
+        x: 55
+        y: 55
+        width: 27
+        height: 19
+      spriteId: 48811e2bc223e7a488789dfaae01cc98
+      bones: 0f000000i
+      parentGroup: -1
+      order: 0
+    - spritePosition:
+        x: 18
+        y: 53
+        width: 35
+        height: 35
+      spriteId: a7d479e654dfa2448adae7b6eda6292e
+      bones: 0c000000i
+      parentGroup: -1
+      order: 1
+    - spritePosition:
+        x: 20
+        y: 55
+        width: 31
+        height: 31
+      spriteId: 8613677efd362ef4ba75cbc86e9d7785
+      bones: 0c000000i
+      parentGroup: -1
+      order: 2
+    - spritePosition:
+        x: 35
+        y: 102
+        width: 28
+        height: 34
+      spriteId: 87ce867e37f58e14991abd2276346c23
+      bones: 06000000i
+      parentGroup: -1
+      order: 3
+    - spritePosition:
+        x: 35
+        y: 102
+        width: 28
+        height: 34
+      spriteId: 72e78712e596b1747a646f15a541af74
+      bones: 06000000i
+      parentGroup: -1
+      order: 4
+    - spritePosition:
+        x: 31
+        y: 65
+        width: 11
+        height: 37
+      spriteId: 2dd2755eb2dfd2e4a989e636468a3ab2
+      bones: 0b000000i
+      parentGroup: -1
+      order: 5
+    - spritePosition:
+        x: 28
+        y: 81
+        width: 10
+        height: 32
+      spriteId: f7ab7dc5c45749f41aa4127b7900f395
+      bones: 0a000000i
+      parentGroup: -1
+      order: 6
+    - spritePosition:
+        x: 56
+        y: 65
+        width: 11
+        height: 37
+      spriteId: 74466eff3fcc06549982b800d093b6f3
+      bones: 0e000000i
+      parentGroup: -1
+      order: 7
+    - spritePosition:
+        x: 53
+        y: 81
+        width: 10
+        height: 32
+      spriteId: 3956c9e6271ed754b99f93e4730e42c4
+      bones: 0d000000i
+      parentGroup: -1
+      order: 8
+    - spritePosition:
+        x: 35
+        y: 73
+        width: 27
+        height: 34
+      spriteId: b18aefc0ac107bc4fa4cd4826564642d
+      bones: 05000000i
+      parentGroup: -1
+      order: 9
+    - spritePosition:
+        x: 35
+        y: 73
+        width: 29
+        height: 45
+      spriteId: c3a83fa9a92580e4bbd513d0be0f07ec
+      bones: 05000000i
+      parentGroup: -1
+      order: 10
+    - spritePosition:
+        x: 35
+        y: 52
+        width: 30
+        height: 21
+      spriteId: 7d7c2ed7e5845a844917bc6cf116b662
+      bones: 00000000i
+      parentGroup: -1
+      order: 11
+    - spritePosition:
+        x: 48
+        y: 31
+        width: 12
+        height: 22
+      spriteId: 808c7ee2d1cb89c4ea14b7c387caa8d6
+      bones: 04000000i
+      parentGroup: -1
+      order: 12
+    - spritePosition:
+        x: 52
+        y: 46
+        width: 7
+        height: 25
+      spriteId: c1edefcaacecaab4393a3e90b7923d4a
+      bones: 03000000i
+      parentGroup: -1
+      order: 13
+    - spritePosition:
+        x: 38
+        y: 31
+        width: 12
+        height: 22
+      spriteId: 3e2220c1fb3aa64418e8e77c3b4fa02e
+      bones: 02000000i
+      parentGroup: -1
+      order: 14
+    - spritePosition:
+        x: 42
+        y: 46
+        width: 7
+        height: 25
+      spriteId: 813179b8847d2db41a5bd0c085b98894
+      bones: 01000000i
+      parentGroup: -1
+      order: 15
+    - spritePosition:
+        x: 43
+        y: 109
+        width: 11
+        height: 19
+      spriteId: f794fc2b469836a47a1f23d27d4fe57b
+      bones: 07000000i
+      parentGroup: -1
+      order: 16
+    - spritePosition:
+        x: 43
+        y: 95
+        width: 10
+        height: 19
+      spriteId: 2c5b6cd0ecbc7dc47a14a70ad5e52835
+      bones: 08000000i
+      parentGroup: -1
+      order: 17
+    - spritePosition:
+        x: 44
+        y: 81
+        width: 9
+        height: 19
+      spriteId: 25ca6682a08e423468938a6fa319e88d
+      bones: 09000000i
+      parentGroup: -1
+      order: 18
+    dimension: {x: 96, y: 155}
+    characterGroups: []
+    pivot: {x: 0.5, y: 0}
+    boneReadOnly: 0
+  platformSettings:
+  - name: DefaultTexturePlatform
+    overridden: 0
+    ignorePlatformSupport: 0
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    androidETC2FallbackOverride: 0
+  - name: Standalone
+    overridden: 1
+    ignorePlatformSupport: 0
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    androidETC2FallbackOverride: 0
+  mosaicLayers: 1
+  characterMode: 1
+  documentPivot: {x: 0.5, y: 0}
+  documentAlignment: 7
+  importHiddenLayers: 1
+  layerMappingOption: 2
+  generatePhysicsShape: 0
+  paperDollMode: 1
+  keepDupilcateSpriteName: 1
+  generateTileAssets: 0
+  tilePaletteCellLayout: 0
+  tilePaletteHexagonLayout: 0
+  tilePaletteCellSize: {x: 1, y: 1, z: 0}
+  tilePaletteCellSizing: 0
+  transparencySortMode: 0
+  transparencySortAxis: {x: 0, y: 0, z: 1}
+  tileTemplate: {instanceID: 0}
+  padding: 4
+  spriteSizeExpand: 0
+  skeletonAssetReferenceID: 
+  pipeline: {instanceID: 0}
+  pipelineVersion: 
+  spriteCategoryList:
+    categories: []
+  spritePackingTag: 
+  resliceFromLayer: 0
+  pSDLayerImportSetting: []
+  psdLayers:
+  - name: lance.spear
+    spriteName: lance.spear
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 48811e2bc223e7a488789dfaae01cc98
+    layerID: 0
+    mosaicPosition: {x: 47, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: bouclier.shield_glow
+    spriteName: bouclier.shield_glow
+    isGroup: 0
+    parentIndex: -1
+    spriteID: a7d479e654dfa2448adae7b6eda6292e
+    layerID: -863944812
+    mosaicPosition: {x: 4, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 0
+  - name: bouclier.shield
+    spriteName: bouclier.shield
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 8613677efd362ef4ba75cbc86e9d7785
+    layerID: -838185392
+    mosaicPosition: {x: 4, y: 47}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: tete.head_wrath
+    spriteName: tete.head_wrath
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 87ce867e37f58e14991abd2276346c23
+    layerID: 180281373
+    mosaicPosition: {x: 4, y: 86}
+    flatten: 0
+    isImported: 1
+    isVisible: 0
+  - name: tete.head_calm
+    spriteName: tete.head_calm
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 72e78712e596b1747a646f15a541af74
+    layerID: -1663024768
+    mosaicPosition: {x: 4, y: 128}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: coudeG.forearm
+    spriteName: coudeG.forearm
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 2dd2755eb2dfd2e4a989e636468a3ab2
+    layerID: 2082935989
+    mosaicPosition: {x: 86, y: 97}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: epauleG.arm
+    spriteName: epauleG.arm
+    isGroup: 0
+    parentIndex: -1
+    spriteID: f7ab7dc5c45749f41aa4127b7900f395
+    layerID: 1322859811
+    mosaicPosition: {x: 66, y: 33}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: coudeD.forearm
+    spriteName: coudeD.forearm
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 74466eff3fcc06549982b800d093b6f3
+    layerID: -1462743974
+    mosaicPosition: {x: 86, y: 127}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: epauleD.arm
+    spriteName: epauleD.arm
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 3956c9e6271ed754b99f93e4730e42c4
+    layerID: 1322860642
+    mosaicPosition: {x: 66, y: 65}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: torse.torso_glow
+    spriteName: torse.torso_glow
+    isGroup: 0
+    parentIndex: -1
+    spriteID: b18aefc0ac107bc4fa4cd4826564642d
+    layerID: 1981055954
+    mosaicPosition: {x: 4, y: 170}
+    flatten: 0
+    isImported: 1
+    isVisible: 0
+  - name: torse.torso
+    spriteName: torse.torso
+    isGroup: 0
+    parentIndex: -1
+    spriteID: c3a83fa9a92580e4bbd513d0be0f07ec
+    layerID: -1793783226
+    mosaicPosition: {x: 4, y: 212}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: hanche.skirt
+    spriteName: hanche.skirt
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 7d7c2ed7e5845a844917bc6cf116b662
+    layerID: 2102871896
+    mosaicPosition: {x: 66, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: tibiaD.shin
+    spriteName: tibiaD.shin
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 808c7ee2d1cb89c4ea14b7c387caa8d6
+    layerID: 906487169
+    mosaicPosition: {x: 66, y: 97}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: cuisseD.thigh
+    spriteName: cuisseD.thigh
+    isGroup: 0
+    parentIndex: -1
+    spriteID: c1edefcaacecaab4393a3e90b7923d4a
+    layerID: -1311418448
+    mosaicPosition: {x: 66, y: 211}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: tibiaG.shin
+    spriteName: tibiaG.shin
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 3e2220c1fb3aa64418e8e77c3b4fa02e
+    layerID: -1184357486
+    mosaicPosition: {x: 66, y: 127}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: cuisseG.thigh
+    spriteName: cuisseG.thigh
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 813179b8847d2db41a5bd0c085b98894
+    layerID: -1311241071
+    mosaicPosition: {x: 85, y: 157}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: tresse0.braid0
+    spriteName: tresse0.braid0
+    isGroup: 0
+    parentIndex: -1
+    spriteID: f794fc2b469836a47a1f23d27d4fe57b
+    layerID: -832371228
+    mosaicPosition: {x: 66, y: 157}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: tresse1.braid1
+    spriteName: tresse1.braid1
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 2c5b6cd0ecbc7dc47a14a70ad5e52835
+    layerID: 733746474
+    mosaicPosition: {x: 66, y: 184}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: tresse2.braid2
+    spriteName: tresse2.braid2
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 25ca6682a08e423468938a6fa319e88d
+    layerID: -1995098896
+    mosaicPosition: {x: 85, y: 190}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  mosaicPSDLayers: []
+  rigPSDLayers: []
+  sharedRigPSDLayers: []
+  importFileNodeState: 1
+  platformSettingsDirtyTick: 0
+  spriteSizeExpandChanged: 0
+  generateGOHierarchy: 0
+  textureAssetName: 
+  prefabAssetName: 
+  spriteLibAssetName: 
+  skeletonAssetName: 
+  secondarySpriteTextures: []

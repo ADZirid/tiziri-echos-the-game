@@ -1,0 +1,10 @@
+Tileset pixel art 16-bit top-down (32x32) du biome "Agadir n'Yelli" (le Grenier de la Fille), inspiré des grottes de Matmata et des habitats troglodytes.
+
+ÉLÉMENTS :
+- Sol : roche sculptée ocre, sable fin, dalles de pierre usées
+- Murs : parois rocheuses creusées, chambres circulaires, puits de lumière
+- Colonnes : piliers de roche naturelle, arches creusées
+- Décoration : lampes à huile en terre cuite (mesbah), niches murales, greniers en pierre (agadir), silos à grains, escaliers taillés dans la roche, gravures rupestres amazighes
+- Éclairage : tons chauds orangés, contrastes forts entre ombres et zones éclairées
+
+Ambiance : intimiste, ancien, mystérieux.

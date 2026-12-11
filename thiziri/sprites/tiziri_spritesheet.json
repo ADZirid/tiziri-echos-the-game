@@ -1,0 +1,536 @@
+{
+  "image": "tiziri_spritesheet.png",
+  "frameWidth": 32,
+  "frameHeight": 48,
+  "pivot": {
+    "x": 16,
+    "y": 46,
+    "note": "pixels depuis le haut-gauche de la frame, aux pieds"
+  },
+  "pixelsPerUnit": 16,
+  "animations": [
+    {
+      "name": "idle_down",
+      "row": 0,
+      "frames": 4,
+      "fps": 4,
+      "loop": true,
+      "rects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 576
+        },
+        {
+          "x": 32,
+          "y": 0,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 576
+        },
+        {
+          "x": 64,
+          "y": 0,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 576
+        },
+        {
+          "x": 96,
+          "y": 0,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 576
+        }
+      ]
+    },
+    {
+      "name": "idle_up",
+      "row": 1,
+      "frames": 4,
+      "fps": 4,
+      "loop": true,
+      "rects": [
+        {
+          "x": 0,
+          "y": 48,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 528
+        },
+        {
+          "x": 32,
+          "y": 48,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 528
+        },
+        {
+          "x": 64,
+          "y": 48,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 528
+        },
+        {
+          "x": 96,
+          "y": 48,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 528
+        }
+      ]
+    },
+    {
+      "name": "idle_left",
+      "row": 2,
+      "frames": 4,
+      "fps": 4,
+      "loop": true,
+      "rects": [
+        {
+          "x": 0,
+          "y": 96,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 480
+        },
+        {
+          "x": 32,
+          "y": 96,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 480
+        },
+        {
+          "x": 64,
+          "y": 96,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 480
+        },
+        {
+          "x": 96,
+          "y": 96,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 480
+        }
+      ]
+    },
+    {
+      "name": "idle_right",
+      "row": 3,
+      "frames": 4,
+      "fps": 4,
+      "loop": true,
+      "rects": [
+        {
+          "x": 0,
+          "y": 144,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 432
+        },
+        {
+          "x": 32,
+          "y": 144,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 432
+        },
+        {
+          "x": 64,
+          "y": 144,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 432
+        },
+        {
+          "x": 96,
+          "y": 144,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 432
+        }
+      ]
+    },
+    {
+      "name": "walk_down",
+      "row": 4,
+      "frames": 6,
+      "fps": 10,
+      "loop": true,
+      "rects": [
+        {
+          "x": 0,
+          "y": 192,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 384
+        },
+        {
+          "x": 32,
+          "y": 192,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 384
+        },
+        {
+          "x": 64,
+          "y": 192,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 384
+        },
+        {
+          "x": 96,
+          "y": 192,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 384
+        },
+        {
+          "x": 128,
+          "y": 192,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 384
+        },
+        {
+          "x": 160,
+          "y": 192,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 384
+        }
+      ]
+    },
+    {
+      "name": "walk_up",
+      "row": 5,
+      "frames": 6,
+      "fps": 10,
+      "loop": true,
+      "rects": [
+        {
+          "x": 0,
+          "y": 240,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 336
+        },
+        {
+          "x": 32,
+          "y": 240,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 336
+        },
+        {
+          "x": 64,
+          "y": 240,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 336
+        },
+        {
+          "x": 96,
+          "y": 240,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 336
+        },
+        {
+          "x": 128,
+          "y": 240,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 336
+        },
+        {
+          "x": 160,
+          "y": 240,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 336
+        }
+      ]
+    },
+    {
+      "name": "walk_left",
+      "row": 6,
+      "frames": 6,
+      "fps": 10,
+      "loop": true,
+      "rects": [
+        {
+          "x": 0,
+          "y": 288,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 288
+        },
+        {
+          "x": 32,
+          "y": 288,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 288
+        },
+        {
+          "x": 64,
+          "y": 288,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 288
+        },
+        {
+          "x": 96,
+          "y": 288,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 288
+        },
+        {
+          "x": 128,
+          "y": 288,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 288
+        },
+        {
+          "x": 160,
+          "y": 288,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 288
+        }
+      ]
+    },
+    {
+      "name": "walk_right",
+      "row": 7,
+      "frames": 6,
+      "fps": 10,
+      "loop": true,
+      "rects": [
+        {
+          "x": 0,
+          "y": 336,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 240
+        },
+        {
+          "x": 32,
+          "y": 336,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 240
+        },
+        {
+          "x": 64,
+          "y": 336,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 240
+        },
+        {
+          "x": 96,
+          "y": 336,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 240
+        },
+        {
+          "x": 128,
+          "y": 336,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 240
+        },
+        {
+          "x": 160,
+          "y": 336,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 240
+        }
+      ]
+    },
+    {
+      "name": "attack_down",
+      "row": 8,
+      "frames": 4,
+      "fps": 12,
+      "loop": false,
+      "rects": [
+        {
+          "x": 0,
+          "y": 384,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 192
+        },
+        {
+          "x": 32,
+          "y": 384,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 192
+        },
+        {
+          "x": 64,
+          "y": 384,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 192
+        },
+        {
+          "x": 96,
+          "y": 384,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 192
+        }
+      ]
+    },
+    {
+      "name": "attack_up",
+      "row": 9,
+      "frames": 4,
+      "fps": 12,
+      "loop": false,
+      "rects": [
+        {
+          "x": 0,
+          "y": 432,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 144
+        },
+        {
+          "x": 32,
+          "y": 432,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 144
+        },
+        {
+          "x": 64,
+          "y": 432,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 144
+        },
+        {
+          "x": 96,
+          "y": 432,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 144
+        }
+      ]
+    },
+    {
+      "name": "attack_side",
+      "row": 10,
+      "frames": 4,
+      "fps": 12,
+      "loop": false,
+      "rects": [
+        {
+          "x": 0,
+          "y": 480,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 96
+        },
+        {
+          "x": 32,
+          "y": 480,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 96
+        },
+        {
+          "x": 64,
+          "y": 480,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 96
+        },
+        {
+          "x": 96,
+          "y": 480,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 96
+        }
+      ]
+    },
+    {
+      "name": "hurt",
+      "row": 11,
+      "frames": 2,
+      "fps": 8,
+      "loop": false,
+      "rects": [
+        {
+          "x": 0,
+          "y": 528,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 48
+        },
+        {
+          "x": 32,
+          "y": 528,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 48
+        }
+      ]
+    },
+    {
+      "name": "death",
+      "row": 12,
+      "frames": 4,
+      "fps": 6,
+      "loop": false,
+      "rects": [
+        {
+          "x": 0,
+          "y": 576,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 0
+        },
+        {
+          "x": 32,
+          "y": 576,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 0
+        },
+        {
+          "x": 64,
+          "y": 576,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 0
+        },
+        {
+          "x": 96,
+          "y": 576,
+          "w": 32,
+          "h": 48,
+          "unityRectY": 0
+        }
+      ]
+    }
+  ]
+}

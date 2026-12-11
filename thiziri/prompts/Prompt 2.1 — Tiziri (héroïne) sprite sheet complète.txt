@@ -1,0 +1,24 @@
+Génère une sprite sheet pixel art 16-bit top-down du personnage jouable Tiziri.
+
+DESCRIPTION :
+- Jeune femme amazighe, visage découvert, yeux noirs perçants, tatouages faciaux berbères subtils (lignes sur le menton et le front)
+- Coiffure : longues tresses noires ornées de pièces d'argent et de perles d'ambre
+- Tenue principale : tagelmust bleu indigo (voile touareg) enroulé autour de la tête et du cou, tunique blanche en lin brodée de motifs géométriques rouges et oranges (croix berbères, losanges), ceinture de cuir tressé avec pendeloques en argent, babouches en cuir fauve
+- Arme au repos : une flissa (sabre kabyle à lame large et pointe fendue) dans le dos
+
+ANIMATIONS REQUISES (chaque frame 32x48 pixels) :
+- Idle face (4 frames, respiration légère)
+- Idle dos (4 frames)
+- Idle gauche (4 frames)
+- Idle droite (4 frames)
+- Marche face (6 frames)
+- Marche dos (6 frames)
+- Marche gauche (6 frames)
+- Marche droite (6 frames)
+- Attaque flissa face (4 frames)
+- Attaque flissa dos (4 frames)
+- Attaque flissa côté (4 frames)
+- Hurt (2 frames)
+- Mort (4 frames)
+
+STYLE : pixel art propre, contours nets, palette limitée (16 couleurs max), fond transparent, inspiration Zelda Link's Awakening + culture amazighe authentique.

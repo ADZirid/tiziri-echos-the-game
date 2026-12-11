@@ -1,0 +1,19 @@
+Agis comme un développeur Unity expert C#. Écris le script complet "TifinaghPuzzle.cs" pour le jeu "Tiziri : Échos du Tamazgha".
+
+FONCTIONNALITÉS :
+- Le joueur trouve des stèles avec des symboles Tifinagh
+- Il doit reproduire une séquence de symboles sur un autel
+- Interface : grille de 9 symboles Tifinagh cliquables
+- Feedback visuel et sonore à chaque sélection
+- Validation de la séquence
+- Récompense si correct (ouverture de porte, apparition d'item)
+- Reset si incorrect
+- Plusieurs puzzles différents avec séquences différentes
+
+EXIGENCES :
+- Code C# propre, commenté en français
+- Compatible Unity 2022 LTS
+- Utilise un tableau de caractères Tifinagh (ⵣ ⴰ ⵔ ⵉ ⵎ ⵏ ⵡ ⵢ ⵍ ⴽ ⴳ ⵙ)
+- Variables exposées dans l'Inspector
+
+Donne le script complet + exemple de puzzle.

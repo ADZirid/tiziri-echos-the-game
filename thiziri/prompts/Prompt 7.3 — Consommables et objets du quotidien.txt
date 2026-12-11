@@ -1,0 +1,26 @@
+Sprite sheet pixel art 16-bit d'icônes de consommables maghrébins (32x32, fond transparent).
+
+NOURRITURE ET BOISSONS :
+1. THÉ À LA MENTHE (verre à thé avec menthe fraîche, restaure PV)
+2. DATTES MEJHOUL (grappe de dattes, restaure énergie)
+3. COUSCOUS (bol de couscous aux légumes, restaure beaucoup de PV)
+4. PAIN TABUNT (galette de pain traditionnel, petit bonus)
+5. LAIT DE CHAMELLE (outre en cuir, restaure mana)
+6. MIEL DE JUJUBIER (petit pot, boost temporaire)
+7. FIGUES DE BARBARIE (fruit, effet spécial)
+
+HERBES ET POTIONS :
+1. HERBE D'ARGAN (petit flacon, guérison)
+2. HENNA POWDER (sachet, boost d'attaque)
+3. SEL DE L'ATLAS (cristal, boost de défense)
+4. EAU D'AGUERSIF (fiole bleue, mana maximum)
+5. FUMIGATION DE BENJOIN (encens, dissipe malédiction)
+
+OBJETS UTILISABLES :
+1. LAMPE À HUILE (mesbah, éclaire les grottes)
+2. CORDE EN CRIN (tighirt, permet escalade)
+3. TAPIS MAGIQUE MINIATURE (tazart, vol court)
+4. GASBA (flûte en roseau, joue des mélodies)
+5. OSSELETS DE DIVINATION (ijawdiyan, révèle secrets)
+
+Rendu pixel art chaleureux et appétissant pour la nourriture.

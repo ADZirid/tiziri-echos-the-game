@@ -1,0 +1,40 @@
+# Unity : dossiers régénérés par l'éditeur
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Exécutables construits (Tiziri > Construire l'exécutable Windows)
+/[Bb]uild/
+/[Bb]uilds/
+
+# Fichiers d'IDE
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Plantages et profils
+sysinfo.txt
+crashlytics-build.properties
+*.apk
+*.aab
+*.unitypackage
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini

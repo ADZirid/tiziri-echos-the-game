@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Pages privées / techniques
+Disallow: /api/
+Disallow: /admin/
+Disallow: /*?utm_
+Disallow: /*?ref=
+
+# Sitemap
+Sitemap: https://tiziri-game.example.com/sitemap.xml

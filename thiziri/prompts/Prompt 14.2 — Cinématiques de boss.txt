@@ -1,0 +1,16 @@
+Rédige les cinématiques d'introduction et de victoire de chaque boss du jeu, en style texte avec descriptions d'animations pixel art.
+
+POUR CHAQUE BOSS (Aïcha Kandicha, Gurzil, Anzar, Ifri, Antée) :
+
+1. CINÉMATIQUE D'INTRODUCTION :
+   - Description des animations pixel art (entrée du boss, transformations)
+   - Dialogue du boss (3-4 répliques)
+   - Dialogue de Tiziri (1-2 répliques de défi)
+
+2. CINÉMATIQUE DE VICTOIRE :
+   - Description des animations pixel art (mort du boss, transformation)
+   - Dialogue du boss vaincu (rédemption ou malédiction)
+   - Dialogue de Tiziri
+   - Obtention de la relique
+
+Style : épique, mythologique, termes amazighs.

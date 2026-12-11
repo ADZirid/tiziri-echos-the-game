@@ -1,0 +1,39 @@
+Agis comme un développeur Unity expert en shaders. Écris les shaders URP (Universal Render Pipeline) pour obtenir le style Sea of Stars.
+
+SHADERS À CRÉER :
+
+1. GLOW SHADER :
+   - Ajoute un effet de glow/lueur autour du sprite
+   - Couleur du glow configurable
+   - Intensité animable
+   - Utilise un render feature URP
+
+2. HEAT DISTORTION SHADER :
+   - Effet de distortion pour le désert
+   - Simule la chaleur qui fait vibrer l'air
+   - Intensité et vitesse configurables
+   - Masque pour n'appliquer qu'à certaines zones
+
+3. WATER SHADER :
+   - Effet de vague pour l'eau des oasis
+   - Reflets animés
+   - Transparence
+   - Couleur configurable (turquoise)
+
+4. WIND SHADER :
+   - Fait bouger les vêtements et cheveux
+   - Simule le vent du désert
+   - Intensité configurable
+   - Direction du vent
+
+5. OUTLINE SHADER :
+   - Contour noir autour des personnages
+   - Épaisseur configurable
+   - Style pixel art (pas lisse)
+
+6. BLOOM POST-PROCESSING :
+   - Configuration du bloom pour les effets de lumière
+   - Intensité, threshold, radius
+   - Profile URP à créer
+
+Pour chaque shader : code HLSL complet compatible URP, commenté en français.

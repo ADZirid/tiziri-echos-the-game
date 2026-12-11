@@ -1,0 +1,37 @@
+Génère les effets spéciaux pour le jeu "Tiziri" dans le style Sea of Stars (HD-2D avec effets modernes).
+
+EFFETS À CRÉER :
+
+1. EFFETS DE LUMIÈRE :
+   - Glow doré pour les items importants
+   - Lueur bleue pour la magie
+   - Halo rouge pour les ennemis
+   - Effet de chaleur (heat distortion) pour le désert
+   - Rayons de lumière dans les grottes
+
+2. EFFETS DE PARTICULES :
+   - Poussière qui vole quand on marche
+   - Étincelles magiques pour les sorts
+   - Sable qui tourbillonne dans le vent
+   - Neige qui tombe dans l'Atlas
+   - Braises pour le feu
+
+3. EFFETS D'ANIMATION UI :
+   - Boîte de dialogue qui apparaît avec fondu + scale
+   - Texte qui s'affiche lettre par lettre avec léger bounce
+   - Boutons qui pulse au hover
+   - Items qui flottent légèrement dans l'inventaire
+   - Cœurs de vie qui pulse quand on prend des dégâts
+
+4. EFFETS DE TRANSITION :
+   - Fondu au noir entre les scènes
+   - Effet de "wipe" avec motif berbère
+   - Zoom in/out pour les cinématiques
+
+5. SHADERS SPÉCIAUX :
+   - Shader de glow pour les sprites importants
+   - Shader de distortion pour la chaleur du désert
+   - Shader de vague pour l'eau
+   - Shader de vent pour les vêtements et cheveux
+
+Format : sprite sheets pour les particules, code de shaders pour Unity.

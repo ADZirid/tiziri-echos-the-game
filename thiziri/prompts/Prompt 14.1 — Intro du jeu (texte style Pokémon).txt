@@ -1,0 +1,18 @@
+Rédige l'intro complète du jeu "Tiziri : Échos du Tamazgha" en style texte défilant (comme les intros Pokémon), avec boîtes de dialogue successives.
+
+CONTENU :
+- Prologue mythologique sur le Tamazgha ancien
+- Les divinités (Anzar, Gurzil, Tanit, Ifri) et leur rôle
+- Le voile d'oubli qui corrompt les Jnoun
+- Présentation de Tiziri et de son village
+- L'aguerssif qui s'assèche
+- L'appel de l'ancien Thamin
+- Le départ de Tiziri
+
+CONTRAINTES :
+- 15-20 boîtes de dialogue
+- Style poétique et mythologique
+- Termes amazighs en italique avec traduction
+- Phrases courtes (max 2 lignes de 30 caractères)
+
+Format : boîte n°X + texte.

@@ -1,0 +1,11 @@
+Tileset pixel art 16-bit top-down (32x32) du biome "Targa n'Tziri" (l'Oasis du Clair de Lune), inspirée des oasis du Tafilalet et de Figuig.
+
+ÉLÉMENTS :
+- Eau : seguias (canaux d'irrigation), bassins turquoise, roseaux
+- Végétation : palmiers dattiers, lauriers roses, grenadiers, fleurs blanches
+- Ruines : colonnes numides effondrées, mosaïques romaines usées, stèles puniques
+- Sol : terre fertile sombre, sentiers de sable, graviers
+- Décoration : petites ponts de bois, jarres de fleur, ruches en terre, oiseaux
+
+Palette : turquoise, vert émeraude, rose pâle, ocre clair, touches d'or.
+Ambiance : luxuriante, magique, sereine.

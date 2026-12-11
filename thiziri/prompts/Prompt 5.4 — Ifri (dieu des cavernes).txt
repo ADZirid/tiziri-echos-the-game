@@ -1,0 +1,17 @@
+Sprite sheet pixel art 16-bit top-down (128x128) du boss "Ifri", divinité berbère des cavernes et du feu souterrain.
+
+DESCRIPTION :
+- Créature massive mi-humaine mi-roche, corps de pierre volcanique fissuré
+- Yeux de lave en fusion, crinière de flammes
+- Griffes de stalactites, bouche de grotte ardente
+- Symbole Tifinagh gravé sur le torse
+
+PHASES :
+- Idle (roche qui respire, 4 frames)
+- Crachat de lave (4 frames)
+- Frappe de poing (4 frames, séisme)
+- Invocation de stalactites (4 frames)
+- Forme de lave pure (4 frames)
+- Mort : se solidifie en statue (6 frames)
+
+Fond transparent.

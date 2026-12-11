@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Politique de Confidentialité — Tiziri : Échos du Tamazgha</title>
+  <meta name="description" content="Politique de confidentialité du site Tiziri : données personnelles, cookies, services tiers, sécurité, transferts internationaux et contact.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tiziri-game.example.com/pages/confidentialite.html">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Open+Sans:wght@400;600&family=Noto+Sans+Tifinagh:wght@400;500;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+
+  <style>
+    .legal { max-width: 820px; margin-inline: auto; }
+    .legal h2 { font-size: 1.5rem; color: var(--c-or); margin-top: 2.5rem; scroll-margin-top: 100px; }
+    .legal h3 { font-size: 1.1rem; color: var(--c-ocre); margin-top: 1.5rem; }
+    .legal p, .legal li { color: var(--c-texte-dim); }
+    .legal ul { list-style: disc; padding-left: 1.4rem; margin-bottom: 1rem; }
+    .legal li { margin-bottom: .4rem; }
+    .legal__toc { background: rgba(245,245,220,.04); border: 1px solid rgba(212,175,55,.3); border-radius: 12px; padding: 1.5rem; margin: 2rem 0; position: sticky; top: 90px; }
+    .legal__toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 2rem; }
+    .legal__toc a { color: var(--c-texte); }
+    .legal__toc a:hover { color: var(--c-or); }
+    .legal__callout { border-left: 4px solid var(--c-or); background: rgba(212,175,55,.08); padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin: 1.5rem 0; }
+    @media (max-width: 640px) { .legal__toc { position: static; } .legal__toc ol { columns: 1; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+  <div class="progress-bar" id="progressBar" aria-hidden="true"><span></span></div>
+
+  <header class="nav is-scrolled" id="nav">
+    <div class="nav__inner">
+      <a href="../index.html" class="nav__logo" id="logoTiziri" aria-label="Tiziri — Accueil">
+        <svg class="nav__logo-mark" viewBox="0 0 48 48" aria-hidden="true" width="40" height="40">
+          <path d="M24 3 L44 24 L24 45 L4 24 Z" fill="none" stroke="#D4AF37" stroke-width="2.5"/>
+          <path d="M24 12 L36 24 L24 36 L12 24 Z" fill="#C89B6B" opacity="0.85"/>
+          <circle cx="24" cy="24" r="4" fill="#1A1A1A"/>
+        </svg>
+        <span class="nav__logo-text">TIZIRI</span>
+      </a>
+      <button class="nav__burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__menu" id="navMenu" aria-label="Navigation principale">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="../index.html">Accueil</a></li>
+          <li><a class="nav__link" href="gameplay.html">Gameplay</a></li>
+          <li><a class="nav__link" href="telechargement.html">Téléchargement</a></li>
+          <li><a class="nav__link" href="about.html">À propos</a></li>
+        </ul>
+        <div class="nav__lang" role="group" aria-label="Choix de la langue">
+          <button class="nav__lang-btn is-active" data-lang="fr" aria-pressed="true">FR</button>
+          <button class="nav__lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="section" style="padding-top:calc(var(--nav-h) + 4rem)">
+      <div class="container">
+        <div class="legal">
+          <h1 class="section__title reveal" style="display:block">Politique de Confidentialité</h1>
+          <p class="reveal" style="color:var(--c-texte-dim)">Dernière mise à jour : <time datetime="2024-11-15">15 novembre 2024</time></p>
+
+          <nav class="legal__toc reveal" aria-label="Table des matières">
+            <h2 style="margin-top:0;font-size:1rem">Table des matières</h2>
+            <ol>
+              <li><a href="#intro">Introduction</a></li>
+              <li><a href="#responsable">Responsable du traitement</a></li>
+              <li><a href="#donnees">Données collectées</a></li>
+              <li><a href="#cookies">Cookies</a></li>
+              <li><a href="#tiers">Services tiers</a></li>
+              <li><a href="#securite">Sécurité des données</a></li>
+              <li><a href="#transferts">Transferts internationaux</a></li>
+              <li><a href="#modification">Modifications</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ol>
+          </nav>
+
+          <article class="reveal">
+            <h2 id="intro">1. Introduction</h2>
+            <p>La présente politique de confidentialité décrit comment <strong>Tiziri : Échos du Tamazgha</strong> collecte, utilise et protège vos informations lorsque vous consultez <code>tiziri-game.example.com</code>.</p>
+            <p>En utilisant ce site, vous acceptez les pratiques décrites ici. Vous pouvez à tout moment modifier vos préférences depuis le bandeau cookies.</p>
+          </article>
+
+          <article class="reveal">
+            <h2 id="responsable">2. Responsable du traitement</h2>
+            <div class="legal__callout">
+              <p style="margin:0"><strong>Équipe Tiziri</strong><br>
+              12, rue des Artisans — 1000 Tunis, Tunisie<br>
+              E-mail : <a href="mailto:contact@tiziri-game.example.com">contact@tiziri-game.example.com</a><br>
+              Représentant légal : Amina B., gérante</p>
+            </div>
+          </article>
+
+          <article class="reveal">
+            <h2 id="donnees">3. Données personnelles collectées</h2>
+            <h3>3.1 Via les formulaires</h3>
+            <ul>
+              <li><strong>Newsletter :</strong> adresse e-mail (double opt-in : vous recevez d'abord un e-mail de confirmation).</li>
+              <li><strong>Demandes RGPD :</strong> nom, e-mail, type et contenu de la demande.</li>
+            </ul>
+            <h3>3.2 Automatiquement</h3>
+            <ul>
+              <li>Journaux techniques (logs) : IP tronquée, horodatage, user-agent — conservés 7 jours à des fins de sécurité.</li>
+              <li>Statistiques de fréquentation anonymes, uniquement avec votre accord.</li>
+            </ul>
+            <h3>3.3 Dans le jeu</h3>
+            <ul>
+              <li>Sauvegardes locales stockées sur votre appareil uniquement.</li>
+              <li>Aucune donnée de jeu n'est transmise à nos serveurs.</li>
+            </ul>
+          </article>
+
+          <article class="reveal" id="cookies">
+            <h2>4. Cookies</h2>
+            <table class="specs" style="margin:1rem 0">
+              <thead>
+                <tr><th scope="col">Cookie</th><th scope="col">Type</th><th scope="col">Durée</th><th scope="col">Usage</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><code>tiziri_cookie_consent</code></td><td>Essentiel</td><td>12 mois</td><td>Mémorise votre choix de consentement</td></tr>
+                <tr><td><code>tiziri_lang</code></td><td>Essentiel</td><td>12 mois</td><td>Mémorise la langue choisie</td></tr>
+                <tr><td><code>_pk_id</code> (Matomo)</td><td>Mesure d'audience</td><td>13 mois</td><td>Statistiques anonymes de fréquentation</td></tr>
+                <tr><td><code>_fbp</code></td><td>Marketing</td><td>3 mois</td><td>Mesure de conversion publicitaire</td></tr>
+              </tbody>
+            </table>
+            <p>Les cookies <strong>essentiels</strong> ne nécessitent pas de consentement. Tous les autres sont désactivés tant que vous ne les avez pas acceptés.</p>
+            <p><button class="btn btn--secondary" id="reopenCookies">Modifier mes préférences cookies</button></p>
+          </article>
+
+          <article class="reveal">
+            <h2 id="tiers">5. Services tiers</h2>
+            <ul>
+              <li><strong>Google Fonts</strong> (polices) — transfert vers les États-Unis, clauses contractuelles types.</li>
+              <li><strong>cdnjs / jsDelivr</strong> (bibliothèques GSAP, Three.js) — aucune donnée personnelle collectée.</li>
+              <li><strong>Matomo (auto-hébergé)</strong> — mesure d'audience respectant le « do not track », IP anonymisée.</li>
+              <li><strong>Discord</strong> — si vous nous rejoignez, leur politique s'applique sur leur plateforme.</li>
+            </ul>
+            <p>Nous n'utilisons ni Google Analytics, ni publicité comportementale par défaut.</p>
+          </article>
+
+          <article class="reveal">
+            <h2 id="securite">6. Sécurité des données</h2>
+            <ul>
+              <li>Chiffrement <strong>HTTPS/TLS</strong> sur l'ensemble du site.</li>
+              <li>Accès restreint aux données, journalisés.</li>
+              <li>Sauvegardes chiffrées et testées mensuellement.</li>
+              <li>Procédure interne de notification en cas de violation (notification à la CNIL sous 72 h).</li>
+            </ul>
+          </article>
+
+          <article class="reveal">
+            <h2 id="transferts">7. Transferts internationaux</h2>
+            <p>Certaines ressources externes (polices, CDN) sont hébergées hors de l'Union européenne. Ces transferts reposent sur les <strong>clauses contractuelles types</strong> de la Commission européenne et sur des garanties appropriées conformément aux articles 44 et suivants du RGPD.</p>
+            <p>Nous n'effectuons aucun transfert de données personnelles vers des pays ne disposant pas d'un niveau de protection adéquat en dehors de ces cas.</p>
+          </article>
+
+          <article class="reveal">
+            <h2 id="modification">8. Modification de la politique</h2>
+            <p>Cette politique peut évoluer pour refléter les changements réglementaires ou techniques. Toute modification substantielle sera signalée par un bandeau visible sur le site pendant 30 jours et datée en haut de page.</p>
+          </article>
+
+          <article class="reveal">
+            <h2 id="contact">9. Contact</h2>
+            <div class="legal__callout">
+              <p style="margin:0">Pour toute question : <a href="mailto:confidentialite@tiziri-game.example.com">confidentialite@tiziri-game.example.com</a><br>
+              Pour exercer vos droits : voir le <a href="rgpd.html#exercer">formulaire RGPD</a>.</p>
+            </div>
+          </article>
+
+          <p class="reveal" style="margin-top:3rem">
+            <a href="rgpd.html" class="btn btn--secondary">Page RGPD →</a>
+            <a href="mentions-legales.html" class="btn btn--ghost" style="margin-left:.5rem">Mentions légales</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__bottom" style="border-top:1px solid rgba(245,245,220,.1)">
+      <div class="container">
+        <p>© 2024 Tiziri : Échos du Tamazgha. Tous droits réservés.</p>
+        <p class="footer__legal">
+          <a href="mentions-legales.html">Mentions légales</a> |
+          <a href="confidentialite.html">Politique de confidentialité</a> |
+          <a href="rgpd.html">RGPD</a> |
+          <a href="#" id="openCookies">Cookies</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Retour en haut de page" hidden>
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 6l-8 8 1.4 1.4L12 8.8l6.6 6.6L20 14z" fill="currentColor"/></svg>
+  </button>
+
+  <div class="cookies" id="cookieBanner" role="dialog" aria-labelledby="cookieTitle" hidden>
+    <div class="cookies__inner">
+      <div class="cookies__text">
+        <h2 class="cookies__title" id="cookieTitle">🍪 Cookies &amp; confidentialité</h2>
+        <p>Nous utilisons des cookies pour mesurer l'audience. <a href="confidentialite.html#cookies">En savoir plus</a>.</p>
+      </div>
+      <div class="cookies__actions">
+        <button class="btn btn--primary" data-cookie="all">Tout accepter</button>
+        <button class="btn btn--ghost" data-cookie="none">Tout refuser</button>
+        <button class="btn btn--secondary" data-cookie="custom">Personnaliser</button>
+      </div>
+    </div>
+    <div class="cookies__panel" id="cookiePanel" hidden>
+      <label class="cookies__opt"><input type="checkbox" checked disabled> <span><strong>Essentiels</strong> — requis au fonctionnement du site</span></label>
+      <label class="cookies__opt"><input type="checkbox" id="ckAnalytics"> <span><strong>Mesure d'audience</strong> — statistiques anonymes</span></label>
+      <label class="cookies__opt"><input type="checkbox" id="ckMarketing"> <span><strong>Marketing</strong> — publicité personnalisée</span></label>
+      <button class="btn btn--primary" data-cookie="save">Enregistrer mes choix</button>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+  <script src="../js/background-3d.js" defer></script>
+  <script src="../js/animations.js" defer></script>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

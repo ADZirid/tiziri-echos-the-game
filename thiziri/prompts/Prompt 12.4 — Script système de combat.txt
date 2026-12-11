@@ -1,0 +1,21 @@
+Agis comme un développeur Unity expert C#. Écris le script complet "CombatSystem.cs" pour le jeu "Tiziri : Échos du Tamazgha".
+
+FONCTIONNALITÉS :
+- Gestion des PV du joueur et des ennemis
+- Calcul des dégâts selon l'arme équipée (flissa, takouba, nimcha, koumiya)
+- Système de défense selon le bouclier équipé (tarsga, adourrif)
+- Coups critiques
+- Résistances élémentaires (feu, eau, sable, glace)
+- Effets de statut (poison, brûlure, gel, ralentissement)
+- Knockback lors des attaques
+- Invincibilité temporaire après dégâts (i-frames)
+- Mort du joueur et game over
+- Drop d'items à la mort des ennemis
+
+EXIGENCES :
+- Code C# propre, commenté en français
+- Compatible Unity 2022 LTS
+- Utilise ScriptableObject pour les stats des armes/armures
+- Pattern Observer pour les événements de combat
+
+Donne le script complet + les ScriptableObject associés.

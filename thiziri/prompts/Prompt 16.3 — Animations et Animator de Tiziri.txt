@@ -1,0 +1,29 @@
+Dans Unity :
+
+1. CRÉER L'ANIMATION IDLE :
+   - Window → Animation → Animation
+   - Create New Clip → "Tiziri_Idle"
+   - Glisse les 4 frames d'idle face dans la timeline
+   - Sample : 8 (frames par seconde)
+   - Loop : coché
+   - Sauvegarde
+
+2. CRÉER LES AUTRES ANIMATIONS :
+   - Tiziri_WalkFace (6 frames, 12 fps)
+   - Tiziri_WalkBack (6 frames, 12 fps)
+   - Tiziri_WalkLeft (6 frames, 12 fps)
+   - Tiziri_WalkRight (6 frames, 12 fps)
+   - Tiziri_AttackFace (4 frames, 16 fps)
+   - Tiziri_Hurt (2 frames, 8 fps)
+   - Tiziri_Death (4 frames, 8 fps)
+
+3. CONFIGURER L'ANIMATOR :
+   - Ajoute tous les clips comme states
+   - Idle = state par défaut
+   - Crée les transitions :
+     * Idle → Walk : condition "isMoving = true"
+     * Walk → Idle : condition "isMoving = false"
+     * Idle → Attack : condition "isAttacking = true"
+     * Attack → Idle : condition "isAttacking = false" (après l'animation)
+     * Any State → Hurt : condition "isHurt = true"
+     * Any State → Death : condition "isDead = true"

@@ -1,0 +1,15 @@
+Sprite sheet pixel art 16-bit top-down (64x64) d'une Ghoulah (ogresse des cimetières du folklore maghrébin).
+
+DESCRIPTION :
+- Femme décharnée à la peau gris-vert, cheveux longs emmêlés, yeux rouges brillants
+- Vêtements en lambeaux, griffes longues, bouche pleine de dents pointues
+- Posture voûtée, mouvements saccadés
+
+ANIMATIONS :
+- Idle (4 frames)
+- Marche (6 frames, démarche bizarre)
+- Attaque griffes (4 frames)
+- Hurlement (2 frames)
+- Mort (4 frames, s'effondre en poussière)
+
+Fond transparent.

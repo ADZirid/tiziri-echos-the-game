@@ -1,0 +1,11 @@
+Tileset pixel art 16-bit top-down (32x32) du biome "Adrar n'Udfel" (la Montagne de Neige), inspiré du Haut Atlas marocain et de l'Aurès algérien.
+
+ÉLÉMENTS :
+- Sol : neige tassée, glace, roche nue, sentiers de montagne
+- Végétation : cèdres de l'Atlas enneigés, genévriers, buissons secs
+- Architecture : marabouts blancs (sidi) avec dômes, sanctuaires en pierre sèche, refuges de bergers
+- Éléments naturels : cascades gelées, stalactites, crevasses, ponts de corde
+- Décoration : pierres à cupules, cairns, drapeaux de prière colorés
+
+Palette : blanc bleuté, gris ardoise, bleu glacier, touches de rouge des drapeaux.
+Ambiance : froide, sacrée, vertigineuse.

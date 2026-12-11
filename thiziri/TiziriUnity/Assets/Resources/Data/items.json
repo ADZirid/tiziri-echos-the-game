@@ -1,0 +1,572 @@
+{
+ "items": [
+  {
+   "id": "flissa",
+   "name": "Flissa",
+   "cat": "weapon",
+   "dmg": 2,
+   "speed": 1.0,
+   "reach": 1.0,
+   "crit": 0.06,
+   "knock": 4,
+   "price": 0,
+   "rarity": "commune",
+   "desc": "Sabre kabyle à la lame longue et fine, poignée de bois et de laiton. Forgé par Massin pour la gardienne."
+  },
+  {
+   "id": "takouba",
+   "name": "Takouba",
+   "cat": "weapon",
+   "dmg": 3,
+   "speed": 0.85,
+   "reach": 1.35,
+   "crit": 0.05,
+   "knock": 6,
+   "price": 0,
+   "rarity": "rare",
+   "recipe": "fer:3,cuir:1",
+   "forge": 30,
+   "desc": "Longue épée droite touareg à double tranchant, poignée en croix. Lente mais puissante."
+  },
+  {
+   "id": "nimcha",
+   "name": "Nimcha",
+   "cat": "weapon",
+   "dmg": 2,
+   "speed": 1.3,
+   "reach": 1.0,
+   "crit": 0.2,
+   "knock": 3,
+   "price": 0,
+   "rarity": "rare",
+   "recipe": "fer:2,argent:1",
+   "forge": 40,
+   "desc": "Sabre courbe du Maroc, garde protégeant les doigts. Rapide, coups critiques fréquents."
+  },
+  {
+   "id": "koumiya",
+   "name": "Koumiya",
+   "cat": "weapon",
+   "dmg": 1,
+   "speed": 1.7,
+   "reach": 0.75,
+   "crit": 0.1,
+   "knock": 2,
+   "status": "poison",
+   "statusChance": 0.35,
+   "price": 0,
+   "rarity": "peu commune",
+   "recipe": "argent:1,cuir:1,venin_vipere:1",
+   "forge": 20,
+   "desc": "Poignard courbe porté à la ceinture. Très rapide ; sa lame enduite empoisonne."
+  },
+  {
+   "id": "djaffa",
+   "name": "Djaffa",
+   "cat": "weapon",
+   "dmg": 3,
+   "speed": 0.6,
+   "reach": 1,
+   "ranged": true,
+   "proj": "bullet",
+   "crit": 0.1,
+   "knock": 5,
+   "price": 0,
+   "rarity": "épique",
+   "desc": "Pistolet kabyle au long canon, crosse sculptée incrustée d'argent. Attaque à distance."
+  },
+  {
+   "id": "lance",
+   "name": "Lance de berger (tazrut)",
+   "cat": "weapon",
+   "dmg": 2,
+   "speed": 1.0,
+   "reach": 1.8,
+   "crit": 0.05,
+   "knock": 7,
+   "price": 0,
+   "rarity": "rare",
+   "desc": "Longue lance en bois de laurier à pointe de fer forgé. Grande allonge."
+  },
+  {
+   "id": "tabarzin",
+   "name": "Tabarzin",
+   "cat": "weapon",
+   "dmg": 4,
+   "speed": 0.7,
+   "reach": 1.1,
+   "crit": 0.08,
+   "knock": 10,
+   "price": 0,
+   "rarity": "épique",
+   "recipe": "fer:4,cedre:2",
+   "forge": 60,
+   "desc": "Petite hache d'arme à double tranchant. Lente, mais repousse tout ce qu'elle frappe."
+  },
+  {
+   "id": "tarsga",
+   "name": "Tarsga",
+   "cat": "shield",
+   "block": 0.25,
+   "resist": "sand",
+   "price": 0,
+   "rarity": "rare",
+   "desc": "Grand bouclier rond touareg en cuir rouge orné de motifs géométriques. Résiste au sable.",
+   "def": 2
+  },
+  {
+   "id": "adourrif",
+   "name": "Adourrif",
+   "cat": "shield",
+   "block": 0.2,
+   "resist": "fire",
+   "price": 120,
+   "rarity": "peu commune",
+   "desc": "Bouclier rond kabyle de cuir et de laiton, frappé de croix berbères. Résiste au feu.",
+   "def": 1
+  },
+  {
+   "id": "pise",
+   "name": "Bouclier de pisé",
+   "cat": "shield",
+   "block": 0.12,
+   "price": 0,
+   "rarity": "commune",
+   "desc": "Petit bouclier de terre cuite renforcée. Modeste mais solide.",
+   "def": 1
+  },
+  {
+   "id": "burnous",
+   "name": "Burnous de laine",
+   "cat": "armor",
+   "cold": true,
+   "price": 0,
+   "rarity": "peu commune",
+   "desc": "Burnous épais en laine brute. Armure légère qui protège du froid de l'Atlas.",
+   "def": 1
+  },
+  {
+   "id": "gilet",
+   "name": "Gilet de cuir tressé",
+   "cat": "armor",
+   "price": 0,
+   "rarity": "peu commune",
+   "recipe": "cuir:3",
+   "forge": 25,
+   "desc": "Gilet de cuir tressé serré. Armure moyenne.",
+   "def": 2
+  },
+  {
+   "id": "cotte",
+   "name": "Cotte de mailles d'argent",
+   "cat": "armor",
+   "resist": "ice",
+   "price": 0,
+   "rarity": "épique",
+   "recipe": "argent:4,fer:2",
+   "forge": 80,
+   "desc": "Cotte de mailles d'argent façonnée comme un bijou kabyle. Armure lourde, résiste au gel.",
+   "def": 3
+  },
+  {
+   "id": "tagelmust_beni",
+   "name": "Tagelmust béni",
+   "cat": "armor",
+   "slot": "head",
+   "hearts": 1,
+   "manaRegen": 0.15,
+   "statusChance": 0.4,
+   "price": 0,
+   "rarity": "légendaire",
+   "desc": "Voile-turban indigo béni par le marabout. Un cœur de plus, mana qui revient, résiste aux malédictions.",
+   "def": 1
+  },
+  {
+   "id": "khomsa",
+   "name": "Amulette de khomsa",
+   "cat": "amulet",
+   "statusChance": 0.3,
+   "price": 0,
+   "rarity": "rare",
+   "desc": "Main de Fatma en argent. Protège du mauvais œil : réduit les effets de statut.",
+   "def": 1
+  },
+  {
+   "id": "ambre",
+   "name": "Collier d'ambre",
+   "cat": "amulet",
+   "manaRegen": 0.25,
+   "price": 150,
+   "rarity": "rare",
+   "desc": "Collier de perles d'ambre. Protection spirituelle : le mana se régénère plus vite.",
+   "def": 0
+  },
+  {
+   "id": "the_menthe",
+   "name": "Thé à la menthe",
+   "cat": "consumable",
+   "heal": 4,
+   "price": 15,
+   "desc": "Un verre de thé brûlant à la menthe fraîche. Restaure 2 cœurs."
+  },
+  {
+   "id": "dattes",
+   "name": "Dattes mejhoul",
+   "cat": "consumable",
+   "stamina": 100,
+   "heal": 1,
+   "price": 10,
+   "desc": "Une grappe de dattes. Restaure toute l'énergie."
+  },
+  {
+   "id": "couscous",
+   "name": "Couscous",
+   "cat": "consumable",
+   "heal": 12,
+   "price": 40,
+   "desc": "Un bol de couscous aux légumes. Restaure beaucoup de PV."
+  },
+  {
+   "id": "tabunt",
+   "name": "Pain tabunt",
+   "cat": "consumable",
+   "heal": 2,
+   "stamina": 40,
+   "price": 8,
+   "desc": "Galette de pain traditionnel cuite sur la pierre. Petit bonus."
+  },
+  {
+   "id": "lait_chamelle",
+   "name": "Lait de chamelle",
+   "cat": "consumable",
+   "mana": 8,
+   "price": 25,
+   "desc": "Une outre de lait de chamelle. Restaure le mana."
+  },
+  {
+   "id": "miel",
+   "name": "Miel de jujubier",
+   "cat": "consumable",
+   "effect": "atk",
+   "buffTime": 25,
+   "heal": 1,
+   "price": 45,
+   "desc": "Petit pot de miel rare. Attaque renforcée un moment."
+  },
+  {
+   "id": "figues",
+   "name": "Figues de Barbarie",
+   "cat": "consumable",
+   "heal": 2,
+   "effect": "cleanse",
+   "price": 12,
+   "desc": "Fruit du figuier de Barbarie. Guérit poison, brûlure et gel."
+  },
+  {
+   "id": "argan",
+   "name": "Huile d'argan",
+   "cat": "consumable",
+   "heal": 6,
+   "price": 35,
+   "desc": "Petit flacon d'huile d'argan. Guérison.",
+   "recipe": "herbe_argan:2",
+   "forge": 10
+  },
+  {
+   "id": "henne",
+   "name": "Poudre de henné",
+   "cat": "consumable",
+   "effect": "atk",
+   "buffTime": 40,
+   "price": 50,
+   "desc": "Sachet de henné. Les motifs tracés sur les mains renforcent l'attaque."
+  },
+  {
+   "id": "sel_atlas",
+   "name": "Sel de l'Atlas",
+   "cat": "consumable",
+   "effect": "def",
+   "buffTime": 40,
+   "price": 50,
+   "desc": "Cristal de sel des montagnes. Défense renforcée."
+  },
+  {
+   "id": "eau_aguerssif",
+   "name": "Eau d'aguerssif",
+   "cat": "consumable",
+   "effect": "manafull",
+   "heal": 2,
+   "price": 0,
+   "desc": "Fiole bleue puisée à une source sacrée. Mana au maximum."
+  },
+  {
+   "id": "benjoin",
+   "name": "Fumigation de benjoin",
+   "cat": "consumable",
+   "effect": "cleanse",
+   "price": 30,
+   "desc": "Encens de benjoin. Dissipe malédictions et effets de statut."
+  },
+  {
+   "id": "lampe",
+   "name": "Lampe à huile (mesbah)",
+   "cat": "tool",
+   "stack": 1,
+   "desc": "Lampe en terre cuite. Éclaire les grottes sombres (F pour l'allumer ou l'éteindre)."
+  },
+  {
+   "id": "corde",
+   "name": "Corde en crin (tighirt)",
+   "cat": "tool",
+   "stack": 1,
+   "desc": "Corde solide. Permet de franchir les crevasses grâce aux points d'ancrage."
+  },
+  {
+   "id": "tapis",
+   "name": "Tapis magique miniature",
+   "cat": "tool",
+   "stack": 1,
+   "desc": "Un tapis qui se déroule et vole un court instant au-dessus des vides, de l'eau et des sables."
+  },
+  {
+   "id": "gasba",
+   "name": "Gasba",
+   "cat": "tool",
+   "stack": 1,
+   "desc": "Flûte en roseau. Joue des mélodies anciennes (4 notes avec les flèches)."
+  },
+  {
+   "id": "osselets",
+   "name": "Osselets de divination",
+   "cat": "tool",
+   "stack": 1,
+   "desc": "Les osselets de la devineresse. Révèlent les passages cachés."
+  },
+  {
+   "id": "caillou",
+   "name": "Caillou porte-bonheur",
+   "cat": "quest",
+   "stack": 1,
+   "desc": "Un caillou peint d'un losange rouge par Tafsut. « Pour que tu reviennes. »"
+  },
+  {
+   "id": "laine",
+   "name": "Laine brute",
+   "cat": "resource",
+   "price": 12,
+   "desc": "Touffe de laine brute."
+  },
+  {
+   "id": "cuir",
+   "name": "Cuir tanné",
+   "cat": "resource",
+   "price": 20,
+   "desc": "Rouleau de cuir tanné. Utile à la forge."
+  },
+  {
+   "id": "fer",
+   "name": "Fer brut",
+   "cat": "resource",
+   "price": 25,
+   "desc": "Minerai de fer. Utile à la forge."
+  },
+  {
+   "id": "argent",
+   "name": "Argent brut",
+   "cat": "resource",
+   "price": 40,
+   "desc": "Pépite d'argent. Les bijoutiers kabyles en font des merveilles."
+  },
+  {
+   "id": "cedre",
+   "name": "Bois de cèdre",
+   "cat": "resource",
+   "price": 18,
+   "desc": "Bûche de cèdre de l'Atlas."
+  },
+  {
+   "id": "herbes",
+   "name": "Herbes sèches",
+   "cat": "resource",
+   "price": 8,
+   "desc": "Botte d'herbes séchées."
+  },
+  {
+   "id": "sel",
+   "name": "Cristaux de sel",
+   "cat": "resource",
+   "price": 10,
+   "desc": "Cristaux de sel brut."
+  },
+  {
+   "id": "sable_magique",
+   "name": "Sable magique",
+   "cat": "resource",
+   "price": 35,
+   "desc": "Fiole de sable doré qui murmure."
+  },
+  {
+   "id": "essence_djinn",
+   "name": "Essence de djinn",
+   "cat": "resource",
+   "price": 30,
+   "desc": "Fiole violette laissée par un Jinn libéré du voile."
+  },
+  {
+   "id": "pierre_ifri",
+   "name": "Pierre d'Ifri",
+   "cat": "relic",
+   "stack": 1,
+   "desc": "Cristal de lave noire veiné de feu, gravé d'un Tifinagh ancien. Confère le Feu d'Ifri."
+  },
+  {
+   "id": "miroir_tanit",
+   "name": "Miroir de Tanit",
+   "cat": "relic",
+   "stack": 1,
+   "desc": "Miroir de bronze au symbole de Tanit. Confère le Souffle de Tanit (guérison)."
+  },
+  {
+   "id": "larme_anzar",
+   "name": "Larme d'Anzar",
+   "cat": "relic",
+   "stack": 1,
+   "desc": "Goutte d'eau cristallisée en saphir dans une cage d'argent. Confère la Glace d'Anzar."
+  },
+  {
+   "id": "corne_gurzil",
+   "name": "Corne de Gurzil",
+   "cat": "relic",
+   "stack": 1,
+   "desc": "Corne de taureau en or massif gravée de Tifinagh. Confère le Sable de Gurzil."
+  },
+  {
+   "id": "sceptre",
+   "name": "Sceptre du Tamazgha",
+   "cat": "relic",
+   "stack": 1,
+   "desc": "Les quatre reliques unies en un bâton sacré."
+  },
+  {
+   "id": "bouclier_corail",
+   "name": "Bouclier de corail",
+   "cat": "shield",
+   "block": 0.2,
+   "resist": "water",
+   "stack": 1,
+   "rarity": "rare",
+   "desc": "Bouclier de bois clouté de branches de corail rouge. Pare souvent les coups et protège de l'eau.",
+   "def": 2
+  },
+  {
+   "id": "amulette_nacre",
+   "name": "Amulette de nacre",
+   "cat": "amulet",
+   "manaRegen": 0.12,
+   "resist": "water",
+   "stack": 1,
+   "rarity": "rare",
+   "desc": "Coquillage poli monté sur un fil d'argent. Le mana revient plus vite ; protège de l'eau.",
+   "def": 1
+  },
+  {
+   "id": "gandoura_indigo",
+   "name": "Gandoura indigo",
+   "cat": "armor",
+   "sand": true,
+   "resist": "sand",
+   "stack": 1,
+   "rarity": "rare",
+   "desc": "Longue robe teinte à l'indigo des tisserands du désert. Protège du sable et de la chaleur.",
+   "def": 3
+  },
+  {
+   "id": "takouba_ahaggar",
+   "name": "Takouba de l'Ahaggar",
+   "cat": "weapon",
+   "dmg": 5,
+   "speed": 1.05,
+   "reach": 1.1,
+   "crit": 0.12,
+   "stack": 1,
+   "rarity": "légendaire",
+   "desc": "Longue épée droite à garde en croix, forgée par les forgerons du massif. L'arme la plus redoutable de Tiziri."
+  },
+  {
+   "id": "signe_tanit",
+   "name": "Stèle au signe de Tanit",
+   "cat": "quest",
+   "stack": 1,
+   "desc": "Petite stèle gravée d'un triangle, d'une barre et d'un disque. Offerte par Tanit apaisée : un cœur de plus, et la marée ne retient plus Tiziri."
+  },
+  {
+   "id": "croissant_argent",
+   "name": "Croissant d'Auyyr",
+   "cat": "quest",
+   "stack": 1,
+   "desc": "Le croissant de lune d'Auyyr, que portait Ahilal. Tiède comme une braise : ta lampe éclaire plus loin."
+  },
+  {
+   "id": "venin_scorpion",
+   "cat": "resource",
+   "name": "Venin de scorpion",
+   "stack": 99,
+   "price": 30,
+   "desc": "Fiole de venin d'Aqrab, verdâtre et épais. Les herboristes en tirent la thériaque."
+  },
+  {
+   "id": "venin_vipere",
+   "cat": "resource",
+   "name": "Venin de vipère",
+   "stack": 99,
+   "price": 35,
+   "desc": "Quelques gouttes du venin d'Af'as, la vipère cornue. Une lame qui en est enduite empoisonne."
+  },
+  {
+   "id": "herbe_argan",
+   "cat": "resource",
+   "name": "Herbe d'argan",
+   "stack": 99,
+   "price": 20,
+   "desc": "Rameau d'arganier et ses fruits. On en presse une huile qui guérit."
+  },
+  {
+   "id": "theriaque",
+   "cat": "consumable",
+   "name": "Thériaque d'Aqrab",
+   "stack": 99,
+   "price": 40,
+   "heal": 3,
+   "effect": "cleanse",
+   "recipe": "venin_scorpion:2,herbe_argan:1",
+   "forge": 15,
+   "desc": "Contrepoison des anciens herboristes : guérit poison, brûlure et gel, et rend un cœur et demi."
+  }
+ ],
+ "shops": {
+  "merchant": [
+   "the_menthe",
+   "dattes",
+   "tabunt",
+   "couscous",
+   "lait_chamelle",
+   "figues",
+   "argan",
+   "benjoin",
+   "henne",
+   "sel_atlas",
+   "miel",
+   "adourrif",
+   "ambre",
+   "cuir",
+   "fer"
+  ],
+  "yemna": [
+   "the_menthe",
+   "argan",
+   "figues",
+   "benjoin",
+   "herbes"
+  ]
+ }
+}

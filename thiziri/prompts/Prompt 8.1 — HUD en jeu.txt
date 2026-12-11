@@ -1,0 +1,12 @@
+Sprite sheet pixel art 16-bit des éléments du HUD (interface en jeu) style amazigh.
+
+ÉLÉMENTS (fond transparent) :
+1. BARRE DE VIE : 5 cœurs stylisés en forme de losanges berbères rouges (style Zelda mais motifs Tifinagh)
+2. BARRE DE MANA : sablier de sable turquoise avec cadre en laiton
+3. BARRE D'ENDURANCE : soleil stylisé qui se remplit
+4. MINI-MAP circulaire avec bordure en motifs géométriques berbères
+5. ICÔNES D'INVENTAIRE RAPIDE (6 slots) avec bordures en terre cuite
+6. COMPTEUR DE DIRHAMS avec icône de pièce
+7. INDICATEUR DE QUÊTE (petit parchemin avec Tifinagh)
+
+Palette : terracotta, indigo, or, turquoise. Motifs récurrents : losanges, triangles, croix berbères.

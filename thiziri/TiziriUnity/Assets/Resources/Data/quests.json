@@ -1,0 +1,332 @@
+{
+ "quests": [
+  {
+   "id": "aguerssif",
+   "title": "Retrouver l'aguerssif, la source sacrée",
+   "desc": "La source sacrée du ksar se meurt. Retrouve les quatre reliques des anciennes divinités : Ifri, Tanit, Anzar et Gurzil."
+  },
+  {
+   "id": "flissa",
+   "title": "La flissa de Massin",
+   "desc": "Massin le forgeron a préparé une arme pour la gardienne. Va le voir à l'est du ksar."
+  },
+  {
+   "id": "caillou",
+   "title": "Le caillou porte-bonheur",
+   "desc": "Tafsut t'a confié un caillou peint. Promets-lui de revenir."
+  },
+  {
+   "id": "relic_ifri",
+   "title": "La Pierre d'Ifri",
+   "desc": "Dans les grottes d'Agadir n'Yelli, le dieu des cavernes garde la première relique."
+  },
+  {
+   "id": "relic_tanit",
+   "title": "Le Miroir de Tanit",
+   "desc": "L'oasis de Targa n'Tziri cache le miroir de la déesse de la fertilité."
+  },
+  {
+   "id": "relic_anzar",
+   "title": "La Larme d'Anzar",
+   "desc": "Sur les cimes d'Adrar n'Udfel, le dieu de la pluie s'est figé de colère."
+  },
+  {
+   "id": "relic_gurzil",
+   "title": "La Corne de Gurzil",
+   "desc": "Au cœur du désert de la Fiancée, le dieu-taureau de la guerre attend."
+  },
+  {
+   "id": "captifs",
+   "title": "Les captifs du voile",
+   "desc": "Des habitants du Tamazgha sont retenus dans les donjons. Libère-les : chacun te donnera sa baraka."
+  },
+  {
+   "id": "citadel",
+   "title": "La Citadelle de la Terre",
+   "desc": "Avec les quatre reliques, franchis la porte du nord du ksar et affronte Antée, fils de la Terre."
+  },
+  {
+   "id": "echo_tanit",
+   "title": "Les larmes de Tanit",
+   "desc": "Sous la Corniche d'Alger, une voix pleure dans les grottes marines. Descends jusqu'au sanctuaire englouti en surveillant la marée."
+  },
+  {
+   "id": "echo_lune",
+   "title": "La Lune noire de l'Ahaggar",
+   "desc": "Au cœur du massif volcanique, une ombre boit la lumière de la lune. Rallume les braseros du cratère et garde ta lampe allumée."
+  }
+ ],
+ "puzzles": [
+  {
+   "id": "p_caves1",
+   "symbols": "ⴰⵔⵣⵉⵎⵏⵡⵢⵍ",
+   "sequence": "ⵣⵔⵎ",
+   "hint": "Trois stèles, trois signes : suis l'ordre des points.",
+   "reward": [
+    "notify:La porte de pierre s'ébranle..."
+   ]
+  },
+  {
+   "id": "p_caves6",
+   "symbols": "ⵏⴰⵢⵍⴽⴳⵙⵣⵔ",
+   "sequence": "ⵏⴰⵢⵍ",
+   "hint": "Quatre signes gravés par les anciens.",
+   "reward": [
+    "notify:Un coffre apparaît !"
+   ]
+  },
+  {
+   "id": "p_oasis1",
+   "symbols": "ⵡⵉⵣⴰⵔⵎⵏⵢⵍ",
+   "sequence": "ⵡⵉⵣ",
+   "hint": "Les signes de l'eau, de la vie et de l'homme libre.",
+   "reward": [
+    "notify:L'eau de la seguia chante doucement."
+   ]
+  },
+  {
+   "id": "p_oasis6",
+   "symbols": "ⵙⴳⴽⵎⵣⴰⵔⵉⵏ",
+   "sequence": "ⵙⴳⴽⵎ",
+   "hint": "Quatre signes au bord du bassin.",
+   "reward": [
+    "notify:Un coffre apparaît !"
+   ]
+  },
+  {
+   "id": "p_atlas1",
+   "symbols": "ⵔⵢⵏⵣⴰⵉⵎⵡⵍ",
+   "sequence": "ⵔⵢⵏ",
+   "hint": "Le silence de l'Atlas est pesant...",
+   "reward": [
+    "notify:La glace craque et la porte s'ouvre."
+   ]
+  },
+  {
+   "id": "p_atlas6",
+   "symbols": "ⵍⵣⴰⵡⵔⵉⵎⵏⵙ",
+   "sequence": "ⵍⵣⴰⵡ",
+   "hint": "Quatre stèles sous la neige.",
+   "reward": [
+    "notify:Un coffre apparaît !"
+   ]
+  },
+  {
+   "id": "p_desert1",
+   "symbols": "ⴽⵙⵉⵣⴰⵔⵎⵏⵢ",
+   "sequence": "ⴽⵙⵉ",
+   "hint": "Un vent chaud souffle du désert...",
+   "reward": [
+    "notify:Le sable glisse : un passage s'ouvre."
+   ]
+  },
+  {
+   "id": "p_desert6",
+   "symbols": "ⵎⵏⵔⵣⴰⵉⵡⵢⵍ",
+   "sequence": "ⵎⵏⵔⵣ",
+   "hint": "Les signes de la Fiancée du désert.",
+   "reward": [
+    "notify:Un coffre apparaît !"
+   ]
+  },
+  {
+   "id": "p_citadel",
+   "symbols": "ⵣⴰⵔⵉⵎⵏⵡⵢⵍ",
+   "sequence": "ⵣⴰⵔⵉⵎ",
+   "hint": "Le nom de la mémoire, en cinq signes.",
+   "reward": [
+    "notify:La citadelle reconnaît la gardienne."
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": "t0",
+   "name": "Bras du forgeron",
+   "branch": "tazmert",
+   "tier": 0,
+   "cost": 1,
+   "effect": "atk",
+   "value": 1,
+   "desc": "+1 aux dégâts de toutes les armes."
+  },
+  {
+   "id": "t1",
+   "name": "Œil du faucon",
+   "branch": "tazmert",
+   "tier": 1,
+   "cost": 1,
+   "req": "t0",
+   "effect": "crit",
+   "value": 0.1,
+   "desc": "+10 % de chances de coup critique."
+  },
+  {
+   "id": "t2",
+   "name": "Cœur de l'Atlas",
+   "branch": "tazmert",
+   "tier": 2,
+   "cost": 2,
+   "req": "t1",
+   "effect": "hearts",
+   "value": 1,
+   "desc": "+1 cœur."
+  },
+  {
+   "id": "t3",
+   "name": "Fureur de Gurzil",
+   "branch": "tazmert",
+   "tier": 3,
+   "cost": 2,
+   "req": "t2",
+   "effect": "atk",
+   "value": 1,
+   "desc": "+1 aux dégâts de toutes les armes."
+  },
+  {
+   "id": "l0",
+   "name": "Souffle de Tiziri",
+   "branch": "tafat",
+   "tier": 0,
+   "cost": 1,
+   "effect": "mana",
+   "value": 2,
+   "desc": "Le sablier de mana contient plus de sable (+4 mana)."
+  },
+  {
+   "id": "l1",
+   "name": "Prière du soir",
+   "branch": "tafat",
+   "tier": 1,
+   "cost": 1,
+   "req": "l0",
+   "effect": "regen",
+   "value": 0.2,
+   "desc": "Le mana revient plus vite."
+  },
+  {
+   "id": "l2",
+   "name": "Pleine lune",
+   "branch": "tafat",
+   "tier": 2,
+   "cost": 2,
+   "req": "l1",
+   "effect": "magic",
+   "value": 1,
+   "desc": "+1 à la puissance des sorts et des soins."
+  },
+  {
+   "id": "l3",
+   "name": "Bénédiction des ancêtres",
+   "branch": "tafat",
+   "tier": 3,
+   "cost": 2,
+   "req": "l2",
+   "effect": "hearts",
+   "value": 1,
+   "desc": "+1 cœur."
+  },
+  {
+   "id": "v0",
+   "name": "Pas léger",
+   "branch": "adu",
+   "tier": 0,
+   "cost": 1,
+   "effect": "dash",
+   "value": 0.15,
+   "desc": "La roulade rend invulnérable plus longtemps."
+  },
+  {
+   "id": "v1",
+   "name": "Peau de cuir",
+   "branch": "adu",
+   "tier": 1,
+   "cost": 1,
+   "req": "v0",
+   "effect": "def",
+   "value": 1,
+   "desc": "+1 défense."
+  },
+  {
+   "id": "v2",
+   "name": "Tapis docile",
+   "branch": "adu",
+   "tier": 2,
+   "cost": 2,
+   "req": "v1",
+   "effect": "carpet",
+   "value": 1.5,
+   "desc": "Le tapis magique vole 1,5 s de plus."
+  },
+  {
+   "id": "v3",
+   "name": "Vent du sud",
+   "branch": "adu",
+   "tier": 3,
+   "cost": 2,
+   "req": "v2",
+   "effect": "def",
+   "value": 1,
+   "desc": "+1 défense."
+  },
+  {
+   "id": "t4",
+   "name": "Colère de la lune noire",
+   "branch": "tazmert",
+   "tier": 4,
+   "cost": 3,
+   "req": "t3",
+   "effect": "crit",
+   "value": 0.15,
+   "cond": "boss_ahilal_dead",
+   "lock": "après Ahilal",
+   "desc": "+15 % de chances de coup critique."
+  },
+  {
+   "id": "l4",
+   "name": "Source de Tanit",
+   "branch": "tafat",
+   "tier": 4,
+   "cost": 3,
+   "req": "l3",
+   "effect": "hearts",
+   "value": 1,
+   "cond": "boss_tanit_dead",
+   "lock": "après Tanit",
+   "desc": "+1 cœur. La source apaisée garde la gardienne en vie."
+  },
+  {
+   "id": "v4",
+   "name": "Pied sûr",
+   "branch": "adu",
+   "tier": 4,
+   "cost": 3,
+   "req": "v3",
+   "effect": "steady",
+   "value": 1,
+   "cond": "boss_gurzil_dead",
+   "lock": "après Gurzil",
+   "desc": "Ni les dunes, ni l'estran, ni la marée ne ralentissent plus Tiziri."
+  }
+ ],
+ "melodies": {
+  "memoire": [
+   "0",
+   "3",
+   "1",
+   "2"
+  ],
+  "vent": [
+   "1",
+   "1",
+   "3",
+   "0"
+  ],
+  "pluie": [
+   "2",
+   "0",
+   "2",
+   "0"
+  ]
+ }
+}

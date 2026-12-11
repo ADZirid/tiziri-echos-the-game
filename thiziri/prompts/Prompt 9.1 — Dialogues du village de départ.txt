@@ -1,0 +1,43 @@
+Rédige TOUS les dialogues texte du village "Tighremt n'Wass" (zone de départ) pour le jeu "Tiziri : Échos du Tamazgha".
+
+CONTRAINTES :
+- Style Pokémon DS : phrases courtes (max 2 lignes de 30 caractères par boîte)
+- Ton : chaleureux, mystérieux, mythologique
+- Utilise les termes amazighs en italique avec traduction entre parenthèses la première fois
+- Chaque PNJ doit avoir 3-5 répliques différentes
+
+PNJ À DIALOGUER :
+
+1. THAMIN (l'ancien) :
+   - Dialogue d'introduction (il confie la quête à Tiziri)
+   - Dialogue sur l'aguerssif asséchée
+   - Dialogue sur les Jnoun corrompus
+   - Dialogue après obtention de la flissa
+   - Dialogue d'adieu au départ
+
+2. YEMNA (la guérisseuse) :
+   - Dialogue d'accueil
+   - Explication sur les herbes
+   - Offre un thé à la menthe (premier objet)
+   - Dialogue sur les tatouages de Tiziri
+
+3. MASSIN (le forgeron) :
+   - Dialogue d'accueil
+   - Remise de la FLISSA (arme de départ)
+   - Explication sur les armes maghrébines
+   - Dialogue sur la takouba et la nimcha
+
+4. TIZIRI (la petite sœur) :
+   - Dialogue affectueux
+   - Offre un petit caillou porte-bonheur
+   - Dialogue triste au départ
+
+5. MARCHAND AMBULANT :
+   - Dialogue commercial
+   - Explication sur la monnaie (dirhams et dinars)
+   - Vente de consommables
+
+6. HABITANTS GÉNÉRIQUES (3 villageois) :
+   - Dialogues d'ambiance sur la vie au ksar
+
+Format : nom du PNJ + boîte de dialogue entre guillemets.

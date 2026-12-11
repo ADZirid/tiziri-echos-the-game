@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="PUZZLE TIFINAGH">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3A2E5A"/>
+      <stop offset="100%" stop-color="#141021"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+    
+  <defs>
+    <pattern id="amazigh" width="60" height="60" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#D4AF37" stroke-opacity="0.14" stroke-width="1.5">
+        <path d="M30 6 L54 30 L30 54 L6 30 Z"/>
+        <path d="M30 18 L42 30 L30 42 L18 30 Z"/>
+        <path d="M0 0 L10 10 M60 0 L50 10 M0 60 L10 50 M60 60 L50 50"/>
+      </g>
+    </pattern>
+  </defs>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <rect width="960" height="540" fill="url(#amazigh)"/>
+  <rect width="960" height="540" fill="url(#glow)"/>
+
+  <!-- Lignes de sol (strates) -->
+  <g fill="#000" fill-opacity="0.25">
+    <rect y="389" width="960" height="151"/>
+  </g>
+  <g stroke="#D4AF37" stroke-opacity="0.55" stroke-width="3">
+    <line x1="0" y1="389" x2="960" y2="389"/>
+  </g>
+
+  <!-- Collines / architecture -->
+  <g fill="#000" fill-opacity="0.35">
+    <path d="M0 389 L172.79999999999998 299 L326.40000000000003 389 Z"/>
+    <path d="M576 389 L768 269 L960 369 L960 389 Z"/>
+  </g>
+
+  
+
+  <!-- Bandeau titre -->
+  <g>
+    <rect x="0" y="476" width="960" height="64" fill="#000" fill-opacity="0.55"/>
+    <text x="24" y="504" font-family="monospace" font-size="22" fill="#F5F5DC" letter-spacing="4">PUZZLE TIFINAGH</text>
+    <text x="936" y="504" text-anchor="end" font-family="monospace" font-size="14" fill="#D4AF37" letter-spacing="3">SCREENSHOT</text>
+  </g>
+</svg>

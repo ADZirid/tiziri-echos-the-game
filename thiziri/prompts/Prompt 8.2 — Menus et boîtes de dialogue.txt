@@ -1,0 +1,26 @@
+Sprite sheet pixel art 16-bit des éléments de menu et boîtes de dialogue.
+
+BOÎTE DE DIALOGUE (style Pokémon DS) :
+- Fond : parchemin ocre clair avec texture de papier ancien
+- Bordure : motif géométrique berbère en terracotta et indigo (alternance de triangles et losanges)
+- Coins : ornés de petites rosaces amazighes
+- Zone de texte : intérieure légèrement plus claire
+- Indicateur de suite : petite flèche en Tifinagh qui clignote en bas à droite
+
+FENÊTRES DE MENU :
+- Fond : parchemin avec motif subtil de tapis berbère
+- Bordure : double liseré (ocre + indigo)
+- Onglets : en forme de losanges
+- Sélecteur : main de Fatma (khomsa) dorée
+
+BOUTONS :
+- Bouton normal : rectangle en pisé avec bordure brodée
+- Bouton survolé : lueur dorée
+- Bouton sélectionné : motif Tifinagh animé
+
+PORTRAIT PNJ :
+- Cadre circulaire en laiton gravé de Tifinagh
+- Fond : dégradé ocre
+- Nom du PNJ en dessous dans une petite bannière en tissu
+
+Tout doit être cohérent avec l'esthétique maghrébine authentique.

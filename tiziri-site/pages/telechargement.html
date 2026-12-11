@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- ============================================================
+       TIZIRI — Téléchargement (page honnête : rien à télécharger
+       pour l'instant, le jeu est en développement actif)
+       ============================================================ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Téléchargement bientôt disponible — Tiziri : Échos du Tamazgha</title>
+  <meta name="description" content="Tiziri : Échos du Tamazgha n'est pas encore publié : aucun téléchargement n'est disponible pour l'instant. Inscrivez-vous pour être prévenu de la sortie.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tiziri-game.example.com/pages/telechargement.html">
+  <meta property="og:title" content="Téléchargement bientôt disponible — Tiziri">
+  <meta property="og:description" content="Le jeu est en développement actif : aucun téléchargement disponible pour l'instant.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="../assets/images/og-cover.png">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&family=Noto+Sans+Tifinagh:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="../index.html" class="nav__logo" aria-label="Tiziri — Accueil">
+        <svg class="nav__logo-mark" viewBox="0 0 48 48" aria-hidden="true" width="40" height="40">
+          <path d="M24 3 L44 24 L24 45 L4 24 Z" fill="none" stroke="#D4AF37" stroke-width="2.5"/>
+          <path d="M24 12 L36 24 L24 36 L12 24 Z" fill="#C89B6B" opacity="0.85"/>
+          <circle cx="24" cy="24" r="4" fill="#1A1A1A"/>
+        </svg>
+        <span class="nav__logo-text">TIZIRI</span>
+      </a>
+      <button class="nav__burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__menu" id="navMenu" aria-label="Navigation principale">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="../index.html">Accueil</a></li>
+          <li><a class="nav__link" href="../index.html#gameplay">Gameplay</a></li>
+          <li><a class="nav__link" href="../index.html#univers">Univers</a></li>
+          <li><a class="nav__link" href="../index.html#developpement">Développement</a></li>
+          <li><a class="nav__link is-active" href="telechargement.html" aria-current="page">Téléchargement</a></li>
+          <li><a class="nav__link" href="../index.html#contact">Contact</a></li>
+        </ul>
+        <div class="nav__lang" role="group" aria-label="Choix de la langue">
+          <button class="nav__lang-btn is-active" data-lang="fr" aria-pressed="true">FR</button>
+          <button class="nav__lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ============ MESSAGE HONNÊTE ============ -->
+    <section class="section" style="padding-top:140px">
+      <div class="container" style="max-width:760px;text-align:center">
+        <p class="eyebrow" style="text-align:center">Statut du projet</p>
+        <h1 class="section__title" style="font-size:clamp(2rem,5vw,3rem)">Téléchargement bientôt disponible</h1>
+
+        <div class="feature-card" style="margin-top:32px;text-align:left">
+          <p><strong>Tiziri : Échos du Tamazgha n'est pas encore publié.</strong> Il n'existe donc aucun lien de téléchargement, aucune démo en ligne et aucune plateforme annoncée pour l'instant. Méfiez-vous de tout site prétendant le proposer.</p>
+          <p>Le jeu est en développement actif : la première version jouable sera annoncée sur cette page et sur nos futurs réseaux officiels.</p>
+        </div>
+
+        <div class="cta-final__actions" style="justify-content:center;margin-top:32px">
+          <a href="../index.html#telechargement" class="btn btn--primary">Être prévenu de la sortie</a>
+          <a href="../index.html#developpement" class="btn btn--secondary">Voir l'avancement du projet</a>
+        </div>
+
+        <p style="margin-top:28px;color:var(--c-texte-soft, #555)">
+          Une question ? <a href="../index.html#contact">Écrivez-nous</a> —
+          ou contactez <a href="mailto:contact@tiziri-game.example.com">contact@tiziri-game.example.com</a>.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__bottom" style="padding-top:24px">
+      <p>© 2026 Tiziri : Échos du Tamazgha. Tous droits réservés.</p>
+      <p class="footer__legal">
+        <a href="mentions-legales.html">Mentions légales</a> |
+        <a href="confidentialite.html">Politique de confidentialité</a> |
+        <a href="rgpd.html">RGPD</a>
+      </p>
+      <p class="footer__credits">Développé avec Unity | Musique par Atelier Imejyan</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

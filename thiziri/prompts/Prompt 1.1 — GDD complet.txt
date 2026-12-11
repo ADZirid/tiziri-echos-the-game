@@ -1,0 +1,22 @@
+Agis comme un game designer senior spécialisé dans le pixel art rétro. Rédige le Game Design Document complet d'un mini-jeu 2D pixel art top-down sur Unity, inspiré de la culture amazighe / maghrébine / Tamazgha. Le jeu s'appelle "Tiziri : Échos du Tamazgha" (Tiziri = clair de lune en tamazight).
+
+CONTEXTE NARRATIF :
+Tiziri, jeune gardienne d'une tribu amazighe de l'Atlas, voit l'aguerssif (source sacrée) de son village s'assécher. Les Jnoun (esprits) autrefois protecteurs sont devenus hostiles, corrompus par un voile d'oubli. Elle doit traverser le Tamazgha pour retrouver les 4 reliques des anciennes divinités (Anzar, Gurzil, Tanit, Ifri) et restaurer l'équilibre.
+
+STRUCTURE DEMANDÉE (tableaux et listes) :
+1. Pitch complet et lore (300 mots max, style mythologique)
+2. Les 5 biomes avec noms amazighs :
+   - Tighremt n'Wass (le Ksar du Jour, zone de départ)
+   - Agadir n'Yelli (le Grenier de la Fille, grottes troglodytes)
+   - Targa n'Tziri (l'Oasis du Clair de Lune)
+   - Adrar n'Udfel (la Montagne de Neige, cimes de l'Atlas)
+   - Tiniri n'Tumlast (le Désert de la Fiancée, Sahara profond)
+3. Liste complète des ennemis avec noms amazighs, stats (PV, dégâts, comportement)
+4. Les 5 boss (divinités ou créatures légendaires) avec lore et mécaniques
+5. Liste complète des ITEMS et équipements (armes, armures, consommables, reliques)
+6. Mécaniques de puzzles (stèles en Tifinagh, tapis magique, flûte gasba)
+7. Progression du joueur (arbre de capacités)
+8. Liste de toutes les scènes / rooms nécessaires
+9. Système de dialogues texte style Pokémon DS (boîtes de dialogue, portraits PNJ)
+
+FORMAT : tableaux clairs, termes amazighs en italique avec traduction entre parenthèses.

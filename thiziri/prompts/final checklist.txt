@@ -1,0 +1,25 @@
+Agis comme un chef de projet jeu vidéo. À partir de tout ce qui a été produit pour "Tiziri : Échos du Tamazgha", génère une checklist complète et ordonnée de TOUTES les tâches à réaliser, de la première à la dernière.
+
+FORMAT : tableau avec colonnes :
+- Numéro d'ordre
+- Phase (1 à 14)
+- Tâche précise
+- Asset/script à produire
+- Temps estimé
+- Dépendances (quoi doit être fait avant)
+
+Sois exhaustif : le tableau doit couvrir TOUT le projet du début à la fin, incluant :
+- GDD
+- Direction artistique
+- Tous les sprites (personnage, tilesets, ennemis, boss, PNJ, items, UI)
+- Tous les dialogues
+- Toutes les musiques
+- Tous les SFX
+- Tous les scripts Unity
+- Tout le level design
+- Intégration dans Unity
+- Tests
+- Polish final
+- Build
+
+Estimation totale du projet en heures de travail.

@@ -1,0 +1,4877 @@
+{
+ "start": "v_square",
+ "regions": {
+  "village": {
+   "name": "Tighremt n'Wass"
+  },
+  "agadir": {
+   "name": "Agadir n'Yelli"
+  },
+  "targa": {
+   "name": "Targa n'Tziri"
+  },
+  "adrar": {
+   "name": "Adrar n'Udfel"
+  },
+  "tiniri": {
+   "name": "Tiniri n'Tumlast"
+  },
+  "ighrem": {
+   "name": "Ighrem n'Wakal"
+  },
+  "dzayer": {
+   "name": "Corniche d'Alger",
+   "tif": "ⴷⵣⴰⵢⴻⵔ",
+   "accent": "turquoise"
+  },
+  "ahaggar": {
+   "name": "Ahaggar",
+   "tif": "ⴰⵀⴰⴳⴳⴰⵔ",
+   "accent": "argent"
+  }
+ },
+ "rooms": [
+  {
+   "id": "v_square",
+   "region": "village",
+   "biome": "village",
+   "music": "village",
+   "name": "Place du ksar",
+   "rx": 1,
+   "ry": 1,
+   "map": [
+    "########:..:########",
+    "#T.......::....J..T#",
+    "#..........:.......#",
+    "#.o.....:::::.....o#",
+    "#.......:...:......#",
+    "::::::::::...:::::::",
+    "::::::::::...:::::::",
+    "#.......:...:......#",
+    "#.J.....:::::...J..#",
+    "#T........::.....T.#",
+    "########:..:########"
+   ],
+   "objects": [
+    {
+     "t": "big",
+     "x": 10,
+     "y": 4,
+     "i": 1,
+     "text": [
+      "L'*asqsu* (fontaine publique) ne donne plus qu'un filet d'eau tiède."
+     ]
+    },
+    {
+     "t": "npc",
+     "x": 6,
+     "y": 3,
+     "id": "thamin"
+    },
+    {
+     "t": "npc",
+     "x": 14,
+     "y": 7,
+     "id": "villager1",
+     "wander": true
+    },
+    {
+     "t": "npc",
+     "x": 4,
+     "y": 8,
+     "id": "villager2",
+     "wander": true
+    },
+    {
+     "t": "spawn",
+     "x": 10,
+     "y": 7
+    },
+    {
+     "t": "sign",
+     "x": 13,
+     "y": 2,
+     "text": [
+      "*Tighremt n'Wass* — le Ksar du Jour.",
+      "Ouest : maison de Yemna · Est : forge et porte du ksar",
+      "Nord : l'*aguerssif* · Sud : les jardins"
+     ]
+    },
+    {
+     "t": "trigger",
+     "x": 10,
+     "y": 7,
+     "flag": "intro_village",
+     "d": "village_arrival"
+    }
+   ],
+   "n": "v_north",
+   "s": "v_south",
+   "e": "v_east",
+   "w": "v_west",
+   "safe": true,
+   "ambient": "wind_desert"
+  },
+  {
+   "id": "v_west",
+   "region": "village",
+   "biome": "village",
+   "music": "village",
+   "name": "Maison de Yemna",
+   "rx": 0,
+   "ry": 1,
+   "map": [
+    "####################",
+    "#T....J...T.....o..#",
+    "#..................#",
+    "#....rrrr......T...#",
+    "#....rrrr..........#",
+    "::::::::::::::::::::",
+    "::::::::::::::::::::",
+    "#..T...............#",
+    "#.....o......J..Y..#",
+    "#T...........T.....#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "big",
+     "x": 4,
+     "y": 2,
+     "i": 3,
+     "text": [
+      "La maison de Yemna sent la menthe et le romarin."
+     ]
+    },
+    {
+     "t": "npc",
+     "x": 7,
+     "y": 5,
+     "id": "yemna"
+    },
+    {
+     "t": "npc",
+     "x": 14,
+     "y": 8,
+     "id": "tafsut",
+     "wander": true
+    },
+    {
+     "t": "big",
+     "x": 15,
+     "y": 3,
+     "i": 2,
+     "text": [
+      "Le puits à margelle. Tout au fond, l'eau a presque disparu."
+     ]
+    },
+    {
+     "t": "chest",
+     "x": 2,
+     "y": 8,
+     "item": "the_menthe",
+     "n": 2
+    },
+    {
+     "t": "door",
+     "x": 0,
+     "y": 5,
+     "kind": "stone",
+     "cond": "has:miroir_tanit",
+     "msg": "Un sentier descend vers la mer, caché par une brume salée. Le miroir de Tanit pourrait la dissiper."
+    },
+    {
+     "t": "door",
+     "x": 0,
+     "y": 6,
+     "kind": "stone",
+     "cond": "has:miroir_tanit",
+     "msg": "Un sentier descend vers la mer, caché par une brume salée. Le miroir de Tanit pourrait la dissiper."
+    }
+   ],
+   "e": "v_square",
+   "safe": true,
+   "w": "dz_casbah"
+  },
+  {
+   "id": "v_east",
+   "region": "village",
+   "biome": "village",
+   "music": "village",
+   "name": "Forge et porte du ksar",
+   "rx": 2,
+   "ry": 1,
+   "map": [
+    "####################",
+    "#T....Y....J.....T.#",
+    "#..................#",
+    "#..*.........rrrr..#",
+    "#............rrrr..#",
+    ":::::::::::::::::::.",
+    ":::::::::::::::::::.",
+    "#..................#",
+    "#..J.......o.......#",
+    "#T....T......J...T.#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "big",
+     "x": 4,
+     "y": 2,
+     "i": 3,
+     "text": [
+      "La forge de Massin. Les braises rougeoient encore."
+     ]
+    },
+    {
+     "t": "npc",
+     "x": 6,
+     "y": 4,
+     "id": "massin"
+    },
+    {
+     "t": "npc",
+     "x": 14,
+     "y": 4,
+     "id": "merchant"
+    },
+    {
+     "t": "npc",
+     "x": 9,
+     "y": 8,
+     "id": "villager3",
+     "wander": true
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 5,
+     "kind": "wood",
+     "cond": "has:flissa",
+     "msg": "La porte du ksar est fermée. Thamin et Massin doivent d'abord te préparer au voyage."
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 6,
+     "kind": "wood",
+     "cond": "has:flissa",
+     "msg": "La porte du ksar est fermée. Thamin et Massin doivent d'abord te préparer au voyage."
+    }
+   ],
+   "e": "caves_entry",
+   "w": "v_square",
+   "safe": true
+  },
+  {
+   "id": "v_north",
+   "region": "village",
+   "biome": "village",
+   "music": "village",
+   "name": "L'aguerssif, source sacrée",
+   "rx": 1,
+   "ry": 0,
+   "map": [
+    "#########..#########",
+    "#T.....%%%%%%.....T#",
+    "#......%XXXX%......#",
+    "#......%XXXX%......#",
+    "#..Y...%%::%%...Y..#",
+    "#........::........#",
+    "#..o.....::.....d..#",
+    "#........::........#",
+    "#T.......::......T.#",
+    "#........::........#",
+    "#########..#########"
+   ],
+   "objects": [
+    {
+     "t": "sign",
+     "x": 10,
+     "y": 5,
+     "speaker": "",
+     "text": [
+      "L'*aguerssif* (source sacrée) est presque à sec.",
+      "Au fond du bassin, la pierre est fendue comme une bouche assoiffée."
+     ],
+     "hidden": true
+    },
+    {
+     "t": "marabout",
+     "x": 4,
+     "y": 7
+    },
+    {
+     "t": "npc",
+     "x": 15,
+     "y": 7,
+     "id": "devineresse"
+    },
+    {
+     "t": "door",
+     "x": 9,
+     "y": 0,
+     "kind": "boss",
+     "cond": "relics>=4",
+     "msg": "Une porte scellée, gravée des signes des quatre divinités. Au-delà : *Ighrem n'Wakal* (la Citadelle de la Terre)."
+    },
+    {
+     "t": "door",
+     "x": 10,
+     "y": 0,
+     "kind": "boss",
+     "cond": "relics>=4",
+     "msg": "Une porte scellée, gravée des signes des quatre divinités. Au-delà : *Ighrem n'Wakal* (la Citadelle de la Terre)."
+    }
+   ],
+   "n": "c_entry",
+   "s": "v_square",
+   "safe": true
+  },
+  {
+   "id": "v_south",
+   "region": "village",
+   "biome": "village",
+   "music": "village",
+   "name": "Les jardins du ksar",
+   "rx": 1,
+   "ry": 2,
+   "map": [
+    "########:..:########",
+    "#T..T....::....T..T#",
+    "#..,,..Y.::..Y..,,.#",
+    "#.T...o..::...J..T.#",
+    "#..,,....::....,,..#",
+    ":::::::::::........#",
+    ":::::::::::........#",
+    "#.Y..T...::..T..Y..#",
+    "#...J....::....o...#",
+    "#T.....T.::.T.....T#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "chest",
+     "x": 3,
+     "y": 5,
+     "item": "dattes",
+     "n": 2
+    },
+    {
+     "t": "npc",
+     "x": 15,
+     "y": 3,
+     "id": "berger_village",
+     "wander": true
+    }
+   ],
+   "n": "v_square",
+   "w": "desert_post",
+   "safe": true
+  },
+  {
+   "id": "title_bg",
+   "region": "village",
+   "biome": "village",
+   "music": "title",
+   "name": "",
+   "rx": 9,
+   "ry": 9,
+   "map": [
+    "########:..:########",
+    "#T.......::....J..T#",
+    "#..........:.......#",
+    "#.o.....:::::.....o#",
+    "#.......:...:......#",
+    "::::::::::...:::::::",
+    "::::::::::...:::::::",
+    "#.......:...:......#",
+    "#.J.....:::::...J..#",
+    "#T........::.....T.#",
+    "########:..:########"
+   ],
+   "objects": []
+  },
+  {
+   "id": "caves_entry",
+   "region": "agadir",
+   "biome": "caves",
+   "music": "caves",
+   "name": "Entrée — Agadir n'Yelli",
+   "rx": 0,
+   "ry": 1,
+   "map": [
+    "####################",
+    "#.....,......Y...T.#",
+    "#..;Y.....;T.......#",
+    "#R.....T...;,.T....#",
+    "#.......o,..J...,..#",
+    ".::::::::::::::::::.",
+    ".::::::::::::::::::.",
+    "#..........;R.,....#",
+    "#.....,..;.,....,..#",
+    "#..................#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "sign",
+     "x": 4,
+     "y": 4,
+     "text": [
+      "*Agadir n'Yelli* — le Grenier de la Fille.",
+      "Grottes troglodytes et greniers de pierre. Les Jnoun de feu y rôdent."
+     ]
+    },
+    {
+     "t": "trigger",
+     "x": 1,
+     "y": 5,
+     "notify": "Des gravures Tifinagh ornent la paroi."
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "scorpion"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 5,
+     "id": "viper"
+    }
+   ],
+   "e": "caves_z1",
+   "w": "v_east",
+   "ambient": "wind_desert"
+  },
+  {
+   "id": "caves_z1",
+   "region": "agadir",
+   "biome": "caves",
+   "music": "caves",
+   "name": "Agadir n'Yelli — sentier",
+   "rx": 1,
+   "ry": 1,
+   "map": [
+    "####################",
+    "#............R.R...#",
+    "#,.......;.........#",
+    "#......R...........#",
+    "#.,....R..........;#",
+    ".::::::::::::::::::.",
+    ".::::::::::::::::::.",
+    "#T..J...........,..#",
+    "#..R..R.........RR.#",
+    "#Y.R...TJ..,.......#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 3,
+     "id": "scorpion"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "viper"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 5,
+     "id": "scorpion"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 3,
+     "id": "scorpion"
+    },
+    {
+     "t": "chest",
+     "x": 17,
+     "y": 2,
+     "item": "argan",
+     "n": 2
+    }
+   ],
+   "e": "caves_z2",
+   "w": "caves_entry"
+  },
+  {
+   "id": "caves_z2",
+   "region": "agadir",
+   "biome": "caves",
+   "music": "caves",
+   "name": "Agadir n'Yelli — profondeurs",
+   "rx": 2,
+   "ry": 1,
+   "map": [
+    "#########..#########",
+    "#......,.::.YR.....#",
+    "#........::o..,....#",
+    "#.,...,..::......R.#",
+    "#....,...::o...,...#",
+    ".::::::::::::::::::#",
+    ".::::::::::::::::::#",
+    "#....,.o.::,...;...#",
+    "#,....To,::.J..;...#",
+    "#..YJ...R::........#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 3,
+     "id": "scorpion"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "jinn_fire"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 5,
+     "id": "brigand"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 3,
+     "id": "scorpion"
+    },
+    {
+     "t": "enemy",
+     "x": 8,
+     "y": 2,
+     "id": "jinn_fire"
+    }
+   ],
+   "n": "caves_d1",
+   "w": "caves_z1"
+  },
+  {
+   "id": "caves_d1",
+   "region": "agadir",
+   "biome": "caves",
+   "music": "caves",
+   "name": "Salle des signes",
+   "rx": 2,
+   "ry": 0,
+   "map": [
+    "####################",
+    "#............o.....#",
+    "#...;;......,......#",
+    "#...,;...,.........#",
+    "#..................#",
+    "#.....;.............",
+    "#.................,.",
+    "#...,........o.....#",
+    "#....J.............#",
+    "#o..........R....*;#",
+    "#########..#########"
+   ],
+   "objects": [
+    {
+     "t": "stele",
+     "x": 3,
+     "y": 2,
+     "sym": "ⵣ",
+     "order": 1
+    },
+    {
+     "t": "stele",
+     "x": 16,
+     "y": 2,
+     "sym": "ⵔ",
+     "order": 2
+    },
+    {
+     "t": "stele",
+     "x": 3,
+     "y": 8,
+     "sym": "ⵎ",
+     "order": 3
+    },
+    {
+     "t": "altar",
+     "x": 10,
+     "y": 3,
+     "puzzle": "p_caves1"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 5,
+     "kind": "stone",
+     "cond": "puzzle_p_caves1"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 6,
+     "kind": "stone",
+     "cond": "puzzle_p_caves1"
+    }
+   ],
+   "s": "caves_z2",
+   "e": "caves_d2",
+   "dark": true
+  },
+  {
+   "id": "caves_d2",
+   "region": "agadir",
+   "biome": "caves",
+   "music": "caves",
+   "name": "Salle des gardiens",
+   "rx": 3,
+   "ry": 0,
+   "map": [
+    "####################",
+    "#d*.......;J..R..*.#",
+    "#.............;....#",
+    "#..##.#..,.........#",
+    "#..#.....,....;...;#",
+    "....................",
+    "................#...",
+    "#............####;.#",
+    "#......,....*......#",
+    "#.*,.............**#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 3,
+     "id": "scorpion"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "jinn_fire"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 5,
+     "id": "brigand"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 3,
+     "id": "scorpion"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 5,
+     "kind": "stone",
+     "cond": "cleared"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 6,
+     "kind": "stone",
+     "cond": "cleared"
+    }
+   ],
+   "e": "caves_d3",
+   "w": "caves_d1",
+   "dark": true
+  },
+  {
+   "id": "caves_d3",
+   "region": "agadir",
+   "biome": "caves",
+   "music": "caves",
+   "name": "Salle des épreuves",
+   "rx": 4,
+   "ry": 0,
+   "map": [
+    "####################",
+    "#.*......,.......*.#",
+    "#..;.!.........!,..#",
+    "#..................#",
+    "#..................#",
+    "................;;.#",
+    "...........,.....;.#",
+    "#.....,............#",
+    "#;..!....;......!..#",
+    "#;*..........,..;*.#",
+    "#########..#########"
+   ],
+   "objects": [
+    {
+     "t": "block",
+     "x": 6,
+     "y": 4
+    },
+    {
+     "t": "block",
+     "x": 13,
+     "y": 7
+    },
+    {
+     "t": "plate",
+     "x": 4,
+     "y": 2
+    },
+    {
+     "t": "plate",
+     "x": 15,
+     "y": 8
+    },
+    {
+     "t": "door",
+     "x": 9,
+     "y": 10,
+     "kind": "stone",
+     "cond": "plates",
+     "msg": "Deux dalles gravées attendent un poids. Pousse les blocs."
+    },
+    {
+     "t": "door",
+     "x": 10,
+     "y": 10,
+     "kind": "stone",
+     "cond": "plates",
+     "msg": "Deux dalles gravées attendent un poids. Pousse les blocs."
+    },
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 3,
+     "id": "scorpion"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "viper"
+    }
+   ],
+   "s": "caves_d4",
+   "w": "caves_d2",
+   "dark": true
+  },
+  {
+   "id": "caves_d4",
+   "region": "agadir",
+   "biome": "caves",
+   "music": "caves",
+   "name": "Salle du trésor",
+   "rx": 4,
+   "ry": 1,
+   "map": [
+    "#########..#########",
+    "#,*,P............*.#",
+    "#.....;...........R#",
+    "#..................#",
+    "#.........,;R......#",
+    "#.;...............,.",
+    "#...................",
+    "#.J................#",
+    "#..;........d......#",
+    "#.*......;......,..#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 3,
+     "id": "scorpion"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "jinn_fire"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 5,
+     "id": "brigand"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 3,
+     "id": "jinn_fire"
+    },
+    {
+     "t": "chest",
+     "x": 10,
+     "y": 3,
+     "item": "lampe",
+     "n": 1,
+     "if": "cleared"
+    },
+    {
+     "t": "chest",
+     "x": 17,
+     "y": 8,
+     "item": "money",
+     "n": 30
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 5,
+     "kind": "stone",
+     "cond": "has:lampe",
+     "msg": "Un passage fermé. L'objet gardé dans cette salle doit être la clé."
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 6,
+     "kind": "stone",
+     "cond": "has:lampe",
+     "msg": "Un passage fermé. L'objet gardé dans cette salle doit être la clé."
+    }
+   ],
+   "n": "caves_d3",
+   "e": "caves_d5",
+   "dark": true
+  },
+  {
+   "id": "caves_d5",
+   "region": "agadir",
+   "biome": "caves",
+   "music": "caves",
+   "name": "Salle du repos",
+   "rx": 5,
+   "ry": 1,
+   "map": [
+    "#########..#########",
+    "#.*..d..;........*.#",
+    "#...!!.,.......!...#",
+    "#......,...........#",
+    "#......rrrrrr.R.*;.#",
+    "....;..rrrrrr......#",
+    "...,...rrrrrr......#",
+    "#..........,.J.....#",
+    "#...!..........!!.o#",
+    "#.*..............*.#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "marabout",
+     "x": 15,
+     "y": 7
+    },
+    {
+     "t": "npc",
+     "x": 12,
+     "y": 3,
+     "id": "ifru_caves"
+    }
+   ],
+   "n": "caves_d6",
+   "w": "caves_d4",
+   "dark": true,
+   "safe": true
+  },
+  {
+   "id": "caves_d6",
+   "region": "agadir",
+   "biome": "caves",
+   "music": "caves",
+   "name": "Salle de l'ancien savoir",
+   "rx": 5,
+   "ry": 0,
+   "map": [
+    "####################",
+    "#...;...........;,.#",
+    "#....,.....;.R.....#",
+    "#...,J.d........;.;#",
+    "#.,.,..............#",
+    "#........,.......,..",
+    "#.............,...;.",
+    "#............R.....#",
+    "#....,.............#",
+    "#.................*#",
+    "#########..#########"
+   ],
+   "objects": [
+    {
+     "t": "stele",
+     "x": 3,
+     "y": 2,
+     "sym": "ⵏ",
+     "order": 1
+    },
+    {
+     "t": "stele",
+     "x": 16,
+     "y": 2,
+     "sym": "ⴰ",
+     "order": 2
+    },
+    {
+     "t": "stele",
+     "x": 3,
+     "y": 8,
+     "sym": "ⵢ",
+     "order": 3
+    },
+    {
+     "t": "stele",
+     "x": 16,
+     "y": 8,
+     "sym": "ⵍ",
+     "order": 4
+    },
+    {
+     "t": "altar",
+     "x": 10,
+     "y": 7,
+     "puzzle": "p_caves6"
+    },
+    {
+     "t": "chest",
+     "x": 10,
+     "y": 2,
+     "item": "money",
+     "n": 25,
+     "actions": [
+      "baraka:1"
+     ],
+     "if": "puzzle_p_caves6"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 5,
+     "kind": "stone",
+     "cond": "puzzle_p_caves6"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 6,
+     "kind": "stone",
+     "cond": "puzzle_p_caves6"
+    },
+    {
+     "t": "brazier",
+     "x": 6,
+     "y": 5
+    },
+    {
+     "t": "brazier",
+     "x": 14,
+     "y": 5
+    }
+   ],
+   "s": "caves_d5",
+   "e": "caves_d7",
+   "dark": true
+  },
+  {
+   "id": "caves_d7",
+   "region": "agadir",
+   "biome": "caves",
+   "music": "caves",
+   "name": "Antichambre",
+   "rx": 6,
+   "ry": 0,
+   "map": [
+    "####################",
+    "#J*...J.......;....#",
+    "#.;....,...........#",
+    "#.........,.d......#",
+    "#..P...............#",
+    "...,.........,.....#",
+    "...,........,.....;#",
+    "#.,;.......R.......#",
+    "#;.........,.......#",
+    "#.*..............*.#",
+    "#########..#########"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 3,
+     "id": "jinn_fire"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "ghoulah"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 5,
+     "id": "brigand"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 3,
+     "id": "jinn_fire"
+    },
+    {
+     "t": "enemy",
+     "x": 8,
+     "y": 2,
+     "id": "ghoulah"
+    },
+    {
+     "t": "captive",
+     "x": 17,
+     "y": 2,
+     "id": "captive1",
+     "hideIf": "rescued_captive1"
+    },
+    {
+     "t": "door",
+     "x": 9,
+     "y": 10,
+     "kind": "stone",
+     "cond": "cleared"
+    },
+    {
+     "t": "door",
+     "x": 10,
+     "y": 10,
+     "kind": "stone",
+     "cond": "cleared"
+    }
+   ],
+   "s": "caves_d8",
+   "w": "caves_d6",
+   "dark": true
+  },
+  {
+   "id": "caves_d8",
+   "region": "agadir",
+   "biome": "caves",
+   "music": "caves",
+   "name": "Sanctuaire du gardien",
+   "rx": 6,
+   "ry": 1,
+   "map": [
+    "#########..#########",
+    "#*................*#",
+    "#..P;...;......;P..#",
+    "#.............,....#",
+    "#..................#",
+    "#....;..............",
+    "#..........;...,....",
+    "#.........,,.......#",
+    "#..P........;...P..#",
+    "#*.;..............*#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "boss",
+     "x": 10,
+     "y": 4,
+     "id": "ifri"
+    },
+    {
+     "t": "trigger",
+     "x": 10,
+     "y": 8,
+     "cutscene": "boss_ifri_intro",
+     "flag": "boss_ifri_intro"
+    },
+    {
+     "t": "spawn",
+     "x": 10,
+     "y": 8
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 5,
+     "kind": "boss",
+     "cond": "boss_ifri_dead",
+     "msg": "Le sceau du gardien bloque la sortie."
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 6,
+     "kind": "boss",
+     "cond": "boss_ifri_dead",
+     "msg": "Le sceau du gardien bloque la sortie."
+    }
+   ],
+   "n": "caves_d7",
+   "e": "caves_post",
+   "dark": true
+  },
+  {
+   "id": "caves_post",
+   "region": "agadir",
+   "biome": "caves",
+   "music": "caves",
+   "name": "Route au-delà de Agadir n'Yelli",
+   "rx": 7,
+   "ry": 1,
+   "map": [
+    "####################",
+    "#R...........Y.....#",
+    "#..R....J..........#",
+    "#.o,....Y..........#",
+    "#J...........o;....#",
+    ".::::::::::::::::::.",
+    ".::::::::::::::::::.",
+    "#,.....;...........#",
+    "#......;........;..#",
+    "#.To............JR.#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 8,
+     "id": "jinn_fire"
+    },
+    {
+     "t": "enemy",
+     "x": 12,
+     "y": 8,
+     "id": "ghoulah"
+    },
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 3,
+     "id": "brigand"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "jinn_fire"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 5,
+     "id": "ghoulah"
+    },
+    {
+     "t": "chest",
+     "x": 16,
+     "y": 2,
+     "item": "argent",
+     "n": 2
+    }
+   ],
+   "e": "oasis_entry",
+   "w": "caves_d8"
+  },
+  {
+   "id": "oasis_entry",
+   "region": "targa",
+   "biome": "oasis",
+   "music": "oasis",
+   "name": "Entrée — Targa n'Tziri",
+   "rx": 0,
+   "ry": 1,
+   "map": [
+    "####################",
+    "#T..T......;.......#",
+    "#YT.Y..;....;T.....#",
+    "#R....Y....D.......#",
+    "#.....;......;;....#",
+    ".::::::::::::::::::.",
+    ".::::::::::::::::::.",
+    "#.....,...;........#",
+    "#..................#",
+    "#............;....R#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "sign",
+     "x": 4,
+     "y": 4,
+     "text": [
+      "*Targa n'Tziri* — l'Oasis du Clair de Lune.",
+      "Palmeraies, *seguias* (canaux) et ruines numides."
+     ]
+    },
+    {
+     "t": "trigger",
+     "x": 1,
+     "y": 5,
+     "notify": "L'eau de la seguia chante doucement."
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "viper"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 5,
+     "id": "hyena"
+    }
+   ],
+   "e": "oasis_z1",
+   "w": "caves_post",
+   "ambient": "wind_desert"
+  },
+  {
+   "id": "oasis_z1",
+   "region": "targa",
+   "biome": "oasis",
+   "music": "oasis",
+   "name": "Targa n'Tziri — sentier",
+   "rx": 1,
+   "ry": 1,
+   "map": [
+    "####################",
+    "#..Y..;Y.......T...#",
+    "#d..........T......#",
+    "#.R.....Y..o.......#",
+    "#.........,.......T#",
+    ".::::::::::::::::::.",
+    ".::::::::::::::::::.",
+    "#Y....,.d.;.T......#",
+    "#;....;............#",
+    "#Y..T.....,........#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 3,
+     "id": "viper"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "hyena"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 5,
+     "id": "jinn_water"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 3,
+     "id": "viper"
+    },
+    {
+     "t": "chest",
+     "x": 17,
+     "y": 2,
+     "item": "argan",
+     "n": 2
+    }
+   ],
+   "e": "oasis_z2",
+   "w": "oasis_entry"
+  },
+  {
+   "id": "oasis_z2",
+   "region": "targa",
+   "biome": "oasis",
+   "music": "oasis",
+   "name": "Targa n'Tziri — profondeurs",
+   "rx": 2,
+   "ry": 1,
+   "map": [
+    "#########..#########",
+    "#..TR..,.::.d..Y...#",
+    "#~~~~~~~.==~~~~~~~~#",
+    "#R.......::......D.#",
+    "#R.......::.;;.....#",
+    ".::::::::::::::::::#",
+    ".::::::::::::::::::#",
+    "#,...T...::,...;...#",
+    "#~~~~~~~~==~~~.~~~~#",
+    "#..D..o.Y::.R..,...#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 3,
+     "id": "jinn_water"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "hyena"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 5,
+     "id": "viper"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 3,
+     "id": "jinn_water"
+    },
+    {
+     "t": "enemy",
+     "x": 8,
+     "y": 2,
+     "id": "hyena"
+    }
+   ],
+   "n": "oasis_d1",
+   "w": "oasis_z1"
+  },
+  {
+   "id": "oasis_d1",
+   "region": "targa",
+   "biome": "oasis",
+   "music": "oasis",
+   "name": "Salle des signes",
+   "rx": 2,
+   "ry": 0,
+   "map": [
+    "%%%%%%%%%%%%%%%%%%%%",
+    "%......,.;.........%",
+    "%.....d,.,;........%",
+    "%....,*............%",
+    "%,....J.;..;.......%",
+    "%;..................",
+    "%................;..",
+    "%....,..........J..%",
+    "%.....*.,..........%",
+    "%.............,..*.%",
+    "%%%%%%%%%..%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "stele",
+     "x": 3,
+     "y": 2,
+     "sym": "ⵡ",
+     "order": 1
+    },
+    {
+     "t": "stele",
+     "x": 16,
+     "y": 2,
+     "sym": "ⵉ",
+     "order": 2
+    },
+    {
+     "t": "stele",
+     "x": 3,
+     "y": 8,
+     "sym": "ⵣ",
+     "order": 3
+    },
+    {
+     "t": "altar",
+     "x": 10,
+     "y": 3,
+     "puzzle": "p_oasis1"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 5,
+     "kind": "stone",
+     "cond": "puzzle_p_oasis1"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 6,
+     "kind": "stone",
+     "cond": "puzzle_p_oasis1"
+    }
+   ],
+   "s": "oasis_z2",
+   "e": "oasis_d2"
+  },
+  {
+   "id": "oasis_d2",
+   "region": "targa",
+   "biome": "oasis",
+   "music": "oasis",
+   "name": "Salle des gardiens",
+   "rx": 3,
+   "ry": 0,
+   "map": [
+    "%%%%%%%%%%%%%%%%%%%%",
+    "%.*...*.........,**%",
+    "%..;........,,.;..;%",
+    "%..%%.%............%",
+    "%..%;..............%",
+    "....................",
+    ".......;,.......%...",
+    "%............%%%%d.%",
+    "%..................%",
+    "%.*.;...........*o.%",
+    "%%%%%%%%%%%%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 3,
+     "id": "jinn_water"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "hyena"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 5,
+     "id": "viper"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 3,
+     "id": "jinn_water"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 5,
+     "kind": "stone",
+     "cond": "cleared"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 6,
+     "kind": "stone",
+     "cond": "cleared"
+    }
+   ],
+   "e": "oasis_d3",
+   "w": "oasis_d1"
+  },
+  {
+   "id": "oasis_d3",
+   "region": "targa",
+   "biome": "oasis",
+   "music": "oasis",
+   "name": "Salle des épreuves",
+   "rx": 4,
+   "ry": 0,
+   "map": [
+    "%%%%%%%%%%%%%%%%%%%%",
+    "%;*....;.........*.%",
+    "%.....,.;..........%",
+    "%..............,...%",
+    "%..................%",
+    "......;........,...%",
+    "...................%",
+    "%..............,...%",
+    "%......,...........%",
+    "%.*..............*.%",
+    "%%%%%%%%%..%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "block",
+     "x": 6,
+     "y": 4
+    },
+    {
+     "t": "block",
+     "x": 13,
+     "y": 7
+    },
+    {
+     "t": "plate",
+     "x": 4,
+     "y": 2
+    },
+    {
+     "t": "plate",
+     "x": 15,
+     "y": 8
+    },
+    {
+     "t": "door",
+     "x": 9,
+     "y": 10,
+     "kind": "stone",
+     "cond": "plates",
+     "msg": "Deux dalles gravées attendent un poids. Pousse les blocs."
+    },
+    {
+     "t": "door",
+     "x": 10,
+     "y": 10,
+     "kind": "stone",
+     "cond": "plates",
+     "msg": "Deux dalles gravées attendent un poids. Pousse les blocs."
+    },
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 3,
+     "id": "viper"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "hyena"
+    }
+   ],
+   "s": "oasis_d4",
+   "w": "oasis_d2"
+  },
+  {
+   "id": "oasis_d4",
+   "region": "targa",
+   "biome": "oasis",
+   "music": "oasis",
+   "name": "Salle du trésor",
+   "rx": 4,
+   "ry": 1,
+   "map": [
+    "%%%%%%%%%..%%%%%%%%%",
+    "%.*....*.....P...*P%",
+    "%.,...,............%",
+    "%......;...........%",
+    "%....;..,....;.....%",
+    "%...,...............",
+    "%...................",
+    "%.,................%",
+    "%..........,T......%",
+    "%.*..d......,......%",
+    "%%%%%%%%%%%%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 3,
+     "id": "jinn_water"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "hyena"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 5,
+     "id": "viper"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 3,
+     "id": "jinn_water"
+    },
+    {
+     "t": "chest",
+     "x": 10,
+     "y": 3,
+     "item": "gasba",
+     "n": 1,
+     "if": "cleared"
+    },
+    {
+     "t": "chest",
+     "x": 17,
+     "y": 8,
+     "item": "money",
+     "n": 30
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 5,
+     "kind": "stone",
+     "cond": "has:gasba",
+     "msg": "Un passage fermé. L'objet gardé dans cette salle doit être la clé."
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 6,
+     "kind": "stone",
+     "cond": "has:gasba",
+     "msg": "Un passage fermé. L'objet gardé dans cette salle doit être la clé."
+    }
+   ],
+   "n": "oasis_d3",
+   "e": "oasis_d5"
+  },
+  {
+   "id": "oasis_d5",
+   "region": "targa",
+   "biome": "oasis",
+   "music": "oasis",
+   "name": "Salle du repos",
+   "rx": 5,
+   "ry": 1,
+   "map": [
+    "%%%%%%%%%..%%%%%%%%%",
+    "%.*.,.,.......P..*.%",
+    "%~~~~~~~~==~~~~~~~~%",
+    "%....;.T......J...J%",
+    "%......rrrrrr...,..%",
+    ".,.....rrrrrr.,....%",
+    ".......rrrrrr......%",
+    "%,......J..,.,.....%",
+    "%~~~~~~~~==~~~~~~~~%",
+    "%.*.,;...........*.%",
+    "%%%%%%%%%%%%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "marabout",
+     "x": 15,
+     "y": 7
+    },
+    {
+     "t": "npc",
+     "x": 12,
+     "y": 3,
+     "id": "ifru_oasis"
+    },
+    {
+     "t": "stele",
+     "x": 16,
+     "y": 3,
+     "sym": "ⵎ",
+     "text": [
+      "Une stèle de l'oasis. Des notes de musique sont gravées sous le signe.",
+      "« Joue haut, gauche, droite, bas, et la mémoire ouvrira les portes. »"
+     ],
+     "learn": "memoire"
+    },
+    {
+     "t": "door",
+     "x": 9,
+     "y": 0,
+     "kind": "melody",
+     "melody": "memoire"
+    },
+    {
+     "t": "door",
+     "x": 10,
+     "y": 0,
+     "kind": "melody",
+     "melody": "memoire"
+    }
+   ],
+   "n": "oasis_d6",
+   "w": "oasis_d4",
+   "safe": true
+  },
+  {
+   "id": "oasis_d6",
+   "region": "targa",
+   "biome": "oasis",
+   "music": "oasis",
+   "name": "Salle de l'ancien savoir",
+   "rx": 5,
+   "ry": 0,
+   "map": [
+    "%%%%%%%%%%%%%%%%%%%%",
+    "%,.................%",
+    "%..........,.......%",
+    "%...........o....;.%",
+    "%..;............,..%",
+    "%...........;.......",
+    "%....,.....;........",
+    "%...........,......%",
+    "%...........J......%",
+    "%....Jo....*.......%",
+    "%%%%%%%%%..%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "stele",
+     "x": 3,
+     "y": 2,
+     "sym": "ⵙ",
+     "order": 1
+    },
+    {
+     "t": "stele",
+     "x": 16,
+     "y": 2,
+     "sym": "ⴳ",
+     "order": 2
+    },
+    {
+     "t": "stele",
+     "x": 3,
+     "y": 8,
+     "sym": "ⴽ",
+     "order": 3
+    },
+    {
+     "t": "stele",
+     "x": 16,
+     "y": 8,
+     "sym": "ⵎ",
+     "order": 4
+    },
+    {
+     "t": "altar",
+     "x": 10,
+     "y": 7,
+     "puzzle": "p_oasis6"
+    },
+    {
+     "t": "chest",
+     "x": 10,
+     "y": 2,
+     "item": "money",
+     "n": 25,
+     "actions": [
+      "baraka:1"
+     ],
+     "if": "puzzle_p_oasis6"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 5,
+     "kind": "stone",
+     "cond": "puzzle_p_oasis6"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 6,
+     "kind": "stone",
+     "cond": "puzzle_p_oasis6"
+    }
+   ],
+   "s": "oasis_d5",
+   "e": "oasis_d7"
+  },
+  {
+   "id": "oasis_d7",
+   "region": "targa",
+   "biome": "oasis",
+   "music": "oasis",
+   "name": "Antichambre",
+   "rx": 6,
+   "ry": 0,
+   "map": [
+    "%%%%%%%%%%%%%%%%%%%%",
+    "%.o...........;....%",
+    "%P.P.........;.....%",
+    "%J...............;.%",
+    "%.......d..,.......%",
+    "..;................%",
+    "...................%",
+    "%..;...............%",
+    "%........,.........%",
+    "%.*......,.......*.%",
+    "%%%%%%%%%..%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 3,
+     "id": "jinn_water"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "ghoulah"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 5,
+     "id": "hyena"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 3,
+     "id": "jinn_water"
+    },
+    {
+     "t": "enemy",
+     "x": 8,
+     "y": 2,
+     "id": "ghoulah"
+    },
+    {
+     "t": "captive",
+     "x": 17,
+     "y": 2,
+     "id": "captive2",
+     "hideIf": "rescued_captive2"
+    },
+    {
+     "t": "door",
+     "x": 9,
+     "y": 10,
+     "kind": "stone",
+     "cond": "cleared"
+    },
+    {
+     "t": "door",
+     "x": 10,
+     "y": 10,
+     "kind": "stone",
+     "cond": "cleared"
+    }
+   ],
+   "s": "oasis_d8",
+   "w": "oasis_d6"
+  },
+  {
+   "id": "oasis_d8",
+   "region": "targa",
+   "biome": "oasis",
+   "music": "oasis",
+   "name": "Sanctuaire du gardien",
+   "rx": 6,
+   "ry": 1,
+   "map": [
+    "%%%%%%%%%..%%%%%%%%%",
+    "%*.......;........*%",
+    "%;.P...,........P.;%",
+    "%.......,..........%",
+    "%...,..,......;....%",
+    "%,.......;..........",
+    "%...................",
+    "%.......,....,,....%",
+    "%..P............P..%",
+    "%*................*%",
+    "%%%%%%%%%%%%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "boss",
+     "x": 10,
+     "y": 4,
+     "id": "aicha"
+    },
+    {
+     "t": "trigger",
+     "x": 10,
+     "y": 8,
+     "cutscene": "boss_aicha_intro",
+     "flag": "boss_aicha_intro"
+    },
+    {
+     "t": "spawn",
+     "x": 10,
+     "y": 8
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 5,
+     "kind": "boss",
+     "cond": "boss_aicha_dead",
+     "msg": "Le sceau du gardien bloque la sortie."
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 6,
+     "kind": "boss",
+     "cond": "boss_aicha_dead",
+     "msg": "Le sceau du gardien bloque la sortie."
+    }
+   ],
+   "n": "oasis_d7",
+   "e": "oasis_post"
+  },
+  {
+   "id": "oasis_post",
+   "region": "targa",
+   "biome": "oasis",
+   "music": "oasis",
+   "name": "Route au-delà de Targa n'Tziri",
+   "rx": 7,
+   "ry": 1,
+   "map": [
+    "####################",
+    "#.....T...,..Y.....#",
+    "#;................;#",
+    "#.......D..T.d.....#",
+    "#....;..R...DT....o#",
+    ".::::::::::::::::::.",
+    ".::::::::::::::::::.",
+    "#.T...............;#",
+    "#.......;.......;..#",
+    "#.,....Y,.....;...D#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 8,
+     "id": "jinn_water"
+    },
+    {
+     "t": "enemy",
+     "x": 12,
+     "y": 8,
+     "id": "ghoulah"
+    },
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 3,
+     "id": "hyena"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "jinn_water"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 5,
+     "id": "ghoulah"
+    },
+    {
+     "t": "chest",
+     "x": 16,
+     "y": 2,
+     "item": "argent",
+     "n": 2
+    }
+   ],
+   "e": "atlas_entry",
+   "w": "oasis_d8"
+  },
+  {
+   "id": "atlas_entry",
+   "region": "adrar",
+   "biome": "atlas",
+   "music": "atlas",
+   "name": "Entrée — Adrar n'Udfel",
+   "rx": 0,
+   "ry": 1,
+   "map": [
+    "####################",
+    "#.;...T.T.....,....#",
+    "#........;..,......#",
+    "#;R.............D..#",
+    "#.;...;.......T....#",
+    ".::::::::::::::::::.",
+    ".::::::::::::::::::.",
+    "#...............,,.#",
+    "#Y;.....;..d.,..d;.#",
+    "#;..Y.......D......#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "sign",
+     "x": 4,
+     "y": 4,
+     "text": [
+      "*Adrar n'Udfel* — la Montagne de Neige.",
+      "Sans vêtement chaud, le froid mord la chair. Pense à la tenue d'Atlas."
+     ]
+    },
+    {
+     "t": "trigger",
+     "x": 1,
+     "y": 5,
+     "notify": "Le silence de l'Atlas est pesant."
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "hyena"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 5,
+     "id": "guardian"
+    }
+   ],
+   "e": "atlas_z1",
+   "w": "oasis_post",
+   "cold": true,
+   "ambient": "wind_mountain"
+  },
+  {
+   "id": "atlas_z1",
+   "region": "adrar",
+   "biome": "atlas",
+   "music": "atlas",
+   "name": "Adrar n'Udfel — sentier",
+   "rx": 1,
+   "ry": 1,
+   "map": [
+    "####################",
+    "#......R;..T..D....#",
+    "#..................#",
+    "#..R_.________.__..#",
+    "#YRd___YY________..#",
+    ".::::::::::::::::::.",
+    ".::::::::::::::::::.",
+    "#..________D_____..#",
+    "#Y...;.....d.......#",
+    "#.....R.........T..#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 3,
+     "id": "hyena"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "guardian"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 5,
+     "id": "guardian"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 3,
+     "id": "hyena"
+    },
+    {
+     "t": "chest",
+     "x": 17,
+     "y": 2,
+     "item": "argan",
+     "n": 2
+    }
+   ],
+   "e": "atlas_z2",
+   "w": "atlas_entry",
+   "cold": true
+  },
+  {
+   "id": "atlas_z2",
+   "region": "adrar",
+   "biome": "atlas",
+   "music": "atlas",
+   "name": "Adrar n'Udfel — profondeurs",
+   "rx": 2,
+   "ry": 1,
+   "map": [
+    "#########..#########",
+    "#.....T..::..;.....#",
+    "#........::......R.#",
+    "#........::.....;..#",
+    "#....;..Y::........#",
+    ".::::::::::::::::::#",
+    ".::::::::::::::::::#",
+    "#..T..Y..::TY......#",
+    "#..d...,.::......R.#",
+    "#....YT..::;.;..d..#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 3,
+     "id": "guardian"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "jinn_water"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 5,
+     "id": "ghoulah"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 3,
+     "id": "guardian"
+    },
+    {
+     "t": "enemy",
+     "x": 8,
+     "y": 2,
+     "id": "jinn_water"
+    }
+   ],
+   "n": "atlas_d1",
+   "w": "atlas_z1",
+   "cold": true
+  },
+  {
+   "id": "atlas_d1",
+   "region": "adrar",
+   "biome": "atlas",
+   "music": "atlas",
+   "name": "Salle des signes",
+   "rx": 2,
+   "ry": 0,
+   "map": [
+    "%%%%%%%%%%%%%%%%%%%%",
+    "%..................%",
+    "%.............,....%",
+    "%......,.....JP....%",
+    "%,...........d.....%",
+    "%.........;......;..",
+    "%;.....;............",
+    "%d........,...d...;%",
+    "%..................%",
+    "%................*.%",
+    "%%%%%%%%%..%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "stele",
+     "x": 3,
+     "y": 2,
+     "sym": "ⵔ",
+     "order": 1
+    },
+    {
+     "t": "stele",
+     "x": 16,
+     "y": 2,
+     "sym": "ⵢ",
+     "order": 2
+    },
+    {
+     "t": "stele",
+     "x": 3,
+     "y": 8,
+     "sym": "ⵏ",
+     "order": 3
+    },
+    {
+     "t": "altar",
+     "x": 10,
+     "y": 3,
+     "puzzle": "p_atlas1"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 5,
+     "kind": "stone",
+     "cond": "puzzle_p_atlas1"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 6,
+     "kind": "stone",
+     "cond": "puzzle_p_atlas1"
+    }
+   ],
+   "s": "atlas_z2",
+   "e": "atlas_d2"
+  },
+  {
+   "id": "atlas_d2",
+   "region": "adrar",
+   "biome": "atlas",
+   "music": "atlas",
+   "name": "Salle des gardiens",
+   "rx": 3,
+   "ry": 0,
+   "map": [
+    "%%%%%%%%%%%%%%%%%%%%",
+    "%.*o.,...........J.%",
+    "%...;..............%",
+    "%..%%.%............%",
+    "%,.%...........;...%",
+    ".......;............",
+    ".........,..,..;%...",
+    "%......R.....%%%%.,%",
+    "%...........*;.....%",
+    "%.*.........P....*.%",
+    "%%%%%%%%%%%%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 3,
+     "id": "guardian"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "jinn_water"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 5,
+     "id": "ghoulah"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 3,
+     "id": "guardian"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 5,
+     "kind": "stone",
+     "cond": "cleared"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 6,
+     "kind": "stone",
+     "cond": "cleared"
+    }
+   ],
+   "e": "atlas_d3",
+   "w": "atlas_d1"
+  },
+  {
+   "id": "atlas_d3",
+   "region": "adrar",
+   "biome": "atlas",
+   "music": "atlas",
+   "name": "Salle des épreuves",
+   "rx": 4,
+   "ry": 0,
+   "map": [
+    "%%%%%%%%%%%%%%%%%%%%",
+    "%.*..............*.%",
+    "%;....,.;....,.....%",
+    "%,........,........%",
+    "%...;..............%",
+    "..........,........%",
+    "...,....;..........%",
+    "%..................%",
+    "%.;..........,.....%",
+    "%.*..,...........*.%",
+    "%%%%%%%%%..%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "block",
+     "x": 6,
+     "y": 4
+    },
+    {
+     "t": "block",
+     "x": 13,
+     "y": 7
+    },
+    {
+     "t": "plate",
+     "x": 4,
+     "y": 2
+    },
+    {
+     "t": "plate",
+     "x": 15,
+     "y": 8
+    },
+    {
+     "t": "door",
+     "x": 9,
+     "y": 10,
+     "kind": "stone",
+     "cond": "plates",
+     "msg": "Deux dalles gravées attendent un poids. Pousse les blocs."
+    },
+    {
+     "t": "door",
+     "x": 10,
+     "y": 10,
+     "kind": "stone",
+     "cond": "plates",
+     "msg": "Deux dalles gravées attendent un poids. Pousse les blocs."
+    },
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 3,
+     "id": "hyena"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "guardian"
+    }
+   ],
+   "s": "atlas_d4",
+   "w": "atlas_d2"
+  },
+  {
+   "id": "atlas_d4",
+   "region": "adrar",
+   "biome": "atlas",
+   "music": "atlas",
+   "name": "Salle du trésor",
+   "rx": 4,
+   "ry": 1,
+   "map": [
+    "%%%%%%%%%..%%%%%%%%%",
+    "%.*,.,..;....d,R.R.%",
+    "%.............,.,..%",
+    "%.....,..,.,.......%",
+    "%..................%",
+    "%...................",
+    "%......;...;,..;....",
+    "%.;.o.............;%",
+    "%,.........o.......%",
+    "%.*.....,..........%",
+    "%%%%%%%%%%%%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 3,
+     "id": "guardian"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "jinn_water"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 5,
+     "id": "ghoulah"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 3,
+     "id": "guardian"
+    },
+    {
+     "t": "chest",
+     "x": 10,
+     "y": 3,
+     "item": "corde",
+     "n": 1,
+     "if": "cleared"
+    },
+    {
+     "t": "chest",
+     "x": 17,
+     "y": 8,
+     "item": "money",
+     "n": 30
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 5,
+     "kind": "stone",
+     "cond": "has:corde",
+     "msg": "Un passage fermé. L'objet gardé dans cette salle doit être la clé."
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 6,
+     "kind": "stone",
+     "cond": "has:corde",
+     "msg": "Un passage fermé. L'objet gardé dans cette salle doit être la clé."
+    }
+   ],
+   "n": "atlas_d3",
+   "e": "atlas_d5"
+  },
+  {
+   "id": "atlas_d5",
+   "region": "adrar",
+   "biome": "atlas",
+   "music": "atlas",
+   "name": "Salle du repos",
+   "rx": 5,
+   "ry": 1,
+   "map": [
+    "%%%%%%%%%..%%%%%%%%%",
+    "%.*...!!.........*d%",
+    "%.....!!.......J...%",
+    "%.....!!...........%",
+    "%.....!!..........,%",
+    "......!!....;......%",
+    ".;....!!.........,.%",
+    "%.....!!....P......%",
+    "%.oo..!!...........%",
+    "%.*...!!...;....;*.%",
+    "%%%%%%%%%%%%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "marabout",
+     "x": 15,
+     "y": 7
+    },
+    {
+     "t": "npc",
+     "x": 12,
+     "y": 3,
+     "id": "ifru_atlas"
+    },
+    {
+     "t": "rope",
+     "x": 4,
+     "y": 5,
+     "tx": 9,
+     "ty": 5
+    },
+    {
+     "t": "rope",
+     "x": 9,
+     "y": 6,
+     "tx": 4,
+     "ty": 6
+    }
+   ],
+   "n": "atlas_d6",
+   "w": "atlas_d4",
+   "safe": true
+  },
+  {
+   "id": "atlas_d6",
+   "region": "adrar",
+   "biome": "atlas",
+   "music": "atlas",
+   "name": "Salle de l'ancien savoir",
+   "rx": 5,
+   "ry": 0,
+   "map": [
+    "%%%%%%%%%%%%%%%%%%%%",
+    "%..................%",
+    "%....,.............%",
+    "%..;.d..d...,,.....%",
+    "%d.J.....;.........%",
+    "%........,......;;..",
+    "%..........,..;..;..",
+    "%..................%",
+    "%..........,......o%",
+    "%..;...............%",
+    "%%%%%%%%%..%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "stele",
+     "x": 10,
+     "y": 9,
+     "sym": "ⵡ",
+     "text": [
+      "Une stèle couverte de givre. Des spirales de vent entourent le signe.",
+      "« Droite, droite, gauche, haut : ainsi chante le vent qui soulève la terre. »"
+     ],
+     "learn": "vent"
+    },
+    {
+     "t": "stele",
+     "x": 3,
+     "y": 2,
+     "sym": "ⵍ",
+     "order": 1
+    },
+    {
+     "t": "stele",
+     "x": 16,
+     "y": 2,
+     "sym": "ⵣ",
+     "order": 2
+    },
+    {
+     "t": "stele",
+     "x": 3,
+     "y": 8,
+     "sym": "ⴰ",
+     "order": 3
+    },
+    {
+     "t": "stele",
+     "x": 16,
+     "y": 8,
+     "sym": "ⵡ",
+     "order": 4
+    },
+    {
+     "t": "altar",
+     "x": 10,
+     "y": 7,
+     "puzzle": "p_atlas6"
+    },
+    {
+     "t": "chest",
+     "x": 10,
+     "y": 2,
+     "item": "money",
+     "n": 25,
+     "actions": [
+      "baraka:1"
+     ],
+     "if": "puzzle_p_atlas6"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 5,
+     "kind": "stone",
+     "cond": "puzzle_p_atlas6"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 6,
+     "kind": "stone",
+     "cond": "puzzle_p_atlas6"
+    }
+   ],
+   "s": "atlas_d5",
+   "e": "atlas_d7"
+  },
+  {
+   "id": "atlas_d7",
+   "region": "adrar",
+   "biome": "atlas",
+   "music": "atlas",
+   "name": "Antichambre",
+   "rx": 6,
+   "ry": 0,
+   "map": [
+    "%%%%%%%%%%%%%%%%%%%%",
+    "%.*............*...%",
+    "%.;................%",
+    "%.....,............%",
+    "%.,................%",
+    ".,.................%",
+    ".;,...;............%",
+    "%.o.J.o.....;....P;%",
+    "%................;.%",
+    "%.*........,.....*.%",
+    "%%%%%%%%%..%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 3,
+     "id": "guardian"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "cavalier"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 5,
+     "id": "ghoulah"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 3,
+     "id": "guardian"
+    },
+    {
+     "t": "enemy",
+     "x": 8,
+     "y": 2,
+     "id": "cavalier"
+    },
+    {
+     "t": "captive",
+     "x": 17,
+     "y": 2,
+     "id": "captive3",
+     "hideIf": "rescued_captive3"
+    },
+    {
+     "t": "door",
+     "x": 9,
+     "y": 10,
+     "kind": "stone",
+     "cond": "cleared"
+    },
+    {
+     "t": "door",
+     "x": 10,
+     "y": 10,
+     "kind": "stone",
+     "cond": "cleared"
+    }
+   ],
+   "s": "atlas_d8",
+   "w": "atlas_d6"
+  },
+  {
+   "id": "atlas_d8",
+   "region": "adrar",
+   "biome": "atlas",
+   "music": "atlas",
+   "name": "Sanctuaire du gardien",
+   "rx": 6,
+   "ry": 1,
+   "map": [
+    "%%%%%%%%%..%%%%%%%%%",
+    "%*.;..............*%",
+    "%..P............P..%",
+    "%..................%",
+    "%...........,.....,%",
+    "%.;...............,.",
+    "%...,...........,...",
+    "%.........;........%",
+    "%..P............P..%",
+    "%*.............,.;*%",
+    "%%%%%%%%%%%%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "boss",
+     "x": 10,
+     "y": 4,
+     "id": "anzar"
+    },
+    {
+     "t": "trigger",
+     "x": 10,
+     "y": 8,
+     "cutscene": "boss_anzar_intro",
+     "flag": "boss_anzar_intro"
+    },
+    {
+     "t": "spawn",
+     "x": 10,
+     "y": 8
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 5,
+     "kind": "boss",
+     "cond": "boss_anzar_dead",
+     "msg": "Le sceau du gardien bloque la sortie."
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 6,
+     "kind": "boss",
+     "cond": "boss_anzar_dead",
+     "msg": "Le sceau du gardien bloque la sortie."
+    }
+   ],
+   "n": "atlas_d7",
+   "e": "atlas_post"
+  },
+  {
+   "id": "atlas_post",
+   "region": "adrar",
+   "biome": "atlas",
+   "music": "atlas",
+   "name": "Route au-delà de Adrar n'Udfel",
+   "rx": 7,
+   "ry": 1,
+   "map": [
+    "####################",
+    "#,.R,.,....,,.....T#",
+    "#T.......;;....;...#",
+    "#T.....R....RT...,.#",
+    "#..................#",
+    ".::::::::::::::::::.",
+    ".::::::::::::::::::.",
+    "#..R......;......T.#",
+    "#R......R..........#",
+    "#.......T;.........#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 8,
+     "id": "guardian"
+    },
+    {
+     "t": "enemy",
+     "x": 12,
+     "y": 8,
+     "id": "cavalier"
+    },
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 3,
+     "id": "ghoulah"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "guardian"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 5,
+     "id": "cavalier"
+    },
+    {
+     "t": "chest",
+     "x": 16,
+     "y": 2,
+     "item": "argent",
+     "n": 2
+    }
+   ],
+   "e": "desert_entry",
+   "w": "atlas_d8",
+   "cold": true
+  },
+  {
+   "id": "desert_entry",
+   "region": "tiniri",
+   "biome": "desert",
+   "music": "desert",
+   "name": "Entrée — Tiniri n'Tumlast",
+   "rx": 0,
+   "ry": 1,
+   "map": [
+    "####################",
+    "#...D......R.,d....#",
+    "#..................#",
+    "#.................;#",
+    "#..................#",
+    ".::::::::::::::::::.",
+    ".::::::::::::::::::.",
+    "#.,.........,.....R#",
+    "#d.J.R........d....#",
+    "#.....d...........J#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "sign",
+     "x": 4,
+     "y": 4,
+     "text": [
+      "*Tiniri n'Tumlast* — le Désert de la Fiancée.",
+      "Tempêtes de sable : la tenue du désert protège les yeux."
+     ]
+    },
+    {
+     "t": "trigger",
+     "x": 1,
+     "y": 5,
+     "notify": "Un vent chaud souffle du désert..."
+    },
+    {
+     "t": "npc",
+     "x": 7,
+     "y": 3,
+     "id": "berger"
+    },
+    {
+     "t": "enemy",
+     "x": 8,
+     "y": 2,
+     "id": "scorpion"
+    },
+    {
+     "t": "enemy",
+     "x": 3,
+     "y": 5,
+     "id": "viper"
+    }
+   ],
+   "e": "desert_z1",
+   "w": "atlas_post",
+   "sand": true,
+   "ambient": "wind_desert"
+  },
+  {
+   "id": "desert_z1",
+   "region": "tiniri",
+   "biome": "desert",
+   "music": "desert",
+   "name": "Tiniri n'Tumlast — sentier",
+   "rx": 1,
+   "ry": 1,
+   "map": [
+    "####################",
+    "#.d._....._...._.._#",
+    "#__._....__...._...#",
+    "#.;__.J_...DR..__..#",
+    "#R.,.......;_......#",
+    ".::::::::::::::::::.",
+    ".::::::::::::::::::.",
+    "#.....,_T..T.......#",
+    "#_.T.._.._.T_..__;.#",
+    "#_.d_.__R_.R..dJ...#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 3,
+     "id": "scorpion"
+    },
+    {
+     "t": "enemy",
+     "x": 8,
+     "y": 2,
+     "id": "viper"
+    },
+    {
+     "t": "enemy",
+     "x": 3,
+     "y": 5,
+     "id": "jinn_sand"
+    },
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 8,
+     "id": "scorpion"
+    },
+    {
+     "t": "chest",
+     "x": 17,
+     "y": 2,
+     "item": "cuir",
+     "n": 2
+    }
+   ],
+   "e": "desert_z2",
+   "w": "desert_entry",
+   "sand": true
+  },
+  {
+   "id": "desert_z2",
+   "region": "tiniri",
+   "biome": "desert",
+   "music": "desert",
+   "name": "Tiniri n'Tumlast — profondeurs",
+   "rx": 2,
+   "ry": 1,
+   "map": [
+    "#########..#########",
+    "#R.......::.T..T..T#",
+    "#........::.d.....R#",
+    "#........::....;...#",
+    "#........::.D......#",
+    ".::::::::::::::::::#",
+    ".::::::::::::::::::#",
+    "#.D......::.,......#",
+    "#..;....;::,....J..#",
+    "#.T......::...J.d.,#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 3,
+     "id": "jinn_sand"
+    },
+    {
+     "t": "enemy",
+     "x": 8,
+     "y": 2,
+     "id": "brigand"
+    },
+    {
+     "t": "enemy",
+     "x": 3,
+     "y": 5,
+     "id": "scorpion"
+    },
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 8,
+     "id": "jinn_sand"
+    },
+    {
+     "t": "enemy",
+     "x": 12,
+     "y": 8,
+     "id": "brigand"
+    }
+   ],
+   "n": "desert_d1",
+   "w": "desert_z1",
+   "sand": true
+  },
+  {
+   "id": "desert_d1",
+   "region": "tiniri",
+   "biome": "desert",
+   "music": "desert",
+   "name": "Salle des signes",
+   "rx": 2,
+   "ry": 0,
+   "map": [
+    "####################",
+    "#....;.......d.;...#",
+    "#........;...,...,.#",
+    "#.....J............#",
+    "#..,R........P.;...#",
+    "#...................",
+    "#.,.................",
+    "#............,...,.#",
+    "#....;.........J...#",
+    "#..;.............*.#",
+    "#########..#########"
+   ],
+   "objects": [
+    {
+     "t": "stele",
+     "x": 3,
+     "y": 2,
+     "sym": "ⴽ",
+     "order": 1
+    },
+    {
+     "t": "stele",
+     "x": 16,
+     "y": 2,
+     "sym": "ⵙ",
+     "order": 2
+    },
+    {
+     "t": "stele",
+     "x": 3,
+     "y": 8,
+     "sym": "ⵉ",
+     "order": 3
+    },
+    {
+     "t": "altar",
+     "x": 10,
+     "y": 3,
+     "puzzle": "p_desert1"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 5,
+     "kind": "stone",
+     "cond": "puzzle_p_desert1"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 6,
+     "kind": "stone",
+     "cond": "puzzle_p_desert1"
+    }
+   ],
+   "s": "desert_z2",
+   "e": "desert_d2"
+  },
+  {
+   "id": "desert_d2",
+   "region": "tiniri",
+   "biome": "desert",
+   "music": "desert",
+   "name": "Salle des gardiens",
+   "rx": 3,
+   "ry": 0,
+   "map": [
+    "####################",
+    "#.*........P.....*R#",
+    "#............;.....#",
+    "#..####....;.......#",
+    "#o.#.............;.#",
+    "....,......;..,.....",
+    ".....;....,.....#...",
+    "#....;.......####..#",
+    "#............*.....#",
+    "#.*d........,....*,#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 3,
+     "id": "jinn_sand"
+    },
+    {
+     "t": "enemy",
+     "x": 8,
+     "y": 2,
+     "id": "brigand"
+    },
+    {
+     "t": "enemy",
+     "x": 3,
+     "y": 5,
+     "id": "scorpion"
+    },
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 8,
+     "id": "jinn_sand"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 5,
+     "kind": "stone",
+     "cond": "cleared"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 6,
+     "kind": "stone",
+     "cond": "cleared"
+    }
+   ],
+   "e": "desert_d3",
+   "w": "desert_d1"
+  },
+  {
+   "id": "desert_d3",
+   "region": "tiniri",
+   "biome": "desert",
+   "music": "desert",
+   "name": "Salle des épreuves",
+   "rx": 4,
+   "ry": 0,
+   "map": [
+    "####################",
+    "#.*..........,...*.#",
+    "#........,.....,...#",
+    "#................,.#",
+    "#..;...;;..........#",
+    "..........,........#",
+    ".........;.........#",
+    "#..................#",
+    "#..................#",
+    "#;*..............*.#",
+    "#########..#########"
+   ],
+   "objects": [
+    {
+     "t": "block",
+     "x": 6,
+     "y": 4
+    },
+    {
+     "t": "block",
+     "x": 13,
+     "y": 7
+    },
+    {
+     "t": "plate",
+     "x": 4,
+     "y": 2
+    },
+    {
+     "t": "plate",
+     "x": 15,
+     "y": 8
+    },
+    {
+     "t": "door",
+     "x": 9,
+     "y": 10,
+     "kind": "stone",
+     "cond": "plates",
+     "msg": "Deux dalles gravées attendent un poids. Pousse les blocs."
+    },
+    {
+     "t": "door",
+     "x": 10,
+     "y": 10,
+     "kind": "stone",
+     "cond": "plates",
+     "msg": "Deux dalles gravées attendent un poids. Pousse les blocs."
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 3,
+     "id": "scorpion"
+    },
+    {
+     "t": "enemy",
+     "x": 8,
+     "y": 2,
+     "id": "viper"
+    }
+   ],
+   "s": "desert_d4",
+   "w": "desert_d2"
+  },
+  {
+   "id": "desert_d4",
+   "region": "tiniri",
+   "biome": "desert",
+   "music": "desert",
+   "name": "Salle du trésor",
+   "rx": 4,
+   "ry": 1,
+   "map": [
+    "#########..#########",
+    "#.*,.........,...*.#",
+    "#...R......;.......#",
+    "#..................#",
+    "#.........,...;.,..#",
+    "#.............;.....",
+    "#...................",
+    "#..o..............,#",
+    "#......;....*......#",
+    "#.*R.....;...*...;,#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 3,
+     "id": "jinn_sand"
+    },
+    {
+     "t": "enemy",
+     "x": 8,
+     "y": 2,
+     "id": "brigand"
+    },
+    {
+     "t": "enemy",
+     "x": 3,
+     "y": 5,
+     "id": "scorpion"
+    },
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 8,
+     "id": "jinn_sand"
+    },
+    {
+     "t": "chest",
+     "x": 10,
+     "y": 3,
+     "item": "tapis",
+     "n": 1,
+     "if": "cleared"
+    },
+    {
+     "t": "chest",
+     "x": 17,
+     "y": 8,
+     "item": "money",
+     "n": 30
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 5,
+     "kind": "stone",
+     "cond": "has:tapis",
+     "msg": "Un passage fermé. L'objet gardé dans cette salle doit être la clé."
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 6,
+     "kind": "stone",
+     "cond": "has:tapis",
+     "msg": "Un passage fermé. L'objet gardé dans cette salle doit être la clé."
+    }
+   ],
+   "n": "desert_d3",
+   "e": "desert_d5"
+  },
+  {
+   "id": "desert_d5",
+   "region": "tiniri",
+   "biome": "desert",
+   "music": "desert",
+   "name": "Salle du repos",
+   "rx": 5,
+   "ry": 1,
+   "map": [
+    "#########..#########",
+    "#.*...XX....,....*.#",
+    "#..o..XXR.,......;.#",
+    "#.....XX.......P..,#",
+    "#.....XX.,.........#",
+    "......XX,..........#",
+    "......XX,.;........#",
+    "#.;...XX..,.......,#",
+    "#..J..XX.........o.#",
+    "#.*...XX,...,....*.#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "marabout",
+     "x": 15,
+     "y": 7
+    },
+    {
+     "t": "npc",
+     "x": 12,
+     "y": 3,
+     "id": "ifru_desert"
+    },
+    {
+     "t": "carpet",
+     "x": 3,
+     "y": 5
+    }
+   ],
+   "n": "desert_d6",
+   "w": "desert_d4",
+   "safe": true
+  },
+  {
+   "id": "desert_d6",
+   "region": "tiniri",
+   "biome": "desert",
+   "music": "desert",
+   "name": "Salle de l'ancien savoir",
+   "rx": 5,
+   "ry": 0,
+   "map": [
+    "####################",
+    "#....,;............#",
+    "#......R.....;.....#",
+    "#....P.P..........d#",
+    "#.......;;.........#",
+    "#.........;.........",
+    "#.....,..;..........",
+    "#;...........R.....#",
+    "#..................#",
+    "#...........;......#",
+    "#########..#########"
+   ],
+   "objects": [
+    {
+     "t": "stele",
+     "x": 3,
+     "y": 2,
+     "sym": "ⵎ",
+     "order": 1
+    },
+    {
+     "t": "stele",
+     "x": 16,
+     "y": 2,
+     "sym": "ⵏ",
+     "order": 2
+    },
+    {
+     "t": "stele",
+     "x": 3,
+     "y": 8,
+     "sym": "ⵔ",
+     "order": 3
+    },
+    {
+     "t": "stele",
+     "x": 16,
+     "y": 8,
+     "sym": "ⵣ",
+     "order": 4
+    },
+    {
+     "t": "altar",
+     "x": 10,
+     "y": 7,
+     "puzzle": "p_desert6"
+    },
+    {
+     "t": "chest",
+     "x": 10,
+     "y": 2,
+     "item": "money",
+     "n": 25,
+     "actions": [
+      "baraka:1"
+     ],
+     "if": "puzzle_p_desert6"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 5,
+     "kind": "stone",
+     "cond": "puzzle_p_desert6"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 6,
+     "kind": "stone",
+     "cond": "puzzle_p_desert6"
+    }
+   ],
+   "s": "desert_d5",
+   "e": "desert_d7"
+  },
+  {
+   "id": "desert_d7",
+   "region": "tiniri",
+   "biome": "desert",
+   "music": "desert",
+   "name": "Antichambre",
+   "rx": 6,
+   "ry": 0,
+   "map": [
+    "####################",
+    "#.*..J......;.,J...#",
+    "#..................#",
+    "#...........R....,.#",
+    "#.,;..........,....#",
+    "..........,......;.#",
+    ".....;;;...........#",
+    "#....;..........,.J#",
+    "#..,...............#",
+    "#.*...,..........*d#",
+    "#########..#########"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 3,
+     "id": "jinn_sand"
+    },
+    {
+     "t": "enemy",
+     "x": 8,
+     "y": 2,
+     "id": "cavalier"
+    },
+    {
+     "t": "enemy",
+     "x": 3,
+     "y": 5,
+     "id": "brigand"
+    },
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 8,
+     "id": "jinn_sand"
+    },
+    {
+     "t": "enemy",
+     "x": 12,
+     "y": 8,
+     "id": "cavalier"
+    },
+    {
+     "t": "captive",
+     "x": 17,
+     "y": 2,
+     "id": "captive4",
+     "hideIf": "rescued_captive4"
+    },
+    {
+     "t": "door",
+     "x": 9,
+     "y": 10,
+     "kind": "stone",
+     "cond": "cleared"
+    },
+    {
+     "t": "door",
+     "x": 10,
+     "y": 10,
+     "kind": "stone",
+     "cond": "cleared"
+    }
+   ],
+   "s": "desert_d8",
+   "w": "desert_d6"
+  },
+  {
+   "id": "desert_d8",
+   "region": "tiniri",
+   "biome": "desert",
+   "music": "desert",
+   "name": "Sanctuaire du gardien",
+   "rx": 6,
+   "ry": 1,
+   "map": [
+    "#########..#########",
+    "#*;...............*#",
+    "#..P............P..#",
+    "#..................#",
+    "#..................#",
+    "#,.....;............",
+    "#...............;...",
+    "#..................#",
+    "#..P..;..;....,.P..#",
+    "#*............;,..*#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "boss",
+     "x": 10,
+     "y": 4,
+     "id": "gurzil"
+    },
+    {
+     "t": "trigger",
+     "x": 10,
+     "y": 8,
+     "cutscene": "boss_gurzil_intro",
+     "flag": "boss_gurzil_intro"
+    },
+    {
+     "t": "spawn",
+     "x": 10,
+     "y": 8
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 5,
+     "kind": "boss",
+     "cond": "boss_gurzil_dead",
+     "msg": "Le sceau du gardien bloque la sortie."
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 6,
+     "kind": "boss",
+     "cond": "boss_gurzil_dead",
+     "msg": "Le sceau du gardien bloque la sortie."
+    }
+   ],
+   "n": "desert_d7",
+   "e": "desert_post"
+  },
+  {
+   "id": "desert_post",
+   "region": "tiniri",
+   "biome": "desert",
+   "music": "desert",
+   "name": "Route au-delà de Tiniri n'Tumlast",
+   "rx": 7,
+   "ry": 1,
+   "map": [
+    "####################",
+    "#...T........d.,...#",
+    "#..........R;.,..,.#",
+    "#.........,........#",
+    "#.......J...J......#",
+    ".::::::::::::::::::.",
+    ".::::::::::::::::::.",
+    "#...R...D::........#",
+    "#........::d.......#",
+    "#..JD....::T......D#",
+    "#########::#########"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "jinn_sand"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 5,
+     "id": "cavalier"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 3,
+     "id": "brigand"
+    },
+    {
+     "t": "enemy",
+     "x": 8,
+     "y": 2,
+     "id": "jinn_sand"
+    },
+    {
+     "t": "enemy",
+     "x": 3,
+     "y": 5,
+     "id": "cavalier"
+    },
+    {
+     "t": "chest",
+     "x": 16,
+     "y": 2,
+     "item": "cedre",
+     "n": 2
+    },
+    {
+     "t": "sign",
+     "x": 8,
+     "y": 8,
+     "ahaggar": true,
+     "text": [
+      "Une piste caravanière file vers le sud, vers les monts noirs de l'*Ahaggar*."
+     ]
+    }
+   ],
+   "e": "v_south",
+   "w": "desert_d8",
+   "sand": true,
+   "s": "ah_campement"
+  },
+  {
+   "id": "c_entry",
+   "region": "ighrem",
+   "biome": "citadel",
+   "music": "citadel",
+   "name": "Portes d'Ighrem n'Wakal",
+   "rx": 1,
+   "ry": 3,
+   "map": [
+    "#########..#########",
+    "#....D...::R....P..#",
+    "#..P.....::........#",
+    "#........::........#",
+    "#,...,..;::......;;#",
+    "#........::........#",
+    "#........::....,...#",
+    "#,.....T.::.P.,....#",
+    "#........::........#",
+    "#......D.::d.......#",
+    "#########..#########"
+   ],
+   "objects": [
+    {
+     "t": "trigger",
+     "x": 9,
+     "y": 9,
+     "notify": "Une odeur de benjoin flotte dans l'air."
+    },
+    {
+     "t": "sign",
+     "x": 6,
+     "y": 4,
+     "text": [
+      "*Ighrem n'Wakal* — la Citadelle de la Terre.",
+      "Ici dort Antée, fils de la Terre, qui se relève chaque fois qu'il la touche."
+     ]
+    },
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 3,
+     "id": "ghoulah"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 3,
+     "id": "jinn_fire"
+    },
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 8,
+     "id": "guardian"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "jinn_sand"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 5,
+     "id": "cavalier"
+    }
+   ],
+   "n": "c_r1",
+   "s": "v_north",
+   "ambient": "wind_mountain"
+  },
+  {
+   "id": "c_r1",
+   "region": "ighrem",
+   "biome": "citadel",
+   "music": "citadel",
+   "name": "Salle du nom oublié",
+   "rx": 1,
+   "ry": 2,
+   "map": [
+    "#########..#########",
+    "#..;...........;...#",
+    "#*...........;.....#",
+    "#............R..,..#",
+    "#............P.....#",
+    "#..............;...#",
+    "#..,......;........#",
+    "#..,..,............#",
+    "#o,..........,.....#",
+    "#...........,......#",
+    "#########..#########"
+   ],
+   "objects": [
+    {
+     "t": "stele",
+     "x": 3,
+     "y": 2,
+     "sym": "ⵣ",
+     "order": 1
+    },
+    {
+     "t": "stele",
+     "x": 16,
+     "y": 2,
+     "sym": "ⴰ",
+     "order": 2
+    },
+    {
+     "t": "stele",
+     "x": 3,
+     "y": 8,
+     "sym": "ⵔ",
+     "order": 3
+    },
+    {
+     "t": "stele",
+     "x": 16,
+     "y": 8,
+     "sym": "ⵉ",
+     "order": 4
+    },
+    {
+     "t": "stele",
+     "x": 10,
+     "y": 8,
+     "sym": "ⵎ",
+     "order": 5
+    },
+    {
+     "t": "altar",
+     "x": 10,
+     "y": 3,
+     "puzzle": "p_citadel"
+    },
+    {
+     "t": "door",
+     "x": 9,
+     "y": 0,
+     "kind": "stone",
+     "cond": "puzzle_p_citadel"
+    },
+    {
+     "t": "door",
+     "x": 10,
+     "y": 0,
+     "kind": "stone",
+     "cond": "puzzle_p_citadel"
+    }
+   ],
+   "n": "c_r2",
+   "s": "c_entry"
+  },
+  {
+   "id": "c_r2",
+   "region": "ighrem",
+   "biome": "citadel",
+   "music": "citadel",
+   "name": "Hall des gardiens d'argile",
+   "rx": 1,
+   "ry": 1,
+   "map": [
+    "####################",
+    "#.*..........;...*.#",
+    "#.J...,,....P..;*.;#",
+    "#.J##.#...,........#",
+    "#..#...;;...;......#",
+    "#...................",
+    "#....;..........#...",
+    "#...;........####..#",
+    "#..................#",
+    "#.*........;...;;*.#",
+    "#########..#########"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 3,
+     "id": "cavalier"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 3,
+     "id": "guardian"
+    },
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 8,
+     "id": "ghoulah"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 8,
+     "id": "jinn_fire"
+    },
+    {
+     "t": "enemy",
+     "x": 8,
+     "y": 2,
+     "id": "brigand"
+    },
+    {
+     "t": "enemy",
+     "x": 12,
+     "y": 8,
+     "id": "jinn_sand"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 5,
+     "kind": "stone",
+     "cond": "cleared"
+    },
+    {
+     "t": "door",
+     "x": 19,
+     "y": 6,
+     "kind": "stone",
+     "cond": "cleared"
+    }
+   ],
+   "s": "c_r1",
+   "e": "c_r3"
+  },
+  {
+   "id": "c_r3",
+   "region": "ighrem",
+   "biome": "citadel",
+   "music": "citadel",
+   "name": "Repos des ancêtres",
+   "rx": 2,
+   "ry": 1,
+   "map": [
+    "#########..#########",
+    "#.*......,.......*.#",
+    "#......d...;.......#",
+    "#.;........;...;.;.#",
+    "#.P....rrrrrr,.....#",
+    "..;....rrrrrr......#",
+    "..;....rrrrrr......#",
+    "#..................#",
+    "#..........,.......#",
+    "#.*.R..........;.*.#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "marabout",
+     "x": 5,
+     "y": 3
+    },
+    {
+     "t": "npc",
+     "x": 14,
+     "y": 3,
+     "id": "captive5",
+     "hideIf": "rescued_captive5"
+    },
+    {
+     "t": "npc",
+     "x": 8,
+     "y": 7,
+     "id": "ifru_citadel"
+    }
+   ],
+   "n": "c_r4",
+   "w": "c_r2",
+   "safe": true
+  },
+  {
+   "id": "c_r4",
+   "region": "ighrem",
+   "biome": "citadel",
+   "music": "citadel",
+   "name": "Salle des vents",
+   "rx": 2,
+   "ry": 0,
+   "map": [
+    "####################",
+    "#;*.............J*.#",
+    "#,.....o.;.......;.#",
+    "#..;...............#",
+    "#......,..,........#",
+    "...................#",
+    "................;..#",
+    "#........,.........#",
+    "#.....,o...........#",
+    "#.*,.............*.#",
+    "#########..#########"
+   ],
+   "objects": [
+    {
+     "t": "vent",
+     "x": 5,
+     "y": 3
+    },
+    {
+     "t": "vent",
+     "x": 14,
+     "y": 3
+    },
+    {
+     "t": "vent",
+     "x": 5,
+     "y": 8
+    },
+    {
+     "t": "vent",
+     "x": 14,
+     "y": 8
+    },
+    {
+     "t": "sign",
+     "x": 10,
+     "y": 5,
+     "text": [
+      "Quatre bouches de vent dorment dans la pierre.",
+      "Joue le *Chant du vent* à la gasba : flèches droite, droite, gauche, haut."
+     ]
+    },
+    {
+     "t": "chest",
+     "x": 10,
+     "y": 2,
+     "item": "tagelmust_beni",
+     "n": 1,
+     "if": "played_vent"
+    },
+    {
+     "t": "door",
+     "x": 0,
+     "y": 5,
+     "kind": "melody",
+     "melody": "vent",
+     "msg": "Une porte gravée de spirales. Le vent pourrait l'ouvrir..."
+    },
+    {
+     "t": "door",
+     "x": 0,
+     "y": 6,
+     "kind": "melody",
+     "melody": "vent",
+     "msg": "Une porte gravée de spirales. Le vent pourrait l'ouvrir..."
+    }
+   ],
+   "s": "c_r3",
+   "w": "c_boss"
+  },
+  {
+   "id": "c_boss",
+   "region": "ighrem",
+   "biome": "citadel",
+   "music": "citadel",
+   "name": "Cœur de la Terre",
+   "rx": 1,
+   "ry": 0,
+   "map": [
+    "####################",
+    "#*..;...;.........*#",
+    "#.,P.......;.;..P..#",
+    "#.............;....#",
+    "#.............,....#",
+    "#....;..............",
+    "#...,....,..........",
+    "#..................#",
+    "#..P............P..#",
+    "#*..........;.....*#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "vent",
+     "x": 4,
+     "y": 3
+    },
+    {
+     "t": "vent",
+     "x": 15,
+     "y": 3
+    },
+    {
+     "t": "vent",
+     "x": 4,
+     "y": 8
+    },
+    {
+     "t": "vent",
+     "x": 15,
+     "y": 8
+    },
+    {
+     "t": "boss",
+     "x": 10,
+     "y": 4,
+     "id": "antee"
+    },
+    {
+     "t": "trigger",
+     "x": 10,
+     "y": 8,
+     "cutscene": "boss_antee_intro",
+     "flag": "boss_antee_intro"
+    }
+   ],
+   "e": "c_r4"
+  },
+  {
+   "id": "dz_casbah",
+   "region": "dzayer",
+   "biome": "corniche",
+   "music": "corniche",
+   "name": "La Casbah",
+   "rx": 3,
+   "ry": 1,
+   "map": [
+    "####################",
+    "#*..Y....##....J..*#",
+    "#.......#rr#.......#",
+    "#..::::::rr::::::..#",
+    "#..:.....rr.....:..#",
+    "::::....:rr:....::::",
+    "::::....:::::...::::",
+    "#..:............:..#",
+    "#.J:..o......o..:J.#",
+    "#*..Y....::....Y..*#",
+    "####################"
+   ],
+   "objects": [
+    {
+     "t": "trigger",
+     "x": 18,
+     "y": 5,
+     "flag": "intro_dzayer",
+     "d": "dz_arrivee"
+    },
+    {
+     "t": "sign",
+     "x": 13,
+     "y": 4,
+     "text": [
+      "*La Casbah d'Alger* : la vieille ville, entre la colline et la mer.",
+      "Ouest : les ruines de la côte · Est : le chemin du ksar"
+     ]
+    },
+    {
+     "t": "npc",
+     "x": 6,
+     "y": 4,
+     "id": "chaabi"
+    },
+    {
+     "t": "npc",
+     "x": 14,
+     "y": 7,
+     "id": "pecheuse",
+     "wander": true
+    },
+    {
+     "t": "marabout",
+     "x": 3,
+     "y": 7
+    },
+    {
+     "t": "chest",
+     "x": 12,
+     "y": 8,
+     "item": "eau_aguerssif",
+     "n": 1
+    }
+   ],
+   "safe": true,
+   "ambient": "sea_waves",
+   "w": "dz_ruines",
+   "e": "v_west"
+  },
+  {
+   "id": "dz_ruines",
+   "region": "dzayer",
+   "biome": "corniche",
+   "music": "corniche",
+   "name": "Ruines de la côte",
+   "rx": 2,
+   "ry": 1,
+   "map": [
+    "~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~",
+    "%_R___~~~~~~~~__R__%",
+    "%..P.._______..P...%",
+    "%..........;;;.....%",
+    "..........;;;;......",
+    "....D.....;;;;......",
+    "%..P...........P...%",
+    "%.J....o...R.....J.%",
+    "%..T.....P....T....%",
+    "%%%%%%%%%%%%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "sign",
+     "x": 7,
+     "y": 5,
+     "text": [
+      "Des colonnes et des mosaïques à demi enfouies regardent la mer.",
+      "Phéniciens, Numides puis Romains ont bâti sur cette côte, comme à *Tipaza*."
+     ]
+    },
+    {
+     "t": "sign",
+     "x": 5,
+     "y": 6,
+     "hidden": true,
+     "text": [
+      "Une stèle gravée d'un triangle, d'une barre et d'un disque : le signe de *Tanit*.",
+      "Sur les stèles de Carthage, ce signe accompagne souvent un croissant de lune."
+     ]
+    },
+    {
+     "t": "enemy",
+     "x": 6,
+     "y": 4,
+     "id": "crabe"
+    },
+    {
+     "t": "enemy",
+     "x": 13,
+     "y": 7,
+     "id": "crabe"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 4,
+     "id": "crabe"
+    },
+    {
+     "t": "enemy",
+     "x": 9,
+     "y": 1,
+     "id": "sirene"
+    },
+    {
+     "t": "chest",
+     "x": 18,
+     "y": 8,
+     "item": "money",
+     "n": 25
+    }
+   ],
+   "ambient": "sea_waves",
+   "e": "dz_casbah",
+   "w": "dz_falaises"
+  },
+  {
+   "id": "dz_falaises",
+   "region": "dzayer",
+   "biome": "corniche",
+   "music": "corniche",
+   "name": "Falaises de craie",
+   "rx": 1,
+   "ry": 1,
+   "map": [
+    "%%%%%%%%%%%%%%%%%%%%",
+    "%~~~~T...,....Y...R%",
+    "%~~~~__.....R......%",
+    "%~~~___......,..T..%",
+    "%~~~__....*........%",
+    "%~~~__..............",
+    "%~~~___.............",
+    "%~~~~__....R...,...%",
+    "%~~~~~__.....J.....%",
+    "%~~~~~~__..T....R..%",
+    "%%%%%%%%%..%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "trigger",
+     "x": 18,
+     "y": 5,
+     "notify": "Le vent de mer fouette les falaises de craie."
+    },
+    {
+     "t": "enemy",
+     "x": 3,
+     "y": 5,
+     "id": "sirene"
+    },
+    {
+     "t": "chest",
+     "x": 16,
+     "y": 8,
+     "item": "amulette_nacre",
+     "n": 1
+    },
+    {
+     "t": "enemy",
+     "x": 9,
+     "y": 3,
+     "id": "noye"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 7,
+     "id": "noye"
+    },
+    {
+     "t": "enemy",
+     "x": 7,
+     "y": 8,
+     "id": "crabe"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 2,
+     "id": "crabe"
+    }
+   ],
+   "ambient": "sea_waves",
+   "e": "dz_ruines",
+   "s": "dz_grotte1"
+  },
+  {
+   "id": "dz_grotte1",
+   "region": "dzayer",
+   "biome": "corniche",
+   "music": "corniche",
+   "name": "Grotte des marées",
+   "rx": 1,
+   "ry": 2,
+   "map": [
+    "%%%%%%%%%..%%%%%%%%%",
+    "%~~~....__..___...*%",
+    "%~~~__.._____...R..%",
+    "%~~__..___..__..___%",
+    "%~~_.._______..____%",
+    "____..__!____..____%",
+    "____..___..____.._.%",
+    "%~~_..____.._____..%",
+    "%~~~__..__..R..__..%",
+    "%~~~~~..*......~~~~%",
+    "%%%%%%%%%%%%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "trigger",
+     "x": 10,
+     "y": 1,
+     "notify": "La mer respire dans la grotte : surveille la marée."
+    },
+    {
+     "t": "sign",
+     "x": 6,
+     "y": 1,
+     "text": [
+      "Des traces d'eau marquent la paroi à hauteur d'homme.",
+      "Quand le sable mouillé se couvre d'eau, quitte l'*estran* : la marée monte vite."
+     ]
+    },
+    {
+     "t": "enemy",
+     "x": 6,
+     "y": 4,
+     "id": "noye"
+    },
+    {
+     "t": "enemy",
+     "x": 13,
+     "y": 6,
+     "id": "noye"
+    },
+    {
+     "t": "enemy",
+     "x": 16,
+     "y": 8,
+     "id": "crabe"
+    },
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 8,
+     "id": "crabe"
+    },
+    {
+     "t": "chest",
+     "x": 17,
+     "y": 2,
+     "item": "money",
+     "n": 30
+    }
+   ],
+   "dark": true,
+   "tide": true,
+   "ambient": "sea_waves",
+   "n": "dz_falaises",
+   "w": "dz_grotte2"
+  },
+  {
+   "id": "dz_grotte2",
+   "region": "dzayer",
+   "biome": "corniche",
+   "music": "corniche",
+   "name": "Grotte du chant",
+   "rx": 0,
+   "ry": 2,
+   "map": [
+    "%%%%%%%%%..%%%%%%%%%",
+    "%*..____....____..*%",
+    "%..______..______..%",
+    "%~~~~__......__~~~~%",
+    "%~~~~_...D.....~~~~%",
+    "%~~~__..........____",
+    "%~~___...........___",
+    "%~~~~__........__~~%",
+    "%..____..R....____.%",
+    "%*...___....___...*%",
+    "%%%%%%%%%%%%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "sign",
+     "x": 9,
+     "y": 5,
+     "hidden": true,
+     "text": [
+      "Une stèle tombée de la falaise. Le signe de Tanit y est gravé, couvert de sel.",
+      "Quelqu'un a déposé des coquillages à son pied, comme une offrande."
+     ]
+    },
+    {
+     "t": "enemy",
+     "x": 2,
+     "y": 3,
+     "id": "sirene"
+    },
+    {
+     "t": "enemy",
+     "x": 17,
+     "y": 3,
+     "id": "sirene"
+    },
+    {
+     "t": "enemy",
+     "x": 7,
+     "y": 6,
+     "id": "noye"
+    },
+    {
+     "t": "enemy",
+     "x": 12,
+     "y": 7,
+     "id": "noye"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 2,
+     "id": "crabe"
+    },
+    {
+     "t": "marabout",
+     "x": 4,
+     "y": 8
+    },
+    {
+     "t": "chest",
+     "x": 10,
+     "y": 8,
+     "item": "bouclier_corail",
+     "n": 1,
+     "actions": [
+      "baraka:1"
+     ]
+    },
+    {
+     "t": "door",
+     "x": 9,
+     "y": 0,
+     "kind": "stone",
+     "cond": "cleared",
+     "msg": "Une grille de corail ferme le passage. Les gardiens de la grotte veillent encore."
+    },
+    {
+     "t": "door",
+     "x": 10,
+     "y": 0,
+     "kind": "stone",
+     "cond": "cleared",
+     "msg": "Une grille de corail ferme le passage. Les gardiens de la grotte veillent encore."
+    }
+   ],
+   "dark": true,
+   "tide": true,
+   "ambient": "sea_waves",
+   "e": "dz_grotte1",
+   "n": "dz_sanctuaire"
+  },
+  {
+   "id": "dz_sanctuaire",
+   "region": "dzayer",
+   "biome": "corniche",
+   "music": "corniche",
+   "name": "Sanctuaire englouti",
+   "rx": 0,
+   "ry": 1,
+   "map": [
+    "%%%%%%%%%%%%%%%%%%%%",
+    "%*________________*%",
+    "%_::____________::_%",
+    "%_::____________::_%",
+    "%__________________%",
+    "%_____::____::_____%",
+    "%_____::____::_____%",
+    "%_::_____::_____::_%",
+    "%_::_____::_____::_%",
+    "%*_______::_______*%",
+    "%%%%%%%%%..%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "boss",
+     "x": 10,
+     "y": 4,
+     "id": "tanit"
+    },
+    {
+     "t": "trigger",
+     "x": 10,
+     "y": 8,
+     "cutscene": "boss_tanit_intro",
+     "flag": "boss_tanit_intro"
+    },
+    {
+     "t": "spawn",
+     "x": 10,
+     "y": 8
+    }
+   ],
+   "tide": true,
+   "ambient": "sea_waves",
+   "s": "dz_grotte2"
+  },
+  {
+   "id": "ah_campement",
+   "region": "ahaggar",
+   "biome": "ahaggar",
+   "music": "ahaggar",
+   "name": "Campement de l'Atakor",
+   "rx": 3,
+   "ry": 0,
+   "map": [
+    "%%%%%%%%%::%%%%%%%%%",
+    "%T...d...::....d..T%",
+    "%........::........%",
+    "%..o.....::....J...%",
+    "%........rr........%",
+    "::::::::::*:.......%",
+    "::::::::::::.......%",
+    "%....d......Y......%",
+    "%.J.........rr..d..%",
+    "%T.....Y.......o..T%",
+    "%%%%%%%%%%%%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "trigger",
+     "x": 9,
+     "y": 1,
+     "flag": "intro_ahaggar",
+     "d": "ah_arrivee"
+    },
+    {
+     "t": "npc",
+     "x": 7,
+     "y": 4,
+     "id": "amghar_ehen"
+    },
+    {
+     "t": "npc",
+     "x": 14,
+     "y": 5,
+     "id": "imzad"
+    },
+    {
+     "t": "marabout",
+     "x": 16,
+     "y": 2
+    },
+    {
+     "t": "sign",
+     "x": 4,
+     "y": 5,
+     "text": [
+      "*Ahaggar* : le massif volcanique du Hoggar, au cœur du Sahara.",
+      "Ouest : le plateau de basalte · Nord : la piste du désert"
+     ]
+    }
+   ],
+   "safe": true,
+   "ambient": "wind_desert",
+   "w": "ah_plateau",
+   "n": "desert_post"
+  },
+  {
+   "id": "ah_plateau",
+   "region": "ahaggar",
+   "biome": "ahaggar",
+   "music": "ahaggar",
+   "name": "Plateau de basalte",
+   "rx": 2,
+   "ry": 0,
+   "map": [
+    "%%%%%%%%%%%%%%%%%%%%",
+    "%.R...,...%%...R...%",
+    "%...P.....%%..,....%",
+    "%..,....._____..R..%",
+    "%.R....______......%",
+    "...........___......",
+    "............,.......",
+    "%..._____.......P..%",
+    "%...______..R......%",
+    "%.R...........,..R.%",
+    "%%%%%%%%%..%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 4,
+     "id": "scorpion_basalte"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 2,
+     "id": "scorpion_basalte"
+    },
+    {
+     "t": "enemy",
+     "x": 6,
+     "y": 8,
+     "id": "scorpion_basalte"
+    },
+    {
+     "t": "enemy",
+     "x": 15,
+     "y": 7,
+     "id": "jinn_fire"
+    },
+    {
+     "t": "enemy",
+     "x": 9,
+     "y": 2,
+     "id": "kel_essuf"
+    },
+    {
+     "t": "chest",
+     "x": 18,
+     "y": 1,
+     "item": "money",
+     "n": 30
+    }
+   ],
+   "night_cycle": true,
+   "ambient": "wind_desert",
+   "e": "ah_campement",
+   "s": "ah_oued"
+  },
+  {
+   "id": "ah_oued",
+   "region": "ahaggar",
+   "biome": "ahaggar",
+   "music": "ahaggar",
+   "name": "Oued aux acacias",
+   "rx": 2,
+   "ry": 1,
+   "map": [
+    "%%%%%%%%%..%%%%%%%%%",
+    "%T.......::......T.%",
+    "%....~~~~::~~~.....%",
+    "%...~~~~~==~~~~....%",
+    "%....~~~~::~~~..Y..%",
+    "::::.....::.........",
+    "::::.....::.........",
+    "%..Y.....::....T...%",
+    "%.....T..::........%",
+    "%T.......::.....T..%",
+    "%%%%%%%%%%%%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "sign",
+     "x": 12,
+     "y": 5,
+     "text": [
+      "Une *guelta* : une mare d'eau permanente, abritée entre les rochers.",
+      "Les caravanes s'y arrêtent depuis des siècles pour abreuver les dromadaires."
+     ]
+    },
+    {
+     "t": "marabout",
+     "x": 15,
+     "y": 8
+    },
+    {
+     "t": "chest",
+     "x": 17,
+     "y": 2,
+     "item": "gandoura_indigo",
+     "n": 1
+    },
+    {
+     "t": "enemy",
+     "x": 4,
+     "y": 8,
+     "id": "scorpion_basalte"
+    },
+    {
+     "t": "enemy",
+     "x": 14,
+     "y": 2,
+     "id": "jinn_fire"
+    },
+    {
+     "t": "enemy",
+     "x": 13,
+     "y": 7,
+     "id": "kel_essuf"
+    }
+   ],
+   "night_cycle": true,
+   "ambient": "wind_desert",
+   "n": "ah_plateau",
+   "w": "ah_abri"
+  },
+  {
+   "id": "ah_abri",
+   "region": "ahaggar",
+   "biome": "ahaggar",
+   "music": "ahaggar",
+   "name": "Abri sous roche",
+   "rx": 1,
+   "ry": 1,
+   "map": [
+    "%%%%%%%%%%%%%%%%%%%%",
+    "%%D%%D%%%%%%D%%D%%%%",
+    "%..........,.......%",
+    "%..R....;......R...%",
+    "%.......;;.........%",
+    ".........;..........",
+    "....................",
+    "%...;..........;...%",
+    "%..R.....P.......R.%",
+    "%..................%",
+    "%%%%%%%%%%%%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "sign",
+     "x": 2,
+     "y": 2,
+     "text": [
+      "Des girafes, des bœufs aux longues cornes, des chars : la paroi raconte un Sahara vert.",
+      "Ces gravures et ces peintures ont été laissées il y a des milliers d'années."
+     ]
+    },
+    {
+     "t": "sign",
+     "x": 12,
+     "y": 2,
+     "text": [
+      "À côté des animaux, des signes *tifinagh* anciens.",
+      "Les Touaregs écrivent encore aujourd'hui avec cette écriture, qu'ils appellent *tifinagh*."
+     ]
+    },
+    {
+     "t": "stele",
+     "x": 9,
+     "y": 4,
+     "sym": "ⵣ",
+     "text": [
+      "Le signe ⵣ, *yaz* : l'homme libre.",
+      "On le retrouve sur les bijoux, les tapis et les drapeaux amazighs."
+     ]
+    },
+    {
+     "t": "enemy",
+     "x": 5,
+     "y": 6,
+     "id": "kel_essuf"
+    },
+    {
+     "t": "enemy",
+     "x": 15,
+     "y": 4,
+     "id": "kel_essuf"
+    },
+    {
+     "t": "enemy",
+     "x": 12,
+     "y": 8,
+     "id": "scorpion_basalte"
+    },
+    {
+     "t": "chest",
+     "x": 17,
+     "y": 9,
+     "item": "takouba_ahaggar",
+     "n": 1,
+     "actions": [
+      "baraka:1"
+     ]
+    }
+   ],
+   "night_cycle": true,
+   "ambient": "wind_desert",
+   "e": "ah_oued",
+   "w": "ah_orgues"
+  },
+  {
+   "id": "ah_orgues",
+   "region": "ahaggar",
+   "biome": "ahaggar",
+   "music": "ahaggar",
+   "name": "Orgues de basalte",
+   "rx": 0,
+   "ry": 1,
+   "map": [
+    "%%%%%%%%%..%%%%%%%%%",
+    "%PP.P....::...P.PP.%",
+    "%P.......::.......P%",
+    "%..R.....::..!!..R.%",
+    "%....!!..::........%",
+    "%........::.........",
+    "%..P.....::.........",
+    "%.......!!.....P...%",
+    "%P..R.........R...P%",
+    "%PP.P...........PP.%",
+    "%%%%%%%%%%%%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "trigger",
+     "x": 18,
+     "y": 5,
+     "notify": "Le vent siffle dans les orgues de basalte comme dans une flûte géante."
+    },
+    {
+     "t": "enemy",
+     "x": 4,
+     "y": 5,
+     "id": "jinn_fire"
+    },
+    {
+     "t": "enemy",
+     "x": 15,
+     "y": 4,
+     "id": "jinn_fire"
+    },
+    {
+     "t": "enemy",
+     "x": 7,
+     "y": 8,
+     "id": "kel_essuf"
+    },
+    {
+     "t": "enemy",
+     "x": 12,
+     "y": 2,
+     "id": "scorpion_basalte"
+    },
+    {
+     "t": "enemy",
+     "x": 13,
+     "y": 7,
+     "id": "scorpion_basalte"
+    },
+    {
+     "t": "door",
+     "x": 9,
+     "y": 0,
+     "kind": "stone",
+     "cond": "cleared",
+     "msg": "Des blocs de basalte ferment la montée. Les ombres du ravin veillent encore."
+    },
+    {
+     "t": "door",
+     "x": 10,
+     "y": 0,
+     "kind": "stone",
+     "cond": "cleared",
+     "msg": "Des blocs de basalte ferment la montée. Les ombres du ravin veillent encore."
+    }
+   ],
+   "night_cycle": true,
+   "ambient": "wind_mountain",
+   "e": "ah_abri",
+   "n": "ah_cratere"
+  },
+  {
+   "id": "ah_cratere",
+   "region": "ahaggar",
+   "biome": "ahaggar",
+   "music": "ahaggar",
+   "name": "Cratère de la Lune noire",
+   "rx": 0,
+   "ry": 0,
+   "map": [
+    "%%%%%%%%%%%%%%%%%%%%",
+    "%P................P%",
+    "%.::............::.%",
+    "%.::............::.%",
+    "%..................%",
+    "%.....::....::.....%",
+    "%.....::....::.....%",
+    "%.::.....::.....::.%",
+    "%.::.....::.....::.%",
+    "%P.......::.......P%",
+    "%%%%%%%%%..%%%%%%%%%"
+   ],
+   "objects": [
+    {
+     "t": "boss",
+     "x": 10,
+     "y": 4,
+     "id": "ahilal"
+    },
+    {
+     "t": "trigger",
+     "x": 10,
+     "y": 8,
+     "cutscene": "boss_ahilal_intro",
+     "flag": "boss_ahilal_intro"
+    },
+    {
+     "t": "spawn",
+     "x": 10,
+     "y": 8
+    },
+    {
+     "t": "brazier",
+     "x": 4,
+     "y": 2
+    },
+    {
+     "t": "brazier",
+     "x": 15,
+     "y": 2
+    },
+    {
+     "t": "brazier",
+     "x": 4,
+     "y": 8
+    },
+    {
+     "t": "brazier",
+     "x": 15,
+     "y": 8
+    },
+    {
+     "t": "sign",
+     "x": 10,
+     "y": 9,
+     "hidden": true,
+     "text": [
+      "Quatre braseros éteints entourent le cratère.",
+      "Le *sort de feu* pourrait les rallumer. Là où la lumière tombe, l'ombre se fendille."
+     ]
+    }
+   ],
+   "night": true,
+   "ambient": "wind_mountain",
+   "s": "ah_orgues"
+  }
+ ]
+}

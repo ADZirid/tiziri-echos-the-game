@@ -1,0 +1,233 @@
+{
+ "boss": "tanit",
+ "ppu": 32,
+ "width": 96,
+ "height": 155,
+ "bones": [
+  {
+   "name": "hanche",
+   "parent": -1,
+   "x": 48,
+   "y": 72,
+   "part": "skirt",
+   "flip": false
+  },
+  {
+   "name": "cuisseG",
+   "parent": 0,
+   "x": 43,
+   "y": 70,
+   "part": "thigh",
+   "flip": false
+  },
+  {
+   "name": "tibiaG",
+   "parent": 1,
+   "x": 43,
+   "y": 52,
+   "part": "shin",
+   "flip": false
+  },
+  {
+   "name": "cuisseD",
+   "parent": 0,
+   "x": 53,
+   "y": 70,
+   "part": "thigh",
+   "flip": false
+  },
+  {
+   "name": "tibiaD",
+   "parent": 3,
+   "x": 53,
+   "y": 52,
+   "part": "shin",
+   "flip": false
+  },
+  {
+   "name": "torse",
+   "parent": 0,
+   "x": 48,
+   "y": 74,
+   "part": "torso",
+   "flip": false
+  },
+  {
+   "name": "tete",
+   "parent": 5,
+   "x": 48,
+   "y": 105,
+   "part": "head_calm",
+   "flip": false
+  },
+  {
+   "name": "tresse0",
+   "parent": 6,
+   "x": 48,
+   "y": 127,
+   "part": "braid0",
+   "flip": false
+  },
+  {
+   "name": "tresse1",
+   "parent": 7,
+   "x": 48,
+   "y": 113,
+   "part": "braid1",
+   "flip": false
+  },
+  {
+   "name": "tresse2",
+   "parent": 8,
+   "x": 48,
+   "y": 99,
+   "part": "braid2",
+   "flip": false
+  },
+  {
+   "name": "epauleG",
+   "parent": 5,
+   "x": 36,
+   "y": 102,
+   "part": "arm",
+   "flip": true
+  },
+  {
+   "name": "coudeG",
+   "parent": 10,
+   "x": 36,
+   "y": 86,
+   "part": "forearm",
+   "flip": true
+  },
+  {
+   "name": "bouclier",
+   "parent": 11,
+   "x": 36,
+   "y": 71,
+   "part": "shield",
+   "flip": true
+  },
+  {
+   "name": "epauleD",
+   "parent": 5,
+   "x": 60,
+   "y": 102,
+   "part": "arm",
+   "flip": false
+  },
+  {
+   "name": "coudeD",
+   "parent": 13,
+   "x": 60,
+   "y": 86,
+   "part": "forearm",
+   "flip": false
+  },
+  {
+   "name": "lance",
+   "parent": 14,
+   "x": 60,
+   "y": 71,
+   "part": "spear",
+   "flip": false
+  }
+ ],
+ "layers": [
+  {
+   "layer": "tresse2.braid2",
+   "bone": "tresse2",
+   "visible": true
+  },
+  {
+   "layer": "tresse1.braid1",
+   "bone": "tresse1",
+   "visible": true
+  },
+  {
+   "layer": "tresse0.braid0",
+   "bone": "tresse0",
+   "visible": true
+  },
+  {
+   "layer": "cuisseG.thigh",
+   "bone": "cuisseG",
+   "visible": true
+  },
+  {
+   "layer": "tibiaG.shin",
+   "bone": "tibiaG",
+   "visible": true
+  },
+  {
+   "layer": "cuisseD.thigh",
+   "bone": "cuisseD",
+   "visible": true
+  },
+  {
+   "layer": "tibiaD.shin",
+   "bone": "tibiaD",
+   "visible": true
+  },
+  {
+   "layer": "hanche.skirt",
+   "bone": "hanche",
+   "visible": true
+  },
+  {
+   "layer": "torse.torso",
+   "bone": "torse",
+   "visible": true
+  },
+  {
+   "layer": "torse.torso_glow",
+   "bone": "torse",
+   "visible": false
+  },
+  {
+   "layer": "epauleD.arm",
+   "bone": "epauleD",
+   "visible": true
+  },
+  {
+   "layer": "coudeD.forearm",
+   "bone": "coudeD",
+   "visible": true
+  },
+  {
+   "layer": "epauleG.arm",
+   "bone": "epauleG",
+   "visible": true
+  },
+  {
+   "layer": "coudeG.forearm",
+   "bone": "coudeG",
+   "visible": true
+  },
+  {
+   "layer": "tete.head_calm",
+   "bone": "tete",
+   "visible": true
+  },
+  {
+   "layer": "tete.head_wrath",
+   "bone": "tete",
+   "visible": false
+  },
+  {
+   "layer": "bouclier.shield",
+   "bone": "bouclier",
+   "visible": true
+  },
+  {
+   "layer": "bouclier.shield_glow",
+   "bone": "bouclier",
+   "visible": false
+  },
+  {
+   "layer": "lance.spear",
+   "bone": "lance",
+   "visible": true
+  }
+ ]
+}

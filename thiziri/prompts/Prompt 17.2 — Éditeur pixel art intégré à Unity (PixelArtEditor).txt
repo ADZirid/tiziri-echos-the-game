@@ -1,0 +1,22 @@
+Si tu veux vraiment tout faire dans Unity :
+
+1. UTILISE UN ÉDITEUR INTÉGRÉ :
+   - Asset Store → "Pixel Art Editor" (gratuit)
+   - Ou "Aseprite Importer" pour workflow intégré
+
+2. CRÉE TES TILES MANUELLEMENT :
+   - Crée un canvas temporaire 32x32
+   - Dessine pixel par pixel avec un script custom
+   - Sauvegarde comme Sprite
+   - Répète pour chaque tile
+
+3. SCRIPT CUSTOM POUR DESSINER :
+
+Agis comme un développeur Unity expert. Écris un script "PixelArtEditor.cs" qui :
+- Permet de dessiner des pixels directement dans l'Editor Unity
+- Interface pour sélectionner la couleur
+- Outils : crayon, gomme, remplissage
+- Exporte le résultat en Sprite 32x32
+- Sauvegarde dans Assets/Sprites/Custom/
+
+Code d'Editor Unity (utilise UnityEditor), commenté en français.

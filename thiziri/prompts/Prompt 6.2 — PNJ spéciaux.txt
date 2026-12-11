@@ -1,0 +1,17 @@
+Sprite sheet pixel art 16-bit top-down (48x48) des PNJ spéciaux.
+
+4 PNJ :
+
+1. LE MARABOUT (Sidi, saint local) :
+   homme en djellaba blanche immaculée, turban vert (couleur des saints), chapelet, auréole subtile, animation idle + bénir (4 frames)
+
+2. L'IFRU du foyer (esprit protecteur) :
+   petite créature trapue, visage rond bienveillant, petit bonnet rouge, tient une lampe à huile, animation idle + offrir (4 frames)
+
+3. LA DEVINERESSE (Tamyazight) :
+   femme âgée aux yeux voilés, nombreux bijoux d'argent, châle à franges, animation idle + lancer les osselets (4 frames)
+
+4. LE BERGER TOUAREG (Amellal) :
+   homme grand, tagelmust indigo couvrant le visage, longue lance takouba, animation idle + garder le troupeau (4 frames)
+
+Fond transparent.

@@ -1,0 +1,20 @@
+Rédige la cinématique de fin complète du jeu "Tiziri : Échos du Tamazgha".
+
+CONTENU :
+- Défaite d'Antée
+- Assemblage des 4 reliques en Sceptre du Tamazgha
+- Restauration de l'aguerssif sacrée
+- Retour au village
+- Cérémonie avec les villageois
+- Dialogue avec chaque PNJ important
+- Tiziri devient gardienne officielle
+- Scène finale : Tiziri contemple l'oasis restaurée
+- Crédits
+
+FORMAT :
+- 20-25 boîtes de dialogue
+- Descriptions d'animations pixel art entre les dialogues
+- Termes amazighs en italique
+- Ton : émouvant, triomphal, poétique
+
+Inclus aussi le texte des crédits (remerciements stylisés).

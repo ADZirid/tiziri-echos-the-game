@@ -1,0 +1,26 @@
+Sprite sheet pixel art 16-bit d'icônes d'armes maghrébines authentiques (chaque icône 32x32, fond transparent).
+
+ARMES BLANCHES :
+
+1. FLISSA (sabre kabyle) :
+   lame large et plate, pointe fendue en langue de serpent, poignée en bois et laiton, garde simple
+
+2. TAKOUBA (épée touareg) :
+   longue lame droite à double tranchant, poignée en croix de bois, fourreau de cuir
+
+3. NIMCHA (sabre marocain) :
+   lame courbe, garde avec protection des doigts, poignée ornée, typique du Rif
+
+4. KOUMIYA (poignard courbe) :
+   lame en forme de Y, poignée riche, fourreau décoré, arme de ceinture
+
+5. DJAFFA (pistolet kabyle traditionnel) :
+   long canon, crosse en bois sculpté, décorations en argent (arme à distance)
+
+6. LANCE DE BERGER ( tazrut ) :
+   longue lance en bois de laurier avec pointe en fer forgé
+
+7. MASSE D'ARMES (tabarzin) :
+   petite hache d'arme à double tranchant, manche court
+
+Chaque arme doit avoir un rendu pixel art net, avec détails lisibles à 32x32.

@@ -1,0 +1,17 @@
+Sprite sheet pixel art 16-bit top-down (128x128) du boss "Gurzil", ancienne divinité de la guerre berbère.
+
+DESCRIPTION :
+- Colosse humanoïde à tête de taureau, cornes immenses ornées d'or
+- Corps couvert d'armure de bronze gravée de symboles Tifinagh
+- Hache de guerre géante (tabarzin), cape en peau de lion
+- Yeux rouges incandescents
+
+PHASES :
+- Idle menaçant (4 frames)
+- Charge de taureau (4 frames)
+- Frappe de hache au sol (4 frames, crée onde de choc)
+- Invocation de piliers (4 frames)
+- Rage finale (4 frames)
+- Mort (6 frames, s'effondre en poussière dorée)
+
+Fond transparent.

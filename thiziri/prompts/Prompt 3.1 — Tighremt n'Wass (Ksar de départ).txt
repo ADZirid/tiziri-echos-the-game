@@ -1,0 +1,12 @@
+Génère un tileset pixel art 16-bit top-down (tiles de 32x32 pixels) du biome "Tighremt n'Wass" (le Ksar du Jour).
+
+ÉLÉMENTS À INCLURE :
+- Sol : terre battue ocre, sable clair, pavés de pierre
+- Murs : pisé (terre crue) couleur terracotta, murs de pierre sèche, arches mauresques
+- Toits : terrasses en terre avec poteries, créneaux de ksar
+- Portes : portes cloutées en bois de cèdre, portes cochères en arc fer à cheval
+- Décoration : jarres d'huile (guelba), tapis berbères suspendus (tazart), poteries, palmiers, oliviers, fontaine publique (asqsu), puits à margelle
+- Ombres portées très marquées (soleil zénital)
+
+Palette dominante : ocre, terracotta, sable, touches de bleu indigo et rouge garance.
+Rendu : seamless tileable, fond transparent, propre et lisible.

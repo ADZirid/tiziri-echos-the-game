@@ -1,0 +1,9 @@
+Génère les paroles et la structure d'un thème musical pour le jeu "Tiziri : Échos du Tamazgha".
+
+STYLE : musique amazighe cinématique épique
+INSTRUMENTS : guembri (luth à 3 cordes), gasba (flûte en roseau), bendir (tambour sur cadre), tbel (tambour de guerre), qraqeb (crotales en fer), violon monocorde (rbab)
+AMBIANCE : mystique, désertique, héroïque, mélancolique
+TEMPO : 90 BPM
+STRUCTURE : intro (gasba solo) → montée (bendir) → refrain épique (tous instruments) → pont méditatif (guembri seul) → final grandiose
+
+Écris aussi 4 lignes de chant en tamazight avec traduction française, style poème berbère traditionnel sur le voyage et la mémoire.

@@ -1,0 +1,58 @@
+Génère une UI complète de jeu 2D pixel art dans le style de "Sea of Stars" (HD-2D pixel art avec effets modernes).
+
+CARACTÉRISTIQUES DU STYLE SEA OF STARS :
+- Pixel art 32-bit avec palette riche (32-64 couleurs)
+- Effets de glow/lumière sur tous les éléments importants
+- Animations fluides avec beaucoup de frames
+- Bordures travaillées avec dégradés subtils
+- Ombres portées douces
+- Effets de particules sur l'UI
+- Style rétro mais avec polish moderne
+
+ÉLÉMENTS À GÉNÉRER (thème amazigh/maghrébin) :
+
+1. BOÎTE DE DIALOGUE :
+   - Fond : parchemin ancien avec texture détaillée
+   - Bordure : double liseré avec motifs géométriques berbères (losanges, triangles)
+   - Coins : ornés de rosaces amazighes avec effet de glow doré
+   - Nom du PNJ : dans une bannière en tissu brodée qui flotte légèrement
+   - Indicateur de suite : petite flèche Tifinagh animée avec effet de pulse
+   - Portrait PNJ : cadre circulaire en laiton avec gravures Tifinagh, effet de lueur
+
+2. MENU PRINCIPAL :
+   - Fond : texture de tapis berbère avec motifs animés subtilement
+   - Onglets : en forme de losanges avec effet de sélection (glow + animation)
+   - Boutons : rectangles en pisé avec bordure brodée, hover avec effet de lumière
+   - Sélecteur : main de Fatma (khomsa) dorée avec effet de particules
+
+3. HUD EN JEU :
+   - Barre de vie : 5 cœurs en losanges berbères avec effet de glow rouge
+   - Barre de mana : sablier de sable turquoise avec effet de flux animé
+   - Barre d'endurance : soleil stylisé avec rayons animés
+   - Mini-map : cercle avec bordure géométrique, effet de lueur
+   - Inventaire rapide : 6 slots avec bordures en terre cuite, sélection avec glow
+
+4. ÉCRAN D'INVENTAIRE :
+   - Grille d'items avec fond parchemin
+   - Chaque slot : bordure en laiton avec motifs Tifinagh
+   - Item sélectionné : effet de glow + animation de flottement
+   - Description : boîte en bas avec texte qui apparaît lettre par lettre
+
+5. ÉCRAN DE COMBAT (si tour par tour) :
+   - Barres de vie ennemies avec effet de pulse quand touchées
+   - Menu de commandes : 4 boutons (Attaque, Magie, Item, Fuite) avec icônes animées
+   - Effets de particules sur les actions
+
+PALETTE DE COULEURS (style Sea of Stars + Maghreb) :
+- Ocres chauds : #D4A574, #C89B6B, #B8864F
+- Bleu indigo : #2E4A7B, #1E3A5F, #4A6FA5
+- Rouge garance : #C8464C, #A63A40, #E85A60
+- Or : #D4AF37, #FFD700, #B8941F
+- Turquoise : #40E0D0, #20B2AA, #48D1CC
+- Blanc cassé : #F5F5DC, #FFF8DC, #FAEBD7
+- Noir profond : #1A1A1A, #2C2C2C
+
+RÉSOLUTION : 320x180 upscalé en 1920x1080
+EFFETS : glow, bloom, particules, animations fluides
+
+Génère tous les éléments en sprite sheet avec animations.

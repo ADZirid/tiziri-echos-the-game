@@ -1,0 +1,34 @@
+Agis comme un développeur Unity expert. Guide-moi pour configurer Unity pour le rendu style Sea of Stars.
+
+CONFIGURATION À EXPLIQUER :
+
+1. UNIVERSAL RENDER PIPELINE :
+   - Installation du package URP
+   - Création du Pipeline Asset
+   - Configuration de la qualité
+
+2. PIXEL ART CAMERA :
+   - Configuration de la caméra pour pixel art net
+   - Pixel Perfect Camera component
+   - Résolution cible : 320x180
+   - Upscale : 1920x1080
+
+3. POST-PROCESSING :
+   - Bloom pour les effets de lumière
+   - Vignette subtile
+   - Color grading (palette chaude)
+   - Configuration du Volume
+
+4. LIGHTING 2D :
+   - Installation du package 2D Lights
+   - Création de lumières ponctuelles
+   - Lumières directionnelles pour l'ambiance
+   - Configuration des normal maps (optionnel)
+
+5. OPTIMISATION :
+   - Sprite Atlas pour réduire les draw calls
+   - Batching statique et dynamique
+   - Occlusion culling
+   - Profiling
+
+Donne les étapes précises avec screenshots décrits.

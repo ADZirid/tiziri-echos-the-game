@@ -1,0 +1,16 @@
+Sprite sheet pixel art 16-bit d'icônes de protections amazighes (32x32, fond transparent).
+
+BOUCLIERS :
+1. TARSGA (bouclier rond touareg) : cuir rouge orné de motifs géométriques, grande taille
+2. ADOURRIF (bouclier rond kabyle) : cuir et laiton, motifs de croix berbères
+3. BOUCLIER DE PISE (petit bouclier en terre cuite renforcée)
+
+ARMURES / VÊTEMENTS :
+1. BURNOUS DE LAINE (armure légère, protection contre le froid)
+2. GILET DE CUIR TRESSÉ (armure moyenne)
+3. COTTE DE MAILLES D'ARGENT (armure lourde, style bijou kabyle)
+4. TAGELMUST BÉNI (casque/tête, protection magique)
+5. AMULETTE DE KHOMSA (main de Fatma, protection contre le mauvais œil)
+6. COLLIERS DE PERLES D'AMBRE (protection spirituelle)
+
+Rendu pixel art détaillé, lisible.

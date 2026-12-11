@@ -1,0 +1,41 @@
+{
+ "ppu": 32,
+ "bones": [
+  {"name": "base", "x": 49, "y": 56},
+  {"name": "corps", "x": 49, "y": 56},
+  {"name": "tete", "x": 49, "y": 89},
+  {"name": "meche0", "x": 46, "y": 113},
+  {"name": "meche1", "x": 41, "y": 128},
+  {"name": "meche2", "x": 36, "y": 142},
+  {"name": "epauleG", "x": 36, "y": 86},
+  {"name": "coudeG", "x": 36, "y": 70},
+  {"name": "epauleD", "x": 62, "y": 86},
+  {"name": "coudeD", "x": 62, "y": 70},
+  {"name": "croissant", "x": 62, "y": 55},
+  {"name": "faible0", "x": 43, "y": 78},
+  {"name": "faible1", "x": 56, "y": 66},
+  {"name": "faible2", "x": 49, "y": 103}
+ ],
+ "pieces": [
+  {"name": "meche2.hair2", "x": 26, "y": 140, "w": 18, "h": 21},
+  {"name": "meche1.hair1", "x": 30, "y": 126, "w": 20, "h": 21},
+  {"name": "meche0.hair0", "x": 37, "y": 111, "w": 18, "h": 21},
+  {"name": "base.skirt", "x": 22, "y": 4, "w": 53, "h": 53},
+  {"name": "corps.body", "x": 37, "y": 55, "w": 25, "h": 36},
+  {"name": "corps.body_stars", "x": 37, "y": 55, "w": 25, "h": 36},
+  {"name": "epauleG.arm", "x": 29, "y": 69, "w": 14, "h": 35},
+  {"name": "coudeG.forearm", "x": 28, "y": 50, "w": 16, "h": 37},
+  {"name": "tete.head", "x": 34, "y": 86, "w": 31, "h": 34},
+  {"name": "tete.head_bright", "x": 34, "y": 86, "w": 31, "h": 34},
+  {"name": "tete.head_eclipse", "x": 34, "y": 86, "w": 31, "h": 34},
+  {"name": "epauleD.arm", "x": 56, "y": 69, "w": 14, "h": 35},
+  {"name": "coudeD.forearm", "x": 55, "y": 50, "w": 16, "h": 37},
+  {"name": "croissant.crescent", "x": 43, "y": 50, "w": 31, "h": 47},
+  {"name": "faible0.weak", "x": 30, "y": 63, "w": 17, "h": 17},
+  {"name": "faible1.weak", "x": 43, "y": 51, "w": 17, "h": 17},
+  {"name": "faible2.weak", "x": 36, "y": 88, "w": 17, "h": 17},
+  {"name": "faible0.weak_broken", "x": 30, "y": 63, "w": 14, "h": 15},
+  {"name": "faible1.weak_broken", "x": 43, "y": 51, "w": 14, "h": 15},
+  {"name": "faible2.weak_broken", "x": 36, "y": 88, "w": 14, "h": 15}
+ ]
+}

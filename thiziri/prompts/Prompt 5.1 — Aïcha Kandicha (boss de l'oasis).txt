@@ -1,0 +1,14 @@
+Sprite sheet pixel art 16-bit top-down (128x128) du boss "Aïcha Kandicha", légende marocaine.
+
+DESCRIPTION :
+- Femme d'une beauté terrifiante, longs cheveux noirs humides, robe rouge sang flottante
+- Yeux dorés fendus, sourire cruel, pieds de chamelle visibles sous la robe (détail clé de la légende)
+- Aura d'eau sombre autour d'elle, lotus noirs
+
+PHASES D'ANIMATION :
+- Phase 1 (séduction) : idle gracieux (4 frames), danse (6 frames)
+- Phase 2 (colère) : attaque de vagues (4 frames), invocation de lotus (4 frames)
+- Phase 3 (vérité) : révèle ses pieds de chamelle, rugissement (4 frames), attaque finale (4 frames)
+- Mort : se dissout en eau (6 frames)
+
+Fond transparent, style sombre et envoûtant.

@@ -1,0 +1,222 @@
+{
+ "boss": "ahilal",
+ "ppu": 32,
+ "width": 98,
+ "height": 196,
+ "bones": [
+  {
+   "name": "base",
+   "parent": -1,
+   "x": 49,
+   "y": 56,
+   "part": "skirt",
+   "flip": false
+  },
+  {
+   "name": "corps",
+   "parent": 0,
+   "x": 49,
+   "y": 56,
+   "part": "body",
+   "flip": false
+  },
+  {
+   "name": "tete",
+   "parent": 1,
+   "x": 49,
+   "y": 89,
+   "part": "head",
+   "flip": false
+  },
+  {
+   "name": "meche0",
+   "parent": 2,
+   "x": 46,
+   "y": 113,
+   "part": "hair0",
+   "flip": false
+  },
+  {
+   "name": "meche1",
+   "parent": 3,
+   "x": 41,
+   "y": 128,
+   "part": "hair1",
+   "flip": false
+  },
+  {
+   "name": "meche2",
+   "parent": 4,
+   "x": 36,
+   "y": 142,
+   "part": "hair2",
+   "flip": false
+  },
+  {
+   "name": "epauleG",
+   "parent": 1,
+   "x": 36,
+   "y": 86,
+   "part": "arm",
+   "flip": true
+  },
+  {
+   "name": "coudeG",
+   "parent": 6,
+   "x": 36,
+   "y": 70,
+   "part": "forearm",
+   "flip": true
+  },
+  {
+   "name": "epauleD",
+   "parent": 1,
+   "x": 62,
+   "y": 86,
+   "part": "arm",
+   "flip": false
+  },
+  {
+   "name": "coudeD",
+   "parent": 8,
+   "x": 62,
+   "y": 70,
+   "part": "forearm",
+   "flip": false
+  },
+  {
+   "name": "croissant",
+   "parent": 9,
+   "x": 62,
+   "y": 55,
+   "part": "crescent",
+   "flip": false
+  },
+  {
+   "name": "faible0",
+   "parent": 1,
+   "x": 43,
+   "y": 78,
+   "part": "weak",
+   "flip": false
+  },
+  {
+   "name": "faible1",
+   "parent": 1,
+   "x": 56,
+   "y": 66,
+   "part": "weak",
+   "flip": false
+  },
+  {
+   "name": "faible2",
+   "parent": 2,
+   "x": 49,
+   "y": 103,
+   "part": "weak",
+   "flip": false
+  }
+ ],
+ "layers": [
+  {
+   "layer": "meche2.hair2",
+   "bone": "meche2",
+   "visible": true
+  },
+  {
+   "layer": "meche1.hair1",
+   "bone": "meche1",
+   "visible": true
+  },
+  {
+   "layer": "meche0.hair0",
+   "bone": "meche0",
+   "visible": true
+  },
+  {
+   "layer": "base.skirt",
+   "bone": "base",
+   "visible": true
+  },
+  {
+   "layer": "corps.body",
+   "bone": "corps",
+   "visible": true
+  },
+  {
+   "layer": "corps.body_stars",
+   "bone": "corps",
+   "visible": false
+  },
+  {
+   "layer": "epauleG.arm",
+   "bone": "epauleG",
+   "visible": true
+  },
+  {
+   "layer": "coudeG.forearm",
+   "bone": "coudeG",
+   "visible": true
+  },
+  {
+   "layer": "tete.head",
+   "bone": "tete",
+   "visible": true
+  },
+  {
+   "layer": "tete.head_bright",
+   "bone": "tete",
+   "visible": false
+  },
+  {
+   "layer": "tete.head_eclipse",
+   "bone": "tete",
+   "visible": false
+  },
+  {
+   "layer": "epauleD.arm",
+   "bone": "epauleD",
+   "visible": true
+  },
+  {
+   "layer": "coudeD.forearm",
+   "bone": "coudeD",
+   "visible": true
+  },
+  {
+   "layer": "croissant.crescent",
+   "bone": "croissant",
+   "visible": true
+  },
+  {
+   "layer": "faible0.weak",
+   "bone": "faible0",
+   "visible": false
+  },
+  {
+   "layer": "faible1.weak",
+   "bone": "faible1",
+   "visible": false
+  },
+  {
+   "layer": "faible2.weak",
+   "bone": "faible2",
+   "visible": false
+  },
+  {
+   "layer": "faible0.weak_broken",
+   "bone": "faible0",
+   "visible": false
+  },
+  {
+   "layer": "faible1.weak_broken",
+   "bone": "faible1",
+   "visible": false
+  },
+  {
+   "layer": "faible2.weak_broken",
+   "bone": "faible2",
+   "visible": false
+  }
+ ]
+}

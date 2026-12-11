@@ -1,0 +1,251 @@
+{
+ "enemies": [
+  {
+   "id": "scorpion",
+   "name": "Aqrab (scorpion géant)",
+   "sheet": "enemy_scorpion",
+   "size": 48,
+   "hp": 3,
+   "dmg": 1,
+   "speed": 1.7,
+   "ai": "skitter",
+   "aggro": 5,
+   "range": 1,
+   "status": "poison",
+   "statusChance": 0.3,
+   "money": 2,
+   "drops": [
+    "cuir:0.25"
+   ]
+  },
+  {
+   "id": "viper",
+   "name": "Af'as (vipère cornue)",
+   "sheet": "enemy_viper",
+   "size": 48,
+   "hp": 2,
+   "dmg": 1,
+   "speed": 0.6,
+   "ai": "ambush",
+   "aggro": 3,
+   "range": 1.2,
+   "status": "poison",
+   "statusChance": 0.5,
+   "money": 1,
+   "drops": [
+    "herbes:0.4"
+   ]
+  },
+  {
+   "id": "hyena",
+   "name": "Baba Yuch (hyène des ruines)",
+   "sheet": "enemy_hyena",
+   "size": 48,
+   "hp": 4,
+   "dmg": 1,
+   "speed": 2.6,
+   "ai": "hitrun",
+   "aggro": 6,
+   "range": 1,
+   "money": 2,
+   "drops": [
+    "cuir:0.4"
+   ]
+  },
+  {
+   "id": "jinn_fire",
+   "name": "Ifrit mineur (Jinn de feu)",
+   "sheet": "enemy_jinn_fire",
+   "hp": 5,
+   "dmg": 1,
+   "speed": 1.3,
+   "ai": "ranged",
+   "aggro": 7,
+   "range": 4.5,
+   "proj": "fireball",
+   "projSpeed": 4.5,
+   "cooldown": 2.0,
+   "elem": "fire",
+   "immune": "fire",
+   "weak": "ice",
+   "status": "burn",
+   "statusChance": 0.4,
+   "money": 4,
+   "drops": [
+    "essence_djinn:0.35"
+   ],
+   "flying": true
+  },
+  {
+   "id": "jinn_sand",
+   "name": "Marid du désert (Jinn de sable)",
+   "sheet": "enemy_jinn_sand",
+   "hp": 6,
+   "dmg": 2,
+   "speed": 1.4,
+   "ai": "blink",
+   "aggro": 7,
+   "range": 1.3,
+   "cooldown": 2.4,
+   "elem": "sand",
+   "immune": "sand",
+   "weak": "water",
+   "status": "slow",
+   "statusChance": 0.5,
+   "money": 5,
+   "drops": [
+    "sable_magique:0.4",
+    "essence_djinn:0.2"
+   ],
+   "flying": true
+  },
+  {
+   "id": "jinn_water",
+   "name": "Aammar des sources (Jinn d'eau)",
+   "sheet": "enemy_jinn_water",
+   "hp": 5,
+   "dmg": 1,
+   "speed": 1.2,
+   "ai": "ranged",
+   "aggro": 7,
+   "range": 4,
+   "proj": "wave",
+   "projSpeed": 3.5,
+   "cooldown": 2.2,
+   "elem": "water",
+   "immune": "water",
+   "weak": "fire",
+   "money": 4,
+   "drops": [
+    "essence_djinn:0.35"
+   ],
+   "flying": true
+  },
+  {
+   "id": "ghoulah",
+   "name": "Ghoulah (ogresse des nécropoles)",
+   "sheet": "enemy_ghoulah",
+   "hp": 8,
+   "dmg": 2,
+   "speed": 1.5,
+   "ai": "chase",
+   "aggro": 6,
+   "range": 1.1,
+   "cooldown": 1.4,
+   "money": 6,
+   "drops": [
+    "laine:0.3",
+    "essence_djinn:0.15"
+   ],
+   "weak": "fire"
+  },
+  {
+   "id": "brigand",
+   "name": "Lqusar (brigand du désert)",
+   "sheet": "enemy_brigand",
+   "hp": 6,
+   "dmg": 2,
+   "speed": 2.0,
+   "ai": "chase",
+   "aggro": 6,
+   "range": 1.1,
+   "cooldown": 1.1,
+   "money": 8,
+   "drops": [
+    "fer:0.3",
+    "cuir:0.3"
+   ]
+  },
+  {
+   "id": "guardian",
+   "name": "Gardien possédé",
+   "sheet": "enemy_guardian",
+   "hp": 9,
+   "dmg": 2,
+   "speed": 1.2,
+   "ai": "spin",
+   "aggro": 5,
+   "range": 1.4,
+   "cooldown": 2.2,
+   "money": 7,
+   "drops": [
+    "argent:0.3"
+   ],
+   "weak": "fire",
+   "knockResist": 0.4
+  },
+  {
+   "id": "cavalier",
+   "name": "Fares (cavalier fantôme)",
+   "sheet": "enemy_cavalier",
+   "hp": 10,
+   "dmg": 3,
+   "speed": 2.0,
+   "ai": "charge",
+   "aggro": 8,
+   "range": 1.2,
+   "cooldown": 2.6,
+   "money": 10,
+   "drops": [
+    "fer:0.4",
+    "argent:0.3"
+   ],
+   "flying": true,
+   "special": "cavalier",
+   "knockResist": 0.6
+  },
+  {
+   "id": "boss_ifri",
+   "name": "Ifri, dieu des cavernes",
+   "sheet": "boss_ifri",
+   "size": 128,
+   "hp": 40,
+   "dmg": 2,
+   "boss": true,
+   "weak": "ice",
+   "immune": "fire"
+  },
+  {
+   "id": "boss_aicha",
+   "name": "Aïcha Kandicha",
+   "sheet": "boss_aicha",
+   "size": 128,
+   "hp": 48,
+   "dmg": 2,
+   "boss": true,
+   "weak": "fire",
+   "immune": "water"
+  },
+  {
+   "id": "boss_anzar",
+   "name": "Anzar, dieu de la pluie",
+   "sheet": "boss_anzar",
+   "size": 128,
+   "hp": 54,
+   "dmg": 2,
+   "boss": true,
+   "weak": "sand",
+   "immune": "ice"
+  },
+  {
+   "id": "boss_gurzil",
+   "name": "Gurzil, dieu de la guerre",
+   "sheet": "boss_gurzil",
+   "size": 128,
+   "hp": 64,
+   "dmg": 3,
+   "boss": true,
+   "weak": "water",
+   "immune": "sand"
+  },
+  {
+   "id": "boss_antee",
+   "name": "Antée, fils de la Terre",
+   "sheet": "boss_antee",
+   "size": 128,
+   "hp": 60,
+   "dmg": 3,
+   "boss": true
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+Agis comme un directeur artistique. Définis le style guide visuel complet du jeu "Tiziri : Échos du Tamazgha" en pixel art 16-bit top-down.
+
+DONNE-MOI :
+1. Une palette de couleurs précise (16 couleurs max) avec codes HEX, inspirée du Maghreb :
+   - Ocres et terres cuites du pisé
+   - Bleu indigo du tagelmust touareg
+   - Turquoise des oasis
+   - Rouge garance des tapis berbères
+   - Or des bijoux amazighs
+   - Blanc cassé des djellabas
+2. La résolution cible (ex: 320x180 upscalé)
+3. Les règles de pixel art (épaisseur de line art, taille des tiles 16x16 ou 32x32, pas d'anti-aliasing)
+4. Les motifs récurrents à intégrer (losanges, triangles, chevrons, croix de Tazrut, symboles Tifinagh)
+5. 3 références visuelles de jeux existants (type Zelda Link's Awakening, Celeste, Blasphemous)
+6. L'ambiance générale (poussière, lumière chaude, ombres dures)
+
+Sois très précis et technique.

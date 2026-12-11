@@ -1,0 +1,18 @@
+Rédige les dialogues texte des 5 donjons du jeu "Tiziri : Échos du Tamazgha".
+
+POUR CHAQUE DONJON, DONNE :
+- Dialogues des stèles Tifinagh (indices de puzzles)
+- Dialogues des PNJ piégés à sauver (1 par donjon)
+- Dialogues d'introduction du boss
+- Dialogues de victoire du boss
+- Dialogues de l'ifru gardien du trésor
+
+DONJONS :
+1. AGADIR N'YELLI (grottes troglodytes) - boss : Ifri
+2. TARGA N'TZIRI (oasis) - boss : Aïcha Kandicha
+3. ADRAR N'UDFEL (Atlas) - boss : Anzar
+4. TINIRI N'TUMLAST (désert) - boss : Gurzil
+5. IGHREM N'WAKAL (citadelle finale) - boss : Antée
+
+Style Pokémon DS : phrases courtes, ton mystérieux et mythologique.
+Termes amazighs en italique avec traduction.

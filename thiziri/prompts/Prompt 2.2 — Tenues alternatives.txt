@@ -1,0 +1,12 @@
+Génère 3 variantes de tenues pour Tiziri (même sprite sheet 32x48, mêmes animations) :
+
+1. TENUE D'ATLAS (froid) :
+   burnous épais en laine brute beige avec capuche, broderies rouges aux poignets, bottes de cuir fourrées, écharpe en laine
+
+2. TENUE DU DÉSERT (chaleur) :
+   tagelmust indigo couvrant tout le visage sauf les yeux, robes longues en lin clair très amples, voiles supplémentaires contre le sable, sandales de cuir
+
+3. TENUE CÉRÉMONIELLE (boss finaux) :
+   robe blanche de mariée berbère traditionnelle, lourd collier d'argent (tikhersaline), couronne de pièces d'argent, henné visible sur les mains
+
+Fond transparent, pixel art 16-bit cohérent avec le style de base.

@@ -1,0 +1,38 @@
+Agis comme un développeur Unity expert C#. Propose l'architecture complète du projet "Tiziri : Échos du Tamazgha" (mini-jeu 2D pixel art top-down).
+
+DONNE-MOI :
+
+1. STRUCTURE DES DOSSIERS Unity :
+   - Assets/
+   - Scenes/
+   - Prefabs/
+   - Scripts/
+   - Art/
+   - Audio/
+   - etc.
+
+2. LISTE COMPLÈTE DES SCRIPTS C# NÉCESSAIRES :
+   - Contrôleur joueur
+   - Gestionnaire d'animation
+   - Système de combat
+   - IA ennemis
+   - Système d'inventaire
+   - Système de dialogues
+   - Gestionnaire de quêtes
+   - Gestionnaire de sauvegarde
+   - Gestionnaire d'UI
+   - Système de puzzles (stèles Tifinagh)
+   - Système de caméra (Cinemachine)
+   - Gestionnaire audio
+   - Spawn manager
+   - etc.
+
+3. DIAGRAMME DES INTERACTIONS entre scripts
+
+4. RECOMMANDATIONS TECHNIQUES :
+   - Unity version
+   - Packages nécessaires (2D, Cinemachine, Input System, Tilemap)
+   - Résolution cible
+   - Optimisations pixel art
+
+Sois très précis et structuré.

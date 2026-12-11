@@ -1,0 +1,365 @@
+{
+ "enemies": [
+  {
+   "id": "scorpion",
+   "name": "Aqrab (scorpion géant)",
+   "sheet": "enemy_scorpion",
+   "size": 72,
+   "hp": 6,
+   "dmg": 2,
+   "speed": 2.8,
+   "ai": "aqrab",
+   "aggro": 2.5,
+   "money": 15,
+   "drops": [
+    "venin_scorpion:0.30"
+   ],
+   "cooldown": 2.0,
+   "moneyFixed": true,
+   "status": "poison"
+  },
+  {
+   "id": "viper",
+   "name": "Af'as (vipère cornue)",
+   "sheet": "enemy_viper",
+   "size": 64,
+   "hp": 3,
+   "dmg": 1,
+   "speed": 2.0,
+   "ai": "afas",
+   "aggro": 1.5,
+   "money": 8,
+   "drops": [
+    "venin_vipere:0.40"
+   ],
+   "cooldown": 3.0,
+   "moneyFixed": true,
+   "status": "poison"
+  },
+  {
+   "id": "hyena",
+   "name": "Baba Yuch (hyène des ruines)",
+   "sheet": "enemy_hyena",
+   "size": 72,
+   "hp": 6,
+   "dmg": 1,
+   "speed": 3.0,
+   "ai": "babayuch",
+   "aggro": 4,
+   "money": 12,
+   "drops": [
+    "cuir:0.20"
+   ],
+   "cooldown": 2.0,
+   "moneyFixed": true
+  },
+  {
+   "id": "jinn_fire",
+   "name": "Ifrit mineur (Jinn de feu)",
+   "sheet": "enemy_jinn_fire",
+   "hp": 5,
+   "dmg": 1,
+   "speed": 2.0,
+   "ai": "jinn_fire",
+   "aggro": 3,
+   "cooldown": 2.0,
+   "elem": "fire",
+   "immune": "fire",
+   "weak": "ice",
+   "money": 10,
+   "drops": [
+    "essence_djinn:0.10"
+   ],
+   "flying": true,
+   "size": 64,
+   "moneyFixed": true,
+   "proj": "fireball",
+   "status": "burn",
+   "statusChance": 0.35
+  },
+  {
+   "id": "jinn_sand",
+   "name": "Marid du désert (Jinn de sable)",
+   "sheet": "enemy_jinn_sand",
+   "hp": 4,
+   "dmg": 1,
+   "speed": 3.0,
+   "ai": "jinn_sand",
+   "aggro": 4,
+   "cooldown": 3.0,
+   "elem": "sand",
+   "immune": "sand",
+   "weak": "water",
+   "money": 8,
+   "drops": [
+    "sable_magique:0.20"
+   ],
+   "flying": true,
+   "size": 64,
+   "moneyFixed": true
+  },
+  {
+   "id": "jinn_water",
+   "name": "Aammar des sources (Jinn d'eau)",
+   "sheet": "enemy_jinn_water",
+   "hp": 5,
+   "dmg": 1,
+   "speed": 2.5,
+   "ai": "jinn_water",
+   "aggro": 3.5,
+   "cooldown": 2.5,
+   "elem": "water",
+   "immune": "water",
+   "weak": "fire",
+   "money": 12,
+   "drops": [
+    "eau_aguerssif:0.15"
+   ],
+   "flying": false,
+   "size": 64,
+   "moneyFixed": true
+  },
+  {
+   "id": "ghoulah",
+   "name": "Ghoulah (ogresse des cimetières)",
+   "sheet": "enemy_ghoulah",
+   "hp": 8,
+   "dmg": 2,
+   "speed": 3.5,
+   "ai": "ghoulah",
+   "aggro": 5,
+   "cooldown": 1.5,
+   "money": 20,
+   "drops": [
+    "herbe_argan:0.25"
+   ],
+   "weak": "fire",
+   "size": 80,
+   "moneyFixed": true,
+   "knockResist": 0.3
+  },
+  {
+   "id": "brigand",
+   "name": "Lqusar (brigand du désert)",
+   "sheet": "enemy_brigand",
+   "hp": 6,
+   "dmg": 2,
+   "speed": 2.0,
+   "ai": "chase",
+   "aggro": 6,
+   "range": 1.1,
+   "cooldown": 1.1,
+   "money": 8,
+   "drops": [
+    "fer:0.3",
+    "cuir:0.3"
+   ]
+  },
+  {
+   "id": "guardian",
+   "name": "Gardien possédé",
+   "sheet": "enemy_guardian",
+   "hp": 9,
+   "dmg": 2,
+   "speed": 1.2,
+   "ai": "spin",
+   "aggro": 5,
+   "range": 1.4,
+   "cooldown": 2.2,
+   "money": 7,
+   "drops": [
+    "argent:0.3"
+   ],
+   "weak": "fire",
+   "knockResist": 0.4
+  },
+  {
+   "id": "cavalier",
+   "name": "Fares (cavalier fantôme)",
+   "sheet": "enemy_cavalier",
+   "hp": 10,
+   "dmg": 2,
+   "speed": 2.2,
+   "ai": "fares",
+   "aggro": 6,
+   "cooldown": 2.5,
+   "money": 30,
+   "drops": [
+    "essence_djinn:0.15"
+   ],
+   "flying": true,
+   "knockResist": 0.6,
+   "size": 96,
+   "moneyFixed": true
+  },
+  {
+   "id": "boss_ifri",
+   "name": "Ifri, dieu des cavernes",
+   "sheet": "boss_ifri",
+   "size": 128,
+   "hp": 40,
+   "dmg": 2,
+   "boss": true,
+   "weak": "ice",
+   "immune": "fire"
+  },
+  {
+   "id": "boss_aicha",
+   "name": "Aïcha Kandicha",
+   "sheet": "boss_aicha",
+   "size": 128,
+   "hp": 48,
+   "dmg": 2,
+   "boss": true,
+   "weak": "fire",
+   "immune": "water"
+  },
+  {
+   "id": "boss_anzar",
+   "name": "Anzar, dieu de la pluie",
+   "sheet": "boss_anzar",
+   "size": 128,
+   "hp": 54,
+   "dmg": 2,
+   "boss": true,
+   "weak": "sand",
+   "immune": "ice"
+  },
+  {
+   "id": "boss_gurzil",
+   "name": "Gurzil, dieu de la guerre",
+   "sheet": "boss_gurzil",
+   "size": 128,
+   "hp": 64,
+   "dmg": 3,
+   "boss": true,
+   "weak": "water",
+   "immune": "sand"
+  },
+  {
+   "id": "boss_antee",
+   "name": "Antée, fils de la Terre",
+   "sheet": "boss_antee",
+   "size": 160,
+   "hp": 84,
+   "dmg": 3,
+   "boss": true
+  },
+  {
+   "id": "sirene",
+   "name": "Sirène corrompue",
+   "sheet": "enemy_sirene",
+   "hp": 6,
+   "dmg": 1,
+   "speed": 0,
+   "ai": "siren",
+   "aggro": 6.5,
+   "range": 5,
+   "cooldown": 3.2,
+   "elem": "water",
+   "immune": "water",
+   "weak": "fire",
+   "money": 4,
+   "drops": [
+    "essence_djinn:0.3"
+   ],
+   "flying": true,
+   "knockResist": 1
+  },
+  {
+   "id": "crabe",
+   "name": "Crabe géant des rochers",
+   "sheet": "enemy_crabe",
+   "size": 48,
+   "hp": 5,
+   "dmg": 1,
+   "speed": 1.6,
+   "ai": "crab",
+   "aggro": 5,
+   "range": 1,
+   "cooldown": 1.6,
+   "money": 3,
+   "drops": [
+    "herbes:0.2"
+   ],
+   "knockResist": 0.5
+  },
+  {
+   "id": "noye",
+   "name": "Marin noyé",
+   "sheet": "enemy_noye",
+   "hp": 7,
+   "dmg": 2,
+   "speed": 1.1,
+   "ai": "chase",
+   "special": "drowned",
+   "aggro": 6,
+   "range": 1.2,
+   "cooldown": 1.6,
+   "weak": "fire",
+   "money": 5,
+   "drops": [
+    "fer:0.3"
+   ]
+  },
+  {
+   "id": "scorpion_basalte",
+   "name": "Scorpion des sables noirs",
+   "sheet": "enemy_scorpion_basalte",
+   "size": 48,
+   "hp": 5,
+   "dmg": 2,
+   "speed": 1.9,
+   "ai": "burrow",
+   "aggro": 5,
+   "range": 1,
+   "cooldown": 1.4,
+   "status": "poison",
+   "statusChance": 0.4,
+   "money": 4,
+   "drops": [
+    "cuir:0.3"
+   ]
+  },
+  {
+   "id": "kel_essuf",
+   "name": "Kel Essuf (nomade de la solitude)",
+   "sheet": "enemy_kel_essuf",
+   "hp": 9,
+   "dmg": 2,
+   "speed": 1.8,
+   "ai": "charge",
+   "special": "kel_essuf",
+   "aggro": 8,
+   "range": 1.2,
+   "cooldown": 2.6,
+   "money": 8,
+   "drops": [
+    "argent:0.3"
+   ],
+   "flying": true,
+   "knockResist": 0.5
+  },
+  {
+   "id": "boss_tanit",
+   "name": "Tanit, déesse de la fertilité et de la guerre",
+   "sheet": "boss_tanit_parts",
+   "size": 160,
+   "hp": 52,
+   "dmg": 2,
+   "boss": true,
+   "weak": "fire",
+   "immune": "water"
+  },
+  {
+   "id": "boss_ahilal",
+   "name": "Ahilal (Auyyr), dieu de la lune et de la nuit",
+   "sheet": "boss_ahilal_parts",
+   "size": 160,
+   "hp": 70,
+   "dmg": 3,
+   "boss": true,
+   "immune": "sand"
+  }
+ ]
+}

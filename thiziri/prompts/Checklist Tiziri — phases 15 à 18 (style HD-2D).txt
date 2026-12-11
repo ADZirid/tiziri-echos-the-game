@@ -1,0 +1,235 @@
+CHECKLIST DU PROJET « TIZIRI : ÉCHOS DU TAMAZGHA »
+Mise à jour : phases 15 à 18 — style HD-2D inspiré de Sea of Stars
+(réponse au prompt 19.1 ; complète la checklist générale des phases 1 à 14)
+
+Décisions prises avant la mise à jour
+- Migration complète vers l'Universal Render Pipeline (URP) avec le 2D Renderer.
+- Résolution interne du monde : 320x180, agrandie sans flou jusqu'en 1920x1080 (x6).
+  Les sprites restent à 32 px par tuile : la caméra montre environ 10 x 5,6 tuiles
+  et suit Tiziri dans des salles plus grandes que l'écran, comme dans les RPG HD-2D.
+- L'interface garde une densité double (640x360 virtuels) pour que les textes en
+  pixel art restent lisibles ; elle est dessinée par-dessus l'image 320x180.
+- Sécurité : sauvegarde du projet avant migration (TiziriUnity_sauvegarde_avant_URP),
+  et code dépendant d'URP isolé derrière le symbole TIZIRI_URP (le jeu fonctionne
+  encore si URP est retiré).
+
+
+ORDRE DE PRODUCTION
+Chaque tâche indique ce qui doit être terminé avant elle (« après : … »).
+
+PHASE 18 — SHADERS HD-2D (socle technique, à faire en premier)
+ 18.1  Installer URP, 2D Sprite, 2D Tilemap, 2D Tilemap Extras
+       après : sauvegarde du projet
+ 18.2  Créer le pipeline URP avec le 2D Renderer, activer HDR et post-processing
+       après : 18.1
+ 18.3  Activer le pipeline (Graphics + Quality) et le symbole TIZIRI_URP
+       après : 18.2
+ 18.4  Caméra pixel art : Pixel Perfect Camera, 320x180, 32 px par unité
+       après : 18.3
+ 18.5  Post-processing : Volume global (bloom, vignette légère, étalonnage chaud)
+       après : 18.3
+ 18.6  Éclairage 2D : lumière globale par biome, lumières ponctuelles (feux, lave,
+       magie, lampe de Tiziri dans les salles obscures)
+       après : 18.3
+ 18.7  Shaders personnalisés : glow, contour pixel, vent, eau, chaleur du désert
+       après : 18.3 (et 18.5 pour que le glow alimente le bloom)
+ 18.8  Tests et optimisation : Sprite Atlas, batching, profilage
+       après : 18.4 à 18.7, puis à refaire après les phases 15 à 17
+
+PHASE 16 — PERSONNAGES DANS UNITY
+ 16.1  Sprites de base dans un éditeur pixel art (32x48, idle 4 frames,
+       marche 6 frames x 4 directions, attaque 4 frames, blessure, mort)
+       après : style guide (phase 1.2)
+ 16.2  Import et découpage dans Unity (Multiple, PPU 32, Point, sans compression,
+       grille 32x48)
+       après : 16.1
+ 16.3  Clips d'animation (Idle, Walk x4, Attack, Hurt, Death)
+       après : 16.2
+ 16.4  Animator Controller (paramètres isMoving, isAttacking, isHurt, isDead,
+       direction ; Idle par défaut ; transitions Any State vers Hurt et Death)
+       après : 16.3
+ 16.5  Script CharacterAnimator.cs relié au PlayerController (attaque synchronisée
+       avec l'image de l'animation)
+       après : 16.4
+ 16.6  Test des animations en jeu, pour chaque tenue
+       après : 16.5 et 18.4
+
+PHASE 17 — TILESETS DANS UNITY
+ 17.1  Tiles dans un éditeur pixel art (32x32 par biome) ; éditeur pixel art
+       intégré à Unity (PixelArtEditor.cs) pour les retouches
+       après : style guide (phase 1.2)
+ 17.2  Configuration du Tilemap (Grid, calques sol / murs / eau / décor,
+       collisions TilemapCollider2D + CompositeCollider2D)
+       après : 17.1 et 18.3
+ 17.3  Rule Tiles pour les murs, le sable et les bords d'eau
+       après : 17.2
+ 17.4  Dessin et conversion des niveaux (salles du monde ouvertes dans la Tile
+       Palette puis réenregistrées dans les données du jeu)
+       après : 17.3
+ 17.5  Eau des oasis avec le shader de vague, chaleur dans le désert
+       après : 17.4 et 18.7
+
+PHASE 15 — UI SEA OF STARS (en dernier : elle s'appuie sur le bloom et les effets)
+ 15.1  Refonte de la boîte de dialogue : parchemin, double liseré berbère,
+       rosaces dorées, bannière brodée flottante, portrait en laiton, flèche
+       tifinagh pulsante
+       après : 18.5
+ 15.2  Menus : fond de tapis animé, onglets en losange, boutons en pisé,
+       sélecteur khomsa avec particules
+       après : 15.1
+ 15.3  HUD : cœurs-losanges lumineux, sablier de mana animé, soleil d'endurance,
+       mini-carte cerclée, 6 emplacements en terre cuite
+       après : 15.1
+ 15.4  Inventaire : emplacements en laiton gravé, objet choisi flottant et lumineux,
+       description lettre par lettre
+       après : 15.2
+ 15.5  Animations d'UI : apparition fondu + échelle, texte avec léger rebond,
+       boutons qui pulsent, cœurs qui battent quand Tiziri est touchée
+       après : 15.1 à 15.4
+ 15.6  Transitions : fondu, volet à motif berbère, zoom des cinématiques
+       après : 15.5
+ 15.7  Écran de combat au tour par tour : non retenu, le combat de Tiziri est en
+       temps réel ; les barres de vie qui pulsent et les particules d'action sont
+       reprises sur les ennemis et les boss
+       après : 18.6
+
+PHASE TRANSVERSALE — EFFETS ET PARTICULES
+ E.1   Poussière de pas, étincelles de sorts, sable tourbillonnant, neige de
+       l'Atlas, braises
+       après : 18.3
+ E.2   Lueurs : or pour les objets importants, bleu pour la magie, rouge pour les
+       ennemis ; rayons de lumière dans les grottes
+       après : 18.6 et 18.7
+
+VALIDATION FINALE
+ V.1   Partie complète testée (intro, 4 régions, citadelle, fin) en URP
+       après : toutes les phases
+ V.2   Build Windows et vérification plein écran
+       après : V.1
+
+
+DÉPENDANCES EN RÉSUMÉ
+18 (socle URP) → 16 (personnages) et 17 (tilesets), menées en parallèle
+               → effets et particules
+               → 15 (UI), qui s'appuie sur le bloom et les animations
+               → validation finale et build
+
+==========================================================================
+AVANCEMENT (mis à jour le 6 décembre 2026)
+==========================================================================
+[x] 18.1 / 18.2  Migration URP + 2D Renderer, monde 320×180 pixel perfect,
+                 lumières 2D par biome, post-traitement (bloom, vignette),
+                 shaders lueur / vent / eau / chaleur.
+[x] 16.2 / 16.3  Planches du héros découpées en sprites 32×48, 56 clips,
+                 Animator « Tiziri » + variantes par tenue
+                 (menu Tiziri > HD-2D > 4. Générer l'Animator de Tiziri).
+[x] 16.4         CharacterAnimator.cs : paramètres isMoving / isAttacking /
+                 isHurt / isDead / dirX / dirY, attaque synchronisée.
+[x] 17.1         Sol des salles en Tilemap + Rule Tiles (eau, chemin, vide
+                 raccordés automatiquement), ombres sur calque séparé ;
+                 Tile Palettes par biome et éditeur de salles world.json ⇄
+                 Tilemap (menu Tiziri > Tilemaps).
+[x] 17.2         PixelArtEditor.cs (menu Tiziri > Éditeur pixel art) :
+                 crayon, gomme, remplissage, pipette, miroir, annuler,
+                 export Sprite dans Assets/Sprites/Custom/.
+[x] 15.1         UI : rosaces dorées aux coins, bannière qui flotte, flèche
+                 Tifinagh pulsée, portrait lumineux, onglets à losange,
+                 tapis berbère animé, khomsa à étincelles, cœurs / sablier /
+                 soleil animés, objet sélectionné qui flotte, description
+                 lettre par lettre.
+[x] 15.2         Particules (pas, sable, neige, braises, sorts), apparition
+                 de la boîte de dialogue avec rebond, cœurs qui pulsent au
+                 coup reçu, volet berbère entre les salles.
+[ ] 15.1 §5      Écran de combat au tour par tour : non retenu (combat en
+                 temps réel).
+[ ] 16.1         Retouche des sprites dans un éditeur externe (Aseprite…) :
+                 à faire à la main si souhaité ; l'éditeur intégré suffit
+                 pour les petites tuiles.
+[x] 18.2 §4      Normal maps générées depuis le pixel art (NormalMaps.cs) :
+                 sol, murs et décors en relief sous les lumières ponctuelles
+                 (torches, lampe de Tiziri) ; passe NormalsRendering ajoutée
+                 au shader SpriteLitFX. Reflets de l'eau ramenés à 1 pixel.
+[x] Outil de test : bouton « Téléporter Tiziri » dans l'éditeur de salles
+                 (mode Play, désactivé pendant un menu ou le game over).
+[x] Correctifs de jeu (7 décembre) : pause automatique quand la fenêtre perd
+                 le clavier + bandeau d'aide ; écran de game over plus robuste
+                 (souris, Entrée/E/Espace, boutons à la bonne taille) ;
+                 début de partie plus doux (Combat/Balance.cs) ; clics des
+                 onglets du menu réalignés.
+[x] Fluidité (7 décembre) : défilement au pixel d'écran (image 322x182
+                 décalée de la fraction de pixel de la caméra), ennemis et
+                 boss interpolés entre deux pas de physique, relief précalculé
+                 pendant l'écran titre ; option « Défilement fluide » dans
+                 Paramètres > Affichage. Game over piloté par les événements
+                 de fenêtre (clic et touches) en plus de l'Input System.
+[x] Textes et caméra (7 décembre) : espaces des polices élargies (« est vide »
+                 ne se lit plus « estvide »), lettres tifinagh des crédits et
+                 des stèles affichées avec la police tifinagh, relecture de
+                 tous les textes (données + interface), titres de l'aguerssif
+                 reformulés, chevauchements corrigés (Capacités, Aperçu,
+                 bas de l'écran titre). Zoom de la caméra au choix : proche
+                 320x180, moyen 384x216, large 480x270 (net en 1080p).
+[x] Échos du Tamazgha (10 décembre) — deux régions, deux boss, interface :
+    · Corniche d'Alger (Casbah, ruines côtières, falaises, 2 grottes marines,
+      sanctuaire englouti) : accès par l'ouest de la maison de Yemna, porte
+      ouverte par le miroir de Tanit. Marée sur l'estran (World/EchoWorld.cs).
+      Ennemis : sirène corrompue, crabe géant, marin noyé.
+    · Ahaggar (campement, plateau de basalte, oued et guelta, abri sous roche,
+      orgues de basalte, cratère) : accès par le sud de la route du désert.
+      Cycle jour/nuit, nuit permanente dans le cratère. Ennemis : scorpion des
+      sables noirs, Kel Essuf (la nuit seulement), Jinn de feu.
+    · Boss articulés (Bosses/EchoBosses.cs) : squelette de pièces animé par le
+      code (poses, respiration, étirement, recul, chaînes à ressort),
+      particules attachées aux os, lumières 2D et ombres portées.
+      Tanit corrompue (2 phases, 55 %) et Ahilal, la Lune noire (2 phases,
+      50 % ; points faibles visibles seulement à la lumière).
+    · Interface : cœur qui bat (plus vite sous 30 %), fiole de mana liquide,
+      cadres de panneaux selon le biome, dissolution sable / écume entre les
+      salles, noms de région et de boss en tifinagh.
+    · Musiques corniche, ahaggar, boss_tanit, boss_ahilal ; 4 PNJ, 5 portraits.
+[x] Échos — compléments (10 décembre, soir) :
+    · Ahilal, phase 2 : il se dédouble en deux ombres violettes qui flottent
+      et tirent des éclats de lune ; un coup les dissipe. À la lumière de la
+      lampe, les ombres pâlissent et seule la vraie silhouette reste nette.
+    · Tanit : les tentacules d'écume se frappent (2 coups, 3 en phase 2) et
+      replongent aussitôt.
+    · Stèle de Tanit (obtenue en apaisant Tanit) : la marée ne retient plus
+      Tiziri dans la corniche.
+    · Paramètres > Jeu (accessible depuis le titre et la pause) : « Cycle jour
+      et nuit » (désactivé : toujours le jour dans l'Ahaggar, sauf le cratère)
+      et « Interface animée » (cœur qui bat, gouttes de mana).
+    · Conservé tel quel : la sortie par Échap avec confirmation, le bouton ✕
+      du HUD et la touche Tab pour le menu pause, ajoutés à la main.
+[x] Échos — pipeline PSB, Skinning Editor et VFX Graph (10 décembre, nuit) :
+    · Paquets installés : 2D PSD Importer 15.0.1, 2D Animation 16.0.1
+      (Skinning Editor), Visual Effect Graph 17.6.0.
+    · Resources/Bosses/boss_tanit.psb et boss_ahilal.psb : un calque par os
+      (« os.pièce »), variantes en calques masqués (tête rouge, masque
+      argenté, fissures brisées…). Importés en mode personnage, squelette posé.
+    · Tiziri > HD-2D > 5. Préparer les boss : réglages d'import, squelette,
+      plan boss_*_layout.json, symbole TIZIRI_VFX. 6. Exporter le plan : à
+      relancer après avoir déplacé des os dans le Skinning Editor ou retouché
+      le PSB.
+    · Le jeu prend le dessin et la position des os dans le PSB (repli sur la
+      planche de pièces si le PSB manque) ; l'animation reste pilotée par le
+      code, les normal maps sont conservées.
+    · VFX Graph (Resources/VFX) : écume de Tanit, marée rouge en phase 2,
+      cendres du vide d'Ahilal en phase 2. Repli sur les ParticleSystem si la
+      carte graphique ne gère pas VFX Graph.
+[ ] Échos — à faire hors code : relecture des transcriptions tifinagh par un
+      locuteur.
+[x] Progression de Tiziri (10 décembre, suite) :
+    · +1 cœur à chaque gardien vaincu (Ifri, Aïcha, Anzar, Gurzil, Tanit,
+      Ahilal), avec un message « Tiziri gagne un cœur : N cœurs ».
+    · Créatures plus résistantes de région en région (+15 % de PV par rang,
+      du ksar à la citadelle), et +1 dégât dans l'Ahaggar et la citadelle.
+    · PV des gardiens dans l'ordre du voyage : Ifri 40, Aïcha 48, Tanit 52,
+      Anzar 54, Gurzil 64, Ahilal 70, Antée 84 (le boss final reste le plus dur).
+    · Équipement des Échos dans des coffres : Amulette de nacre (falaises),
+      Bouclier de corail (grotte du chant), Gandoura indigo (oued), Takouba de
+      l'Ahaggar (abri sous roche, arme la plus forte).
+    · Capacités de niveau 4 (3 baraka), ouvertes par l'avancée : Colère de la
+      lune noire (après Ahilal), Source de Tanit (après Tanit, +1 cœur),
+      Pied sûr (après Gurzil). Onglet Capacités sur 5 niveaux.
+    · Outils de test dans « Salles Tiziri » : phase 2 du gardien, nuit/jour,
+      lampe + équipement + baraka.

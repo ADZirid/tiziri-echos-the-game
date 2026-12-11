@@ -1,0 +1,35 @@
+Agis comme un level designer expert. Propose la structure complète du monde du jeu "Tiziri : Échos du Tamazgha".
+
+DONNE-MOI :
+
+1. CARTE DU MONDE (vue d'ensemble) :
+   - Position des 5 biomes
+   - Chemins de connexion
+   - Villages et points de sauvegarde (marabouts)
+
+2. STRUCTURE DE CHAQUE BIOME :
+   - Zone d'entrée (tutoriel)
+   - Zone 1 (ennemis faibles)
+   - Zone 2 (ennemis moyens)
+   - Donjon principal (8-10 rooms)
+   - Zone post-donjon (ennemis forts)
+   - Boss de biome
+
+3. STRUCTURE D'UN DONJON TYPE (8 rooms) :
+   - Room 1 : entrée + premier puzzle
+   - Room 2 : combat d'introduction
+   - Room 3 : puzzle complexe
+   - Room 4 : combat + item
+   - Room 5 : salle de repos
+   - Room 6 : puzzle avancé
+   - Room 7 : combat difficile pré-boss
+   - Room 8 : salle du boss
+
+4. LISTE COMPLÈTE DES ROOMS de tous les donjons avec :
+   - Dimensions en tiles
+   - Ennemis présents
+   - Puzzles
+   - Items cachés
+   - Sorties
+
+Format : tableaux clairs.

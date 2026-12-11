@@ -1,0 +1,20 @@
+Dans Unity :
+
+1. CRÉER UN TILESET :
+   - Importe ton sprite sheet de tileset (ex: 512x512 avec tiles de 32x32)
+   - Slice en Grid by Cell Size (32x32)
+   - Crée un Tile Palette : Window → 2D → Tile Palette
+   - Glisse tous les tiles dans la palette
+
+2. DESSINER LE NIVEAU :
+   - Crée un Grid GameObject
+   - Ajoute un Tilemap child
+   - Sélectionne les tiles dans la palette
+   - Peins directement dans la Scene View
+   - Utilise les outils : Brush, Rectangle, Flood Fill
+
+3. CRÉER DES RULE TILES (auto-tiling) :
+   - Pour les sols qui se connectent automatiquement
+   - Window → 2D → Rule Tile
+   - Configure les règles de connexion
+   - Ex: un tile de sable qui s'adapte aux bords

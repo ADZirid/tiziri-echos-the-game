@@ -1,0 +1,967 @@
+{
+ "cutscenes": {
+  "intro": [
+   {
+    "t": "music",
+    "v": "title",
+    "s": 0.5
+   },
+   {
+    "t": "narrate",
+    "bg": "tifinagh",
+    "lines": [
+     "Il y a longtemps, bien avant les routes et les villes...",
+     "s'étendait le *Tamazgha*, la terre des Imazighen.",
+     "Des montagnes de l'Atlas jusqu'aux sables du Sahara.",
+     "Quatre divinités veillaient sur ce monde.",
+     "*Anzar*, maître de la pluie, remplissait les sources.",
+     "*Gurzil*, le taureau d'or, protégeait les guerriers.",
+     "*Tanit* faisait germer les grains et les enfants.",
+     "*Ifri*, le gardien des grottes, gardait le feu sous la terre.",
+     "Et les *Jnoun*, esprits du feu, du sable et de l'eau...",
+     "dansaient avec les hommes les soirs de fête.",
+     "Mais un jour, un voile d'oubli tomba sur le Tamazgha.",
+     "Les Jnoun oublièrent leurs amis. Les dieux se turent.",
+     "Dans le ksar de *Tighremt n'Wass*, au pied de l'Atlas...",
+     "l'*aguerssif*, la source sacrée, commença à s'assécher.",
+     "Une jeune gardienne y veillait. Elle s'appelait *Tiziri*.",
+     "*Tiziri*, comme le clair de lune.",
+     "Ce matin-là, l'ancien Thamin la fit appeler.",
+     "Et le voyage de Tiziri commença..."
+    ],
+    "scenes": [
+     "land",
+     "land",
+     "land",
+     "gods",
+     "anzar",
+     "gurzil",
+     "tanit",
+     "ifri",
+     "jnoun",
+     "jnoun",
+     "veil",
+     "veil",
+     "ksar",
+     "source",
+     "tiziri",
+     "moon",
+     "thamin",
+     "depart"
+    ]
+   },
+   {
+    "t": "fade",
+    "to": 1,
+    "s": 0.6
+   }
+  ],
+  "boss_ifri_intro": [
+   {
+    "t": "actions",
+    "a": [
+     "quest:start:relic_ifri"
+    ]
+   },
+   {
+    "t": "shake",
+    "s": 0.8,
+    "m": 0.12
+   },
+   {
+    "t": "sfx",
+    "v": "roar"
+   },
+   {
+    "t": "anim",
+    "v": "stalactite"
+   },
+   {
+    "t": "wait",
+    "s": 0.6
+   },
+   {
+    "t": "flash",
+    "s": 0.3,
+    "c": "red"
+   },
+   {
+    "t": "text",
+    "speaker": "Ifri",
+    "portrait": "ifri",
+    "voice": "deep",
+    "lines": [
+     "Qui ose réveiller le feu sous la montagne ?",
+     "Je suis *Ifri*. Ces grottes sont mon corps, la lave mon sang.",
+     "Le voile m'a appris la colère. Elle est si chaude, si douce...",
+     "Brûle avec moi, petite lune !"
+    ]
+   },
+   {
+    "t": "text",
+    "speaker": "Tiziri",
+    "portrait": "tiziri",
+    "voice": "soft",
+    "lines": [
+     "Je suis Tiziri, gardienne de *Tighremt n'Wass*.",
+     "Je suis venue chercher ta mémoire, Ifri. Pas ta mort."
+    ]
+   },
+   {
+    "t": "anim",
+    "v": "idle"
+   },
+   {
+    "t": "title",
+    "v": "Ifri",
+    "s": 1.4
+   }
+  ],
+  "boss_ifri_victory": [
+   {
+    "t": "text",
+    "speaker": "Ifri",
+    "portrait": "ifri",
+    "voice": "deep",
+    "lines": [
+     "L'eau... La fraîcheur des sources... Je me souviens.",
+     "Les hommes allumaient leurs lampes à mon feu. Ils me remerciaient.",
+     "Prends ma pierre, gardienne. Que mon feu te serve."
+    ]
+   },
+   {
+    "t": "flash",
+    "s": 0.6,
+    "c": "gold"
+   },
+   {
+    "t": "sfx",
+    "v": "quest"
+   },
+   {
+    "t": "text",
+    "speaker": "Tiziri",
+    "portrait": "tiziri",
+    "voice": "soft",
+    "lines": [
+     "*Tanemmirt*, Ifri. Ton feu éclairera notre chemin."
+    ]
+   },
+   {
+    "t": "actions",
+    "a": [
+     "give:pierre_ifri",
+     "maxhp:1",
+     "baraka:2",
+     "quest:done:relic_ifri",
+     "flag:relic_ifri",
+     "quest:start:relic_tanit",
+     "money:130"
+    ]
+   },
+   {
+    "t": "wait",
+    "s": 0.5
+   }
+  ],
+  "boss_aicha_intro": [
+   {
+    "t": "shake",
+    "s": 0.8,
+    "m": 0.12
+   },
+   {
+    "t": "sfx",
+    "v": "roar"
+   },
+   {
+    "t": "anim",
+    "v": "dance"
+   },
+   {
+    "t": "wait",
+    "s": 0.6
+   },
+   {
+    "t": "flash",
+    "s": 0.3,
+    "c": "red"
+   },
+   {
+    "t": "text",
+    "speaker": "Aïcha Kandicha",
+    "portrait": "aicha",
+    "voice": "soft",
+    "lines": [
+     "Tu es bien jolie, petite gardienne...",
+     "Approche de l'eau. Viens danser avec *Aïcha Kandicha*.",
+     "Les hommes qui me suivent ne reviennent jamais.",
+     "Toi non plus, tu ne reviendras pas."
+    ]
+   },
+   {
+    "t": "text",
+    "speaker": "Tiziri",
+    "portrait": "tiziri",
+    "voice": "soft",
+    "lines": [
+     "Je connais ta légende. Je ne regarderai pas tes yeux.",
+     "Rends le miroir de Tanit à l'oasis !"
+    ]
+   },
+   {
+    "t": "anim",
+    "v": "idle"
+   },
+   {
+    "t": "title",
+    "v": "Aïcha Kandicha",
+    "s": 1.4
+   }
+  ],
+  "boss_aicha_victory": [
+   {
+    "t": "text",
+    "speaker": "Aïcha Kandicha",
+    "portrait": "aicha",
+    "voice": "soft",
+    "lines": [
+     "Mes pieds... Tu as vu la vérité sous ma robe.",
+     "Le voile avait caché qui j'étais : une gardienne des eaux, comme toi.",
+     "Prends le miroir de Tanit. Qu'il reflète ta lumière."
+    ]
+   },
+   {
+    "t": "flash",
+    "s": 0.6,
+    "c": "gold"
+   },
+   {
+    "t": "sfx",
+    "v": "quest"
+   },
+   {
+    "t": "text",
+    "speaker": "Tiziri",
+    "portrait": "tiziri",
+    "voice": "soft",
+    "lines": [
+     "Retourne à tes sources, Aïcha. Libre."
+    ]
+   },
+   {
+    "t": "actions",
+    "a": [
+     "give:miroir_tanit",
+     "maxhp:1",
+     "baraka:2",
+     "quest:done:relic_tanit",
+     "flag:relic_aicha",
+     "quest:start:relic_anzar",
+     "money:100"
+    ]
+   },
+   {
+    "t": "wait",
+    "s": 0.5
+   }
+  ],
+  "boss_anzar_intro": [
+   {
+    "t": "shake",
+    "s": 0.8,
+    "m": 0.12
+   },
+   {
+    "t": "sfx",
+    "v": "roar"
+   },
+   {
+    "t": "anim",
+    "v": "lightning"
+   },
+   {
+    "t": "wait",
+    "s": 0.6
+   },
+   {
+    "t": "flash",
+    "s": 0.3,
+    "c": "red"
+   },
+   {
+    "t": "text",
+    "speaker": "Anzar",
+    "portrait": "anzar",
+    "voice": "deep",
+    "lines": [
+     "Les hommes ont cessé de m'appeler. Alors j'ai cessé de pleuvoir.",
+     "Je suis *Anzar*. Le ciel et la pluie m'obéissent.",
+     "Tu viens mendier l'eau, toi aussi ?",
+     "Reçois donc la foudre !"
+    ]
+   },
+   {
+    "t": "text",
+    "speaker": "Tiziri",
+    "portrait": "tiziri",
+    "voice": "soft",
+    "lines": [
+     "Je ne mendie pas, Anzar. Je viens te rappeler qui tu es.",
+     "Les enfants chantent encore ton nom, les jours de sécheresse !"
+    ]
+   },
+   {
+    "t": "anim",
+    "v": "idle"
+   },
+   {
+    "t": "title",
+    "v": "Anzar",
+    "s": 1.4
+   }
+  ],
+  "boss_anzar_victory": [
+   {
+    "t": "text",
+    "speaker": "Anzar",
+    "portrait": "anzar",
+    "voice": "deep",
+    "lines": [
+     "*Anzar, Anzar*... J'entends les enfants. Ils chantent pour moi.",
+     "Le voile m'avait rendu sourd. Pardonne-moi, gardienne.",
+     "Prends ma larme. Et apprends mon chant : la pluie reviendra."
+    ]
+   },
+   {
+    "t": "flash",
+    "s": 0.6,
+    "c": "gold"
+   },
+   {
+    "t": "sfx",
+    "v": "quest"
+   },
+   {
+    "t": "text",
+    "speaker": "Tiziri",
+    "portrait": "tiziri",
+    "voice": "soft",
+    "lines": [
+     "Ta pluie nous a manqué, Anzar. Reviens-nous."
+    ]
+   },
+   {
+    "t": "actions",
+    "a": [
+     "give:larme_anzar",
+     "maxhp:1",
+     "baraka:2",
+     "quest:done:relic_anzar",
+     "flag:relic_anzar",
+     "learn:pluie",
+     "quest:start:relic_gurzil",
+     "money:120"
+    ]
+   },
+   {
+    "t": "wait",
+    "s": 0.5
+   }
+  ],
+  "boss_gurzil_intro": [
+   {
+    "t": "shake",
+    "s": 0.8,
+    "m": 0.12
+   },
+   {
+    "t": "sfx",
+    "v": "roar"
+   },
+   {
+    "t": "anim",
+    "v": "rage"
+   },
+   {
+    "t": "wait",
+    "s": 0.6
+   },
+   {
+    "t": "flash",
+    "s": 0.3,
+    "c": "red"
+   },
+   {
+    "t": "text",
+    "speaker": "Gurzil",
+    "portrait": "gurzil",
+    "voice": "deep",
+    "lines": [
+     "Une enfant ! Ils m'envoient une enfant !",
+     "Je suis *Gurzil*, taureau d'or, dieu des batailles.",
+     "Mes guerriers portaient mon image au combat.",
+     "Montre-moi si tu vaux un seul d'entre eux !"
+    ]
+   },
+   {
+    "t": "text",
+    "speaker": "Tiziri",
+    "portrait": "tiziri",
+    "voice": "soft",
+    "lines": [
+     "Je ne suis pas venue pour la guerre, Gurzil.",
+     "Mais s'il faut me battre pour la paix, je me battrai !"
+    ]
+   },
+   {
+    "t": "anim",
+    "v": "idle"
+   },
+   {
+    "t": "title",
+    "v": "Gurzil",
+    "s": 1.4
+   }
+  ],
+  "boss_gurzil_victory": [
+   {
+    "t": "text",
+    "speaker": "Gurzil",
+    "portrait": "gurzil",
+    "voice": "deep",
+    "lines": [
+     "Tu frappes juste, gardienne. Et sans haine.",
+     "Ma colère n'était pas à moi. Le voile me l'avait prêtée.",
+     "Prends ma corne. Que le courage des Imazighen marche avec toi."
+    ]
+   },
+   {
+    "t": "flash",
+    "s": 0.6,
+    "c": "gold"
+   },
+   {
+    "t": "sfx",
+    "v": "quest"
+   },
+   {
+    "t": "text",
+    "speaker": "Tiziri",
+    "portrait": "tiziri",
+    "voice": "soft",
+    "lines": [
+     "Le Tamazgha se souviendra de ta force, Gurzil."
+    ]
+   },
+   {
+    "t": "actions",
+    "a": [
+     "give:corne_gurzil",
+     "maxhp:1",
+     "baraka:2",
+     "quest:done:relic_gurzil",
+     "flag:relic_gurzil",
+     "quest:start:citadel",
+     "quest:done:aguerssif",
+     "money:150"
+    ]
+   },
+   {
+    "t": "wait",
+    "s": 0.5
+   }
+  ],
+  "boss_antee_intro": [
+   {
+    "t": "shake",
+    "s": 0.8,
+    "m": 0.12
+   },
+   {
+    "t": "sfx",
+    "v": "roar"
+   },
+   {
+    "t": "anim",
+    "v": "rise"
+   },
+   {
+    "t": "wait",
+    "s": 0.6
+   },
+   {
+    "t": "flash",
+    "s": 0.3,
+    "c": "red"
+   },
+   {
+    "t": "text",
+    "speaker": "Antée",
+    "portrait": "antee",
+    "voice": "deep",
+    "lines": [
+     "Quatre reliques... Tu es allée loin, fille de la lune.",
+     "Je suis *Antée*, fils de la Terre. C'est moi qui ai tissé le voile.",
+     "Un peuple qui oublie ses dieux ne se révolte plus.",
+     "Chaque fois que je touche le sol, ma mère me relève !"
+    ]
+   },
+   {
+    "t": "text",
+    "speaker": "Tiziri",
+    "portrait": "tiziri",
+    "voice": "soft",
+    "lines": [
+     "Alors je te séparerai de la Terre, Antée.",
+     "Le vent de la gasba soulèvera même un géant !"
+    ]
+   },
+   {
+    "t": "anim",
+    "v": "idle"
+   },
+   {
+    "t": "title",
+    "v": "Antée",
+    "s": 1.4
+   }
+  ],
+  "boss_antee_victory": [
+   {
+    "t": "text",
+    "speaker": "Antée",
+    "portrait": "antee",
+    "voice": "deep",
+    "lines": [
+     "Le vent... Ma mère ne m'entend plus...",
+     "Le voile se déchire. Ils vont tous se souvenir...",
+     "Peut-être... était-ce mieux ainsi."
+    ]
+   },
+   {
+    "t": "flash",
+    "s": 0.6,
+    "c": "gold"
+   },
+   {
+    "t": "sfx",
+    "v": "quest"
+   },
+   {
+    "t": "text",
+    "speaker": "Tiziri",
+    "portrait": "tiziri",
+    "voice": "soft",
+    "lines": [
+     "La mémoire n'est pas une faiblesse, Antée. C'est notre force."
+    ]
+   },
+   {
+    "t": "actions",
+    "a": [
+     "give:sceptre",
+     "baraka:2",
+     "quest:done:citadel",
+     "flag:relic_antee",
+     "money:200"
+    ]
+   },
+   {
+    "t": "wait",
+    "s": 0.5
+   }
+  ],
+  "ending": [
+   {
+    "t": "music",
+    "v": "ending",
+    "s": 1.5
+   },
+   {
+    "t": "narrate",
+    "bg": "tifinagh",
+    "lines": [
+     "Antée s'effondre en une pluie d'argile.",
+     "Le voile d'oubli se déchire comme un vieux tissu.",
+     "Les quatre reliques s'élèvent autour de Tiziri...",
+     "la Pierre d'Ifri, le Miroir de Tanit, la Larme d'Anzar, la Corne de Gurzil.",
+     "Elles s'unissent dans un éclat d'or : le *Sceptre du Tamazgha*."
+    ],
+    "scenes": [
+     "antee",
+     "veil_tear",
+     "relics",
+     "relics",
+     "sceptre"
+    ]
+   },
+   {
+    "t": "flash",
+    "s": 0.8,
+    "c": "gold"
+   },
+   {
+    "t": "narrate",
+    "bg": "dawn",
+    "lines": [
+     "Au ksar, un grondement monte de la pierre fendue.",
+     "Puis un murmure. Puis un chant.",
+     "L'*aguerssif* jaillit, claire et froide, comme au premier jour.",
+     "Sur les terrasses, les villageois accourent en criant."
+    ],
+    "scenes": [
+     "ksar_dawn",
+     "source_flow",
+     "source_flow",
+     "fest"
+    ]
+   },
+   {
+    "t": "fade",
+    "to": 0,
+    "s": 0.5
+   },
+   {
+    "t": "text",
+    "speaker": "Thamin",
+    "portrait": "thamin",
+    "voice": "old",
+    "lines": [
+     "Tiziri... L'eau chante de nouveau. Je l'entends, mon enfant.",
+     "Nos ancêtres avaient raison de t'appeler clair de lune."
+    ]
+   },
+   {
+    "t": "text",
+    "speaker": "Yemna",
+    "portrait": "yemna",
+    "voice": "soft",
+    "lines": [
+     "Regarde mes herbes ! Elles reverdissent déjà.",
+     "Ce soir, tout le ksar boira du thé à la menthe."
+    ]
+   },
+   {
+    "t": "text",
+    "speaker": "Massin",
+    "portrait": "massin",
+    "voice": "young",
+    "lines": [
+     "Ta flissa a tenu bon, hein ?",
+     "Je forgerai une lame d'honneur pour la gardienne du Tamazgha."
+    ]
+   },
+   {
+    "t": "text",
+    "speaker": "Tafsut",
+    "portrait": "tafsut",
+    "voice": "child",
+    "lines": [
+     "Tu es revenue ! Tu as gardé mon caillou ?",
+     "Je savais que le losange te protégerait !"
+    ]
+   },
+   {
+    "t": "text",
+    "speaker": "La devineresse",
+    "portrait": "devineresse",
+    "voice": "old",
+    "lines": [
+     "Les quatre lumières n'en font plus qu'une.",
+     "Et cette lumière, c'est toi, Tiziri."
+    ]
+   },
+   {
+    "t": "text",
+    "speaker": "L'azarif",
+    "portrait": "merchant",
+    "voice": "mid",
+    "lines": [
+     "J'irai raconter ton histoire de Figuig à Agadez !",
+     "Ça vaut plus que tous les dinars d'or."
+    ]
+   },
+   {
+    "t": "flash",
+    "s": 0.4,
+    "c": "gold"
+   },
+   {
+    "t": "text",
+    "speaker": "Thamin",
+    "portrait": "thamin",
+    "voice": "old",
+    "lines": [
+     "Devant l'*aguerssif* et nos ancêtres...",
+     "Tiziri, je te nomme gardienne du ksar et du Tamazgha."
+    ]
+   },
+   {
+    "t": "text",
+    "speaker": "Tiziri",
+    "portrait": "tiziri",
+    "voice": "soft",
+    "lines": [
+     "Je garderai la source. Et la mémoire.",
+     "Plus jamais le voile ne tombera sur nous."
+    ]
+   },
+   {
+    "t": "narrate",
+    "bg": "dawn",
+    "lines": [
+     "Cette nuit-là, on dansa l'*ahidous* jusqu'à l'aube.",
+     "Les Jnoun revinrent, timides, danser au bord de l'eau.",
+     "Tiziri monta seule sur la terrasse du ksar.",
+     "En bas, l'oasis buvait la lumière de la lune.",
+     "Et pour la première fois depuis longtemps...",
+     "le Tamazgha se souvenait."
+    ],
+    "scenes": [
+     "fest",
+     "jnoun_day",
+     "terrace",
+     "oasis_moon",
+     "oasis_moon",
+     "land_dawn"
+    ]
+   },
+   {
+    "t": "title",
+    "v": "Tiziri : Échos du Tamazgha",
+    "s": 2.5
+   },
+   {
+    "t": "credits",
+    "lines": [
+     "#Tiziri : Échos du Tamazgha",
+     "",
+     "#Conception et direction",
+     "Une idée née de l'amour du Tamazgha",
+     "",
+     "#Game design, code et pixel art",
+     "Générés avec Claude, à partir des prompts du projet",
+     "Unity 6 · C# · pixel art 640x360",
+     "",
+     "#Musique et sons",
+     "Synthèse chiptune inspirée du guembri, de la gasba,",
+     "du bendir, du tbel et des qraqeb",
+     "",
+     "#Remerciements",
+     "Aux femmes qui tissent les tapis et gardent les motifs,",
+     "aux anciens qui racontent les Jnoun le soir,",
+     "aux enfants qui chantent encore « Anzar » quand la pluie tarde,",
+     "aux Imazighen d'hier, d'aujourd'hui et de demain.",
+     "",
+     "#ⵜⴰⵏⵎⵎⵉⵔⵜ",
+     "Tanemmirt — merci d'avoir joué.",
+     "",
+     "#Fin"
+    ]
+   }
+  ],
+  "boss_tanit_intro": [
+   {
+    "t": "shake",
+    "s": 0.6,
+    "m": 0.1
+   },
+   {
+    "t": "sfx",
+    "v": "splash"
+   },
+   {
+    "t": "anim",
+    "v": "rise"
+   },
+   {
+    "t": "wait",
+    "s": 0.6
+   },
+   {
+    "t": "flash",
+    "s": 0.3,
+    "c": "white"
+   },
+   {
+    "t": "text",
+    "speaker": "Tanit",
+    "portrait": "tanit",
+    "voice": "soft",
+    "lines": [
+     "Qui descend dans ma demeure engloutie ?",
+     "J'étais la source qui donne la vie, la lune qui veille sur les récoltes.",
+     "Puis la mer salée est montée, et l'on m'a oubliée au fond de l'eau.",
+     "Mes larmes sont devenues noires. Laisse-moi pleurer en paix... ou pleure avec moi."
+    ]
+   },
+   {
+    "t": "text",
+    "lines": [
+     "Je porte ton miroir, Tanit. L'oasis se souvient encore de toi.",
+     "Je viens te rendre la lumière. Mais s'il le faut, je me défendrai."
+    ],
+    "speaker": "Tiziri",
+    "portrait": "tiziri",
+    "voice": "soft"
+   },
+   {
+    "t": "anim",
+    "v": "idle"
+   },
+   {
+    "t": "title",
+    "v": "Tanit corrompue",
+    "s": 1.4
+   }
+  ],
+  "boss_tanit_victory": [
+   {
+    "t": "text",
+    "speaker": "Tanit",
+    "portrait": "tanit",
+    "voice": "soft",
+    "lines": [
+     "La lune redevient blanche... Je me souviens de mon nom.",
+     "Je n'étais pas faite pour l'eau salée, mais pour les sources douces.",
+     "Prends cette stèle à mon signe. Qu'elle te garde en vie, gardienne."
+    ]
+   },
+   {
+    "t": "flash",
+    "s": 0.6,
+    "c": "gold"
+   },
+   {
+    "t": "sfx",
+    "v": "quest"
+   },
+   {
+    "t": "text",
+    "lines": [
+     "Repose-toi, dame des sources. Là-haut, on chantera de nouveau pour toi."
+    ],
+    "speaker": "Tiziri",
+    "portrait": "tiziri",
+    "voice": "soft"
+   },
+   {
+    "t": "actions",
+    "a": [
+     "give:signe_tanit",
+     "maxhp:1",
+     "baraka:2",
+     "quest:done:echo_tanit",
+     "flag:tanit_apaisee",
+     "money:160"
+    ]
+   },
+   {
+    "t": "wait",
+    "s": 0.5
+   }
+  ],
+  "boss_ahilal_intro": [
+   {
+    "t": "shake",
+    "s": 0.8,
+    "m": 0.12
+   },
+   {
+    "t": "sfx",
+    "v": "roar"
+   },
+   {
+    "t": "anim",
+    "v": "rise"
+   },
+   {
+    "t": "wait",
+    "s": 0.6
+   },
+   {
+    "t": "text",
+    "speaker": "Ahilal",
+    "portrait": "ahilal",
+    "voice": "deep",
+    "lines": [
+     "Encore une petite flamme qui vient mourir dans mon cratère.",
+     "J'ai bu la lumière de la lune, goutte après goutte. Bientôt, plus une étoile.",
+     "Sans étoiles, plus de routes. Sans routes, plus de caravanes. Tout se taira."
+    ]
+   },
+   {
+    "t": "text",
+    "lines": [
+     "Les gens du désert lisent les étoiles pour trouver leur chemin.",
+     "Je ne te laisserai pas leur voler la nuit."
+    ],
+    "speaker": "Tiziri",
+    "portrait": "tiziri",
+    "voice": "soft"
+   },
+   {
+    "t": "anim",
+    "v": "idle"
+   },
+   {
+    "t": "title",
+    "v": "Ahilal, la Lune noire",
+    "s": 1.4
+   }
+  ],
+  "boss_ahilal_victory": [
+   {
+    "t": "text",
+    "speaker": "Ahilal",
+    "portrait": "ahilal",
+    "voice": "deep",
+    "lines": [
+     "Ma lumière... elle s'échappe...",
+     "Je n'étais qu'une ombre qui avait trop soif."
+    ]
+   },
+   {
+    "t": "flash",
+    "s": 0.6,
+    "c": "gold"
+   },
+   {
+    "t": "sfx",
+    "v": "quest"
+   },
+   {
+    "t": "text",
+    "speaker": "",
+    "lines": [
+     "Un croissant d'argent tombe dans le sable. Au-dessus du cratère, la lune réapparaît."
+    ]
+   },
+   {
+    "t": "text",
+    "lines": [
+     "La nuit retrouve ses étoiles. Les caravanes pourront repartir."
+    ],
+    "speaker": "Tiziri",
+    "portrait": "tiziri",
+    "voice": "soft"
+   },
+   {
+    "t": "actions",
+    "a": [
+     "give:croissant_argent",
+     "maxhp:1",
+     "baraka:2",
+     "quest:done:echo_lune",
+     "flag:lune_rendue",
+     "money:140"
+    ]
+   },
+   {
+    "t": "wait",
+    "s": 0.5
+   }
+  ]
+ }
+}

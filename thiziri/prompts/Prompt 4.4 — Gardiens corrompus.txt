@@ -1,0 +1,14 @@
+Sprite sheet pixel art 16-bit top-down (64x64) de gardiens humains corrompus par le voile d'oubli.
+
+3 TYPES :
+
+1. Brigand du désert (Lqusar) :
+   bandit masqué par un litham, burnous sombre, couteau nimcha, animation idle + attaque + mort
+
+2. Gardien de mosquée possédé :
+   homme en djellaba blanche aux yeux vides, bâton de zaouia, mouvements raides, animation idle + attaque tournoyante + mort
+
+3. Cavalier fantôme (Fares) :
+   cavalier spectral sur cheval squelettique, lance takouba, animation charge + attaque + mort
+
+Fond transparent.
