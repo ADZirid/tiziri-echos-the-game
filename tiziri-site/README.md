@@ -4,15 +4,16 @@ Site statique du jeu **Tiziri : Échos du Tamazgha**, une aventure 2D en vue de
 dessus et en pixel art inspirée de la culture amazighe. La page d’accueil
 présente le gameplay, l’univers, l’avancement du jeu et une préversion Windows,
 téléchargeable directement depuis le bouton principal. La page de téléchargement
-explique aussi comment lancer la build après extraction. Les formulaires de
-contact, de newsletter et de demande de données n’envoient aucun message. Le contenu
+explique aussi comment lancer la build après extraction. Le site ne propose
+aucun formulaire de contact, de newsletter ou de demande de données. Le contenu
 principal de l’accueil est proposé en français et en anglais ; les pages
 internes sont en français.
 
 La page d’accueil est réalisée en HTML, CSS et JavaScript sans étape de build.
 Elle utilise du JavaScript natif ; Google Fonts fournit les polices. Les pages
-internes sont des HTML distincts et conservent une ancienne feuille de style ;
-certaines chargent aussi GSAP et Three.js depuis des CDN.
+internes sont des HTML distincts avec leurs mises en page dédiées et partagent
+les styles de `css/main.css`. Certaines chargent aussi GSAP et Three.js depuis
+des CDN.
 
 Les images de la galerie sont des captures du jeu (`assets/screenshots/`). Les
 visuels `assets/images/mood-*.webp` sont des recadrages de captures de la
@@ -38,12 +39,12 @@ tiziri-site/
 └── check-links.js          # Vérification des liens locaux des pages HTML
 ```
 
-Les pages internes utilisent encore l’ancienne charte (`css/main.css`,
-`css/animations.css`, `css/responsive.css`) et, pour la plupart, les scripts
-`js/main.js`, `js/animations.js` et `js/background-3d.js`. Le fichier
-`js/video-player.js` est présent, mais n’est référencé par aucune page HTML.
-Les scripts `gen-*.js` et `gen-*.py` servent au traitement ou à la génération
-de médias ; ils ne sont pas requis pour servir le site.
+Les pages internes utilisent aussi `css/animations.css` et
+`css/responsive.css` ; la plupart chargent `js/main.js`, `js/animations.js` et
+`js/background-3d.js`. Le fichier `js/video-player.js` est présent, mais n’est
+référencé par aucune page HTML. Les scripts `gen-*.js` et `gen-*.py` servent
+au traitement ou à la génération de médias ; ils ne sont pas requis pour
+servir le site.
 
 ## Lancer et vérifier en local
 
@@ -96,7 +97,10 @@ La palette de base dans `css/page.css` utilise l’ocre `#D4A574`, l’indigo
 `#2E4A7B`, la garance `#C8464C` et l’or `#D4AF37`. La page d’accueil active le
 thème sombre (`data-theme="dark"`), qui remplace notamment le fond par
 `#101216`, le texte par `#F5F2E8`, l’indigo par `#8EABD6` et la garance par
-`#E8797E`. Les titres utilisent Playfair Display et le corps du texte Inter.
+`#E8797E`. `css/main.css` reprend cette palette sombre pour les pages internes.
+Inter est utilisé pour les titres et le corps du texte. Le CTA de téléchargement
+reprend le fond sombre, les particules dorées, le bouton or et la bande tifinagh
+des pages Gameplay.
 
 La page d’accueil inclut un lien d’évitement, des états de focus visibles, des
 attributs ARIA et une lightbox navigable au clavier (Échap, flèches gauche et
@@ -166,8 +170,10 @@ illustrative. Pour la remplacer, déposer une nouvelle capture dans
 - Aucun domaine de production n’est configuré dans les métadonnées. `robots.txt`
   ne déclare pas de sitemap et `sitemap.xml` reste vide jusqu’à confirmation du
   domaine canonique.
-- Les formulaires de contact, de newsletter et de demande relative aux données
-  ne disposent pas de service d’envoi ; ils ont été remplacés par des avis.
+- Aucune coordonnée directe ni aucun formulaire de contact n’est configuré ;
+  la section Contact conserve seulement le lien vers le dépôt GitHub public du
+  jeu. Le site ne propose pas de formulaire opérationnel de newsletter ou de
+  demande relative aux données.
 - Les mentions légales, l’avis de confidentialité et la page sur les demandes
   relatives aux données sont des documents provisoires. L’éditeur, ses
   coordonnées, l’hébergeur, les traitements réels et les modalités de contact

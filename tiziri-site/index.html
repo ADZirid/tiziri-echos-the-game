@@ -31,7 +31,7 @@
   <!-- ---------- Polices (CDN Google Fonts) ---------- -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Tifinagh:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Tifinagh:wght@400;700&display=swap" rel="stylesheet">
 
   <!-- ---------- Feuille de style de la page vitrine ---------- -->
   <link rel="stylesheet" href="css/page.css">
@@ -284,44 +284,36 @@
     <!-- ============================================================
          SECTION TÉLÉCHARGEMENT — build Windows de test
          ============================================================ -->
-    <section class="section section--alt" id="telechargement">
-      <div class="container container--narrow">
-        <div class="download-box reveal">
-          <p class="eyebrow" data-i18n="dl.eyebrow">Téléchargement</p>
-          <h2 class="section__title" data-i18n="dl.title">Version Windows de test</h2>
-          <p class="section__lead" data-i18n="dl.text">Téléchargez la build de test Windows 64 bits. C'est une préversion de développement, pas la version finale ; le parcours complet et la compatibilité sur toutes les machines restent à valider.</p>
-          <div class="cta-final__actions">
-            <a class="btn btn--primary" href="assets/downloads/Tiziri-Windows-20261211.zip" download data-i18n="dl.download">Télécharger la build Windows de test (ZIP, 44,2 Mio)</a>
-          </div>
-          <p class="subsection__note"><span data-i18n="dl.version">Build 20261211 · Windows 64 bits · Unity 6000.6.4f1</span></p>
-          <p class="subsection__note"><span data-i18n="dl.checksumLabel">SHA-256 de l'archive</span>: <code>7EA51429A136703BEF32CBFAF9613010D937921785C4B3CD973AF75FCC6C9585</code></p>
+    <section class="cta-final" id="telechargement">
+      <canvas class="cta-final__particles" id="ctaParticles" aria-hidden="true"></canvas>
+      <div class="container cta-final__content">
+        <h2 class="cta-final__title reveal" data-i18n="dl.title">À vous de jouer</h2>
+        <p class="cta-final__sub reveal" data-i18n="dl.text">Une build de test Windows 64 bits est disponible. La version finale n'est pas encore publiée.</p>
+        <div class="cta-final__actions reveal">
+          <a class="btn btn--primary btn--xl" href="assets/downloads/Tiziri-Windows-20261211.zip" download data-i18n="dl.download">Télécharger la build Windows de test</a>
         </div>
       </div>
     </section>
+    <section class="tifinagh-band" aria-label="Tiziri en écriture tifinagh" data-i18n-aria="dl.tifinaghAria">
+      <p class="tifinagh-band__text" aria-hidden="true">ⵜⵉⵣⵉⵔⵉ ⵣ ⵜⴰⵎⴰⵣⵖⴰ</p>
+      <p class="tifinagh-band__caption" data-i18n="dl.bandCaption">Échos du Tamazgha</p>
+    </section>
 
     <!-- ============================================================
-         SECTION CONTACT — coordonnées à fournir
+         SECTION CONTACT
          ============================================================ -->
     <section class="section" id="contact">
       <div class="container">
         <header class="section__head reveal">
-          <p class="eyebrow" data-i18n="ct.eyebrow">Contact</p>
           <h2 class="section__title" data-i18n="ct.title">Contact</h2>
-          <p class="section__lead" data-i18n="ct.lead">Aucune adresse de contact n’est disponible pour le moment. Aucun message n’est envoyé ou conservé par ce site.</p>
         </header>
 
-        <div class="contact-grid">
-          <div class="contact-form reveal" role="note">
-            <h3 class="contact-aside__title" data-i18n="ct.unavailableTitle">Contact indisponible</h3>
-            <p data-i18n="ct.unavailableText">Les coordonnées de contact restent à fournir avant toute mise en ligne.</p>
-          </div>
-
+        <div class="contact-grid contact-grid--single">
           <aside class="contact-aside reveal">
-            <h3 class="contact-aside__title" data-i18n="ct.directTitle">Coordonnées</h3>
-            <p class="contact-aside__text" data-i18n="ct.directText">Aucune adresse de contact n’est configurée.</p>
-
-            <h3 class="contact-aside__title" data-i18n="ct.socialTitle">Réseaux sociaux</h3>
-            <p class="contact-aside__text" data-i18n="ct.socialText">Aucun lien officiel vers les réseaux sociaux n’est configuré pour le moment.</p>
+            <h3 class="contact-aside__title" data-i18n="ct.githubTitle">Dépôt du jeu</h3>
+            <p class="contact-aside__text">
+              <a href="https://github.com/ADZirid/tiziri-echos-the-game" target="_blank" rel="noopener noreferrer" data-i18n="ct.githubLink">Consulter le dépôt GitHub du jeu</a>
+            </p>
           </aside>
         </div>
       </div>
@@ -371,5 +363,6 @@
   <!-- Scripts : i18n puis logique de page (sans dépendance externe, perf) -->
   <script src="js/i18n.js" defer></script>
   <script src="js/page.js" defer></script>
+  <script src="js/background-3d.js" defer></script>
 </body>
 </html>

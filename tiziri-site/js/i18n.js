@@ -96,23 +96,16 @@ const translations = {
     'dev.roadNote': 'Aucune feuille de route datée n’est publiée. La préversion Windows est la seule build proposée ici ; son contenu et sa compatibilité restent à valider.',
 
     /* ---------- Téléchargement ---------- */
-    'dl.eyebrow': 'Téléchargement',
-    'dl.title': 'Version Windows de test',
-    'dl.text': 'Téléchargez la build de test Windows 64 bits. C\'est une préversion de développement, pas la version finale ; le parcours complet et la compatibilité sur toutes les machines restent à valider.',
-    'dl.download': 'Télécharger la build Windows de test (ZIP, 44,2 Mio)',
-    'dl.version': 'Build 20261211 · Windows 64 bits · Unity 6000.6.4f1',
-    'dl.checksumLabel': 'SHA-256 de l\'archive',
+    'dl.title': 'À vous de jouer',
+    'dl.text': 'Une build de test Windows 64 bits est disponible. La version finale n\'est pas encore publiée.',
+    'dl.download': 'Télécharger la build Windows de test',
+    'dl.tifinaghAria': 'Tiziri en écriture tifinagh',
+    'dl.bandCaption': 'Échos du Tamazgha',
 
     /* ---------- Contact ---------- */
-    'ct.eyebrow': 'Contact',
     'ct.title': 'Contact',
-    'ct.lead': 'Aucune adresse de contact n’est disponible pour le moment. Aucun message n’est envoyé ou conservé par ce site.',
-    'ct.unavailableTitle': 'Contact indisponible',
-    'ct.unavailableText': 'Les coordonnées de contact restent à fournir avant toute mise en ligne.',
-    'ct.directTitle': 'Coordonnées',
-    'ct.directText': 'Aucune adresse de contact n’est configurée.',
-    'ct.socialTitle': 'Réseaux sociaux',
-    'ct.socialText': 'Aucun lien officiel vers les réseaux sociaux n’est configuré pour le moment.',
+    'ct.githubTitle': 'Dépôt du jeu',
+    'ct.githubLink': 'Consulter le dépôt GitHub du jeu',
 
     /* ---------- Pied de page ---------- */
     'ft.desc': 'Jeu d’aventure 2D en pixel art, inspiré de la culture amazighe. En développement.',
@@ -207,23 +200,16 @@ const translations = {
     'dev.roadNote': 'No dated roadmap is published. The Windows preview is the only build offered here; its content and compatibility still need validation.',
 
     /* ---------- Download ---------- */
-    'dl.eyebrow': 'Download',
-    'dl.title': 'Windows test build',
-    'dl.text': 'Download the 64-bit Windows test build. This is a development preview, not the final release; the full playthrough and compatibility across machines have not yet been validated.',
-    'dl.download': 'Download the Windows test build (ZIP, 44.2 MiB)',
-    'dl.version': 'Build 20261211 · 64-bit Windows · Unity 6000.6.4f1',
-    'dl.checksumLabel': 'Archive SHA-256',
+    'dl.title': 'Your turn to play',
+    'dl.text': 'A Windows 64-bit test build is available. The final version has not yet been released.',
+    'dl.download': 'Download the Windows test build',
+    'dl.tifinaghAria': 'Tiziri in Tifinagh script',
+    'dl.bandCaption': 'Echoes of Tamazgha',
 
     /* ---------- Contact ---------- */
-    'ct.eyebrow': 'Contact',
     'ct.title': 'Contact',
-    'ct.lead': 'No contact address is available yet. This site does not send or store messages.',
-    'ct.unavailableTitle': 'Contact unavailable',
-    'ct.unavailableText': 'Contact details must be provided before publication.',
-    'ct.directTitle': 'Contact details',
-    'ct.directText': 'No contact address is configured.',
-    'ct.socialTitle': 'Social media',
-    'ct.socialText': 'No official social media links are configured at this time.',
+    'ct.githubTitle': 'Game repository',
+    'ct.githubLink': 'View the game repository on GitHub',
 
     /* ---------- Footer ---------- */
     'ft.desc': 'A 2D top-down pixel-art adventure game inspired by Amazigh culture. In development.',

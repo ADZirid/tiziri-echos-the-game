@@ -10,22 +10,22 @@
 
 /* ---------- 1. VARIABLES CSS (personnalisez ici) ---------- */
 :root {
-  /* Palette — inspirée de l'artisanat amazigh */
-  --c-ocre:      #C89B6B;   /* Primaire : ocre terracotta */
+  /* Palette sombre harmonisée avec la page d'accueil */
+  --c-ocre:      #D4A574;   /* Primaire : ocre terracotta */
   --c-ocre-dk:   #A87B4B;   /* Ocre assombri (bordures) */
-  --c-indigo:    #2E4A7B;   /* Secondaire : bleu indigo */
+  --c-indigo:    #8EABD6;   /* Secondaire : bleu indigo */
   --c-or:        #D4AF37;   /* Accent : or */
   --c-or-dk:     #9C7C22;   /* Or assombri (filets discrets) */
-  --c-fond:      #14120F;   /* Fond : noir chaud profond */
+  --c-fond:      #101216;   /* Fond : noir bleuté profond */
   --c-fond-2:    #1C1916;   /* Fond élevé (cartes) */
-  --c-texte:     #EFEAD9;   /* Texte : blanc cassé */
-  --c-texte-dim: #9E9787;   /* Texte atténué */
-  --c-erreur:    #C8464C;   /* Erreur : rouge garance */
+  --c-texte:     #F5F2E8;   /* Texte : blanc cassé */
+  --c-texte-dim: #BDB9AC;   /* Texte atténué */
+  --c-erreur:    #E8797E;   /* Erreur : rouge garance */
   --c-succes:    #40E0D0;   /* Succès : turquoise */
 
   /* Typographie */
-  --f-titre:    'Montserrat', system-ui, sans-serif;
-  --f-corps:    'Open Sans', system-ui, sans-serif;
+  --f-titre:    'Inter', system-ui, sans-serif;
+  --f-corps:    'Inter', system-ui, sans-serif;
   --f-pixel:    'Press Start 2P', monospace;
   --f-tifinagh: 'Noto Sans Tifinagh', 'Segoe UI Historic', var(--f-corps);
 
@@ -52,7 +52,7 @@
   /* Ombres & lueurs — sobres */
   --shadow-card: 0 1px 0 rgba(255,255,255,.04), 0 12px 32px rgba(0,0,0,.45);
   --glow-or:     0 0 0 1px rgba(212,175,55,.4), 0 6px 24px rgba(212,175,55,.18);
-  --glow-ocre:   0 0 0 1px rgba(200,155,107,.4), 0 6px 24px rgba(200,155,107,.15);
+  --glow-ocre:   0 0 0 1px rgba(212,165,116,.4), 0 6px 24px rgba(212,165,116,.15);
 
   /* Transitions */
   --ease: cubic-bezier(.4,0,.2,1);
@@ -74,9 +74,9 @@ body {
   background-color: var(--c-fond);
   /* Fond : trame de losanges amazighs à très faible opacité */
   background-image:
-    radial-gradient(ellipse at 15% 0%, rgba(46,74,123,.14), transparent 55%),
-    radial-gradient(ellipse at 85% 100%, rgba(200,155,107,.10), transparent 55%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23C89B6B' stroke-opacity='.05'%3E%3Cpath d='M48 8 L88 48 L48 88 L8 48 Z'/%3E%3Cpath d='M48 28 L68 48 L48 68 L28 48 Z'/%3E%3C/g%3E%3C/svg%3E");
+    radial-gradient(ellipse at 15% 0%, rgba(142,171,214,.10), transparent 55%),
+    radial-gradient(ellipse at 85% 100%, rgba(212,165,116,.08), transparent 55%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23D4A574' stroke-opacity='.05'%3E%3Cpath d='M48 8 L88 48 L48 88 L8 48 Z'/%3E%3Cpath d='M48 28 L68 48 L48 68 L28 48 Z'/%3E%3C/g%3E%3C/svg%3E");
   color: var(--c-texte);
   font-family: var(--f-corps);
   font-size: 16px;
@@ -301,10 +301,10 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 
 .btn--secondary {
-  background: transparent; border-color: rgba(200,155,107,.55); color: var(--c-ocre);
+  background: transparent; border-color: rgba(212,165,116,.55); color: var(--c-ocre);
 }
 .btn--secondary:hover {
-  background: rgba(200,155,107,.12); border-color: var(--c-ocre);
+  background: rgba(212,165,116,.12); border-color: var(--c-ocre);
   color: var(--c-texte); transform: translateY(-2px);
 }
 
