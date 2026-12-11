@@ -3,48 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>RGPD — Tiziri : Échos du Tamazgha</title>
-  <meta name="description" content="Règlement Général sur la Protection des Données : données collectées, finalités, base légale, durées de conservation et exercice de vos droits.">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://tiziri-game.example.com/pages/rgpd.html">
+  <title>Données personnelles — Tiziri : Échos du Tamazgha</title>
+  <meta name="description" content="Informations provisoires sur les demandes relatives aux données personnelles.">
+  <meta name="robots" content="noindex, follow">
   <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Open+Sans:wght@400;600&family=Noto+Sans+Tifinagh:wght@400;500;700&family=Press+Start+2P&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="../css/main.css">
-  <link rel="stylesheet" href="../css/animations.css">
   <link rel="stylesheet" href="../css/responsive.css">
-
-  <!-- Styles dédiés aux pages légales -->
-  <style>
-    .legal { max-width: 820px; margin-inline: auto; }
-    .legal h2 { font-size: 1.5rem; color: var(--c-or); margin-top: 2.5rem; scroll-margin-top: 100px; }
-    .legal h3 { font-size: 1.1rem; color: var(--c-ocre); margin-top: 1.5rem; }
-    .legal p, .legal li { color: var(--c-texte-dim); }
-    .legal ul { list-style: disc; padding-left: 1.4rem; margin-bottom: 1rem; }
-    .legal li { margin-bottom: .4rem; }
-    .legal__toc { background: rgba(245,245,220,.04); border: 1px solid rgba(212,175,55,.3); border-radius: 12px; padding: 1.5rem; margin: 2rem 0; }
-    .legal__toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 2rem; }
-    .legal__toc a { color: var(--c-texte); }
-    .legal__toc a:hover { color: var(--c-or); }
-    .legal__callout { border-left: 4px solid var(--c-or); background: rgba(212,175,55,.08); padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin: 1.5rem 0; }
-    @media (max-width: 640px) { .legal__toc ol { columns: 1; } }
-  </style>
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu principal</a>
-  <div class="progress-bar" id="progressBar" aria-hidden="true"><span></span></div>
-
-  <header class="nav is-scrolled" id="nav">
+  <header class="nav" id="nav">
     <div class="nav__inner">
-      <a href="../index.html" class="nav__logo" id="logoTiziri" aria-label="Tiziri — Accueil">
-        <svg class="nav__logo-mark" viewBox="0 0 48 48" aria-hidden="true" width="40" height="40">
-          <path d="M24 3 L44 24 L24 45 L4 24 Z" fill="none" stroke="#D4AF37" stroke-width="2.5"/>
-          <path d="M24 12 L36 24 L24 36 L12 24 Z" fill="#C89B6B" opacity="0.85"/>
-          <circle cx="24" cy="24" r="4" fill="#1A1A1A"/>
-        </svg>
+      <a href="../index.html" class="nav__logo" aria-label="Tiziri — Accueil">
         <span class="nav__logo-text">TIZIRI</span>
       </a>
       <button class="nav__burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navMenu">
@@ -57,220 +27,44 @@
           <li><a class="nav__link" href="telechargement.html">Téléchargement</a></li>
           <li><a class="nav__link" href="about.html">À propos</a></li>
         </ul>
-        <div class="nav__lang" role="group" aria-label="Choix de la langue">
-          <button class="nav__lang-btn is-active" data-lang="fr" aria-pressed="true">FR</button>
-          <button class="nav__lang-btn" data-lang="en" aria-pressed="false">EN</button>
-        </div>
       </nav>
     </div>
   </header>
 
   <main id="contenu">
-    <section class="section" style="padding-top:calc(var(--nav-h) + 4rem)">
-      <div class="container">
-        <div class="legal">
-          <h1 class="section__title reveal" style="display:block">Règlement Général sur la Protection des Données (RGPD)</h1>
-          <p class="reveal" style="color:var(--c-texte-dim)">Dernière mise à jour : <time datetime="2024-11-15">15 novembre 2024</time></p>
-
-          <!-- Table des matières -->
-          <nav class="legal__toc reveal" aria-label="Table des matières">
-            <h2 style="margin-top:0;font-size:1rem">Sommaire</h2>
-            <ol>
-              <li><a href="#intro">Introduction</a></li>
-              <li><a href="#donnees">Données collectées</a></li>
-              <li><a href="#finalite">Finalité du traitement</a></li>
-              <li><a href="#base-legale">Base légale</a></li>
-              <li><a href="#conservation">Durée de conservation</a></li>
-              <li><a href="#droits">Droits des utilisateurs</a></li>
-              <li><a href="#exercer">Comment exercer vos droits</a></li>
-              <li><a href="#dpo">Contact du DPO</a></li>
-            </ol>
-          </nav>
-
-          <article class="reveal">
-            <h2 id="intro">1. Introduction</h2>
-            <p>Le présent document explique comment <strong>l'Équipe Tiziri</strong> (ci-après « nous ») traite les données à caractère personnel des visiteurs de ce site et des joueurs de <em>Tiziri : Échos du Tamazgha</em>.</p>
-            <p>Nous appliquons le Règlement (UE) 2016/679 du 27 avril 2016 — dit <strong>RGPD</strong> — ainsi que la loi Informatique et Libertés modifiée.</p>
-            <div class="legal__callout">
-              <strong>En résumé :</strong> nous ne vendons aucune donnée, nous collectons le minimum nécessaire, et vous pouvez à tout moment consulter, corriger ou supprimer vos informations.
-            </div>
-          </article>
-
-          <article class="reveal">
-            <h2 id="donnees">2. Données collectées</h2>
-            <h3>a) Données que vous nous donnez</h3>
-            <ul>
-              <li><strong>Newsletter :</strong> adresse e-mail et date d'inscription (après double opt-in).</li>
-              <li><strong>Formulaire RGPD :</strong> nom, e-mail et contenu de votre demande.</li>
-              <li><strong>Correspondance :</strong> messages envoyés via Discord ou e-mail.</li>
-            </ul>
-            <h3>b) Données collectées automatiquement</h3>
-            <ul>
-              <li>Adresse IP tronquée (anonymisée après 13 mois), type de navigateur, système d'exploitation.</li>
-              <li>Pages consultées et durée de visite — uniquement si vous acceptez la mesure d'audience.</li>
-              <li>Consentements aux cookies (stockés localement dans votre navigateur).</li>
-            </ul>
-            <h3>c) Données que nous ne collectons pas</h3>
-            <ul>
-              <li>Aucune donnée de santé, de localisation précise ou de profilage.</li>
-              <li>Aucune donnée de paiement (le jeu est gratuit ; les achats éventuels sont traités par les stores).</li>
-            </ul>
-          </article>
-
-          <article class="reveal">
-            <h2 id="finalite">3. Finalité du traitement</h2>
-            <table class="specs" style="margin:1rem 0">
-              <thead>
-                <tr><th scope="col">Traitement</th><th scope="col">Finalité</th></tr>
-              </thead>
-              <tbody>
-                <tr><td>Newsletter</td><td>Vous informer des actualités du jeu (nouvelles versions, événements)</td></tr>
-                <tr><td>Mesure d'audience</td><td>Comprendre l'usage du site et améliorer l'expérience</td></tr>
-                <tr><td>Support technique</td><td>Répondre à vos questions et corriger les bugs signalés</td></tr>
-                <tr><td>Exercice des droits</td><td>Traiter vos demandes RGPD</td></tr>
-              </tbody>
-            </table>
-          </article>
-
-          <article class="reveal">
-            <h2 id="base-legale">4. Base légale</h2>
-            <ul>
-              <li><strong>Consentement</strong> (art. 6.1.a) — newsletter et cookies non essentiels.</li>
-              <li><strong>Intérêt légitime</strong> (art. 6.1.f) — sécurité du site, prévention de la fraude, mesure d'audience anonyme.</li>
-              <li><strong>Obligation légale</strong> (art. 6.1.c) — conservation des documents comptables.</li>
-            </ul>
-            <p>Vous pouvez retirer votre consentement à tout moment, sans justification et sans effet rétroactif.</p>
-          </article>
-
-          <article class="reveal">
-            <h2 id="conservation">5. Durée de conservation</h2>
-            <ul>
-              <li><strong>Newsletter :</strong> 3 ans après le dernier contact, puis suppression ou nouvelle demande de consentement.</li>
-              <li><strong>Demandes de support :</strong> 24 mois après clôture.</li>
-              <li><strong>Données de navigation :</strong> 13 mois maximum.</li>
-              <li><strong>Preuve de consentement :</strong> 5 ans (obligation de preuve).</li>
-            </ul>
-          </article>
-
-          <article class="reveal">
-            <h2 id="droits">6. Droits des utilisateurs</h2>
-            <p>Conformément au RGPD, vous disposez des droits suivants :</p>
-            <ul>
-              <li>🔑 <strong>Droit d'accès</strong> — obtenir une copie de vos données.</li>
-              <li><strong>Droit de rectification</strong> — corriger des données inexactes.</li>
-              <li><strong>Droit à l'effacement</strong> — demander la suppression de vos données.</li>
-              <li><strong>Droit à la limitation</strong> — suspendre temporairement un traitement.</li>
-              <li>📦 <strong>Droit à la portabilité</strong> — recevoir vos données dans un format structuré.</li>
-              <li>🚫 <strong>Droit d'opposition</strong> — vous opposer à un traitement fondé sur l'intérêt légitime.</li>
-              <li>🤖 <strong>Décisions individuelles automatisées</strong> — nous n'en prenons aucune.</li>
-            </ul>
-            <p>Vous pouvez retirer votre consentement à tout moment via le lien de désinscription présent dans chaque newsletter, ou en nous contactant.</p>
-          </article>
-
-          <article class="reveal">
-            <h2 id="exercer">7. Comment exercer vos droits</h2>
-            <p>Remplissez le formulaire ci-dessous. Nous répondons sous <strong>30 jours</strong> maximum (délai pouvant être prolongé de 60 jours pour les demandes complexes).</p>
-
-            <form class="newsletter" id="rgpdForm" novalidate style="margin-top:1.5rem">
-              <div style="display:grid;gap:.75rem">
-                <div>
-                  <label for="rgpdName" style="display:block;margin-bottom:.3rem;font-size:.9rem;color:var(--c-texte)">Nom complet *</label>
-                  <input class="newsletter__input" type="text" id="rgpdName" name="name" required autocomplete="name">
-                </div>
-                <div>
-                  <label for="rgpdEmail" style="display:block;margin-bottom:.3rem;font-size:.9rem;color:var(--c-texte)">Adresse e-mail *</label>
-                  <input class="newsletter__input" type="email" id="rgpdEmail" name="email" required autocomplete="email">
-                </div>
-                <div>
-                  <label for="rgpdType" style="display:block;margin-bottom:.3rem;font-size:.9rem;color:var(--c-texte)">Type de demande *</label>
-                  <select class="newsletter__input" id="rgpdType" name="type" required>
-                    <option value="">— Choisir —</option>
-                    <option>Droit d'accès</option>
-                    <option>Droit de rectification</option>
-                    <option>Droit à l'effacement</option>
-                    <option>Droit à la portabilité</option>
-                    <option>Opposition / retrait de consentement</option>
-                    <option>Autre</option>
-                  </select>
-                </div>
-                <div>
-                  <label for="rgpdMessage" style="display:block;margin-bottom:.3rem;font-size:.9rem;color:var(--c-texte)">Votre demande *</label>
-                  <textarea class="newsletter__input" id="rgpdMessage" name="message" rows="5" required
-                    placeholder="Décrivez votre demande (ex. : suppression de mon adresse e-mail de la newsletter)"></textarea>
-                </div>
-                <label class="newsletter__consent">
-                  <input type="checkbox" required>
-                  <span>J'atteste que les informations fournies sont exactes et j'accepte le traitement de ma demande. *</span>
-                </label>
-                <button class="btn btn--primary" type="submit">Envoyer ma demande</button>
-                <p class="newsletter__msg" role="status" aria-live="polite"></p>
-              </div>
-            </form>
-          </article>
-
-          <article class="reveal">
-            <h2 id="dpo">8. Contact du DPO</h2>
-            <div class="legal__callout">
-              <p style="margin:0"><strong>Délégué à la Protection des Données</strong><br>
-              Équipe Tiziri — Service DPO<br>
-              12, rue des Artisans — 1000 Tunis, Tunisie<br>
-              📧 <a href="mailto:dpo@tiziri-game.example.com">dpo@tiziri-game.example.com</a></p>
-            </div>
-            <p>Si vous estimez, après nous avoir contactés, que vos droits ne sont pas respectés, vous pouvez introduire une réclamation auprès de la CNIL (France) ou de l'autorité de contrôle de votre pays de résidence.</p>
-          </article>
-
-          <p class="reveal" style="margin-top:3rem">
-            <a href="confidentialite.html" class="btn btn--secondary">Politique de confidentialité →</a>
-            <a href="mentions-legales.html" class="btn btn--ghost" style="margin-left:.5rem">Mentions légales</a>
-          </p>
+    <section class="section" style="padding-top:140px">
+      <div class="container" style="max-width:820px">
+        <div class="section__head">
+          <p class="eyebrow">Données personnelles</p>
+          <h1 class="section__title">Demandes et droits</h1>
         </div>
+        <article class="feature-card">
+          <p role="status"><strong>Information provisoire — aucun canal de demande n’est configuré.</strong> Le formulaire présent précédemment ne transmettait pas les demandes et a été retiré. Aucune adresse de contact ou de délégué à la protection des données n’est publiée.</p>
+          <p>Cette page ne permet pas de soumettre une demande et ne confirme pas qu’un traitement de données déterminé est effectué. N’envoyez pas d’informations personnelles via ce site.</p>
+          <h2 class="feature-card__title">À établir avant mise en production</h2>
+          <ul>
+            <li>Identifier le responsable du traitement et, si nécessaire, son délégué ainsi que leurs coordonnées vérifiées.</li>
+            <li>Documenter les traitements réellement effectués, les droits applicables et les modalités de vérification et de réponse.</li>
+            <li>Créer un canal de contact opérationnel et publier des informations cohérentes avec la politique de confidentialité.</li>
+            <li>Déterminer les règles et autorités compétentes selon le responsable, le public visé et les traitements réels.</li>
+          </ul>
+          <p>Ces renseignements doivent être validés par l’éditeur avant publication. Aucun délai, interlocuteur ou résultat de traitement n’est promis ici.</p>
+          <p><a href="confidentialite.html">Lire l’avis provisoire sur les données personnelles</a> · <a href="mentions-legales.html">Consulter les mentions légales provisoires</a></p>
+        </article>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="footer__bottom" style="border-top:1px solid rgba(245,245,220,.1)">
-      <div class="container">
-        <p>© 2024 Tiziri : Échos du Tamazgha. Tous droits réservés.</p>
-        <p class="footer__legal">
-          <a href="mentions-legales.html">Mentions légales</a> |
-          <a href="confidentialite.html">Politique de confidentialité</a> |
-          <a href="rgpd.html">RGPD</a> |
-          <a href="#" id="openCookies">Cookies</a>
-        </p>
-      </div>
+    <div class="container footer__bottom" style="padding-top:24px">
+      <p>Tiziri : Échos du Tamazgha</p>
+      <p class="footer__legal">
+        <a href="mentions-legales.html">Mentions légales</a> |
+        <a href="confidentialite.html">Confidentialité</a> |
+        <a href="rgpd.html">Données personnelles</a>
+      </p>
     </div>
   </footer>
-
-  <button class="back-to-top" id="backToTop" aria-label="Retour en haut de page" hidden>
-    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 6l-8 8 1.4 1.4L12 8.8l6.6 6.6L20 14z" fill="currentColor"/></svg>
-  </button>
-
-  <div class="cookies" id="cookieBanner" role="dialog" aria-labelledby="cookieTitle" hidden>
-    <div class="cookies__inner">
-      <div class="cookies__text">
-        <h2 class="cookies__title" id="cookieTitle">🍪 Cookies &amp; confidentialité</h2>
-        <p>Nous utilisons des cookies pour mesurer l'audience. <a href="confidentialite.html#cookies">En savoir plus</a>.</p>
-      </div>
-      <div class="cookies__actions">
-        <button class="btn btn--primary" data-cookie="all">Tout accepter</button>
-        <button class="btn btn--ghost" data-cookie="none">Tout refuser</button>
-        <button class="btn btn--secondary" data-cookie="custom">Personnaliser</button>
-      </div>
-    </div>
-    <div class="cookies__panel" id="cookiePanel" hidden>
-      <label class="cookies__opt"><input type="checkbox" checked disabled> <span><strong>Essentiels</strong> — requis au fonctionnement du site</span></label>
-      <label class="cookies__opt"><input type="checkbox" id="ckAnalytics"> <span><strong>Mesure d'audience</strong> — statistiques anonymes</span></label>
-      <label class="cookies__opt"><input type="checkbox" id="ckMarketing"> <span><strong>Marketing</strong> — publicité personnalisée</span></label>
-      <button class="btn btn--primary" data-cookie="save">Enregistrer mes choix</button>
-    </div>
-  </div>
-
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
-  <script src="../js/background-3d.js" defer></script>
-  <script src="../js/animations.js" defer></script>
   <script src="../js/main.js" defer></script>
 </body>
 </html>

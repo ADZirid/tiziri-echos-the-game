@@ -4,13 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gameplay — Tiziri : Échos du Tamazgha</title>
-  <meta name="description" content="Découvrez le gameplay de Tiziri : exploration, combat dynamique contre Aïcha Kandicha, puzzles Tifinagh et cinématiques. Galerie de screenshots et vidéos.">
+  <meta name="description" content="Découvrez des captures du jeu, des illustrations d’ambiance et des animations créées pour le site Tiziri : Échos du Tamazgha.">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://tiziri-game.example.com/pages/gameplay.html">
   <meta property="og:title" content="Gameplay — Tiziri : Échos du Tamazgha">
-  <meta property="og:description" content="Explorez, combattez, résolvez. Découvrez les mécaniques de Tiziri.">
-  <meta property="og:type" content="video.other">
-  <meta property="og:image" content="../assets/images/og-cover.png">
+  <meta property="og:description" content="Captures du jeu, illustrations d’ambiance et animations de Tiziri : Échos du Tamazgha.">
+  <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,17 +19,6 @@
   <link rel="stylesheet" href="../css/animations.css">
   <link rel="stylesheet" href="../css/responsive.css">
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "VideoObject",
-    "name": "Tiziri — Combat contre Aïcha Kandicha",
-    "description": "Capture de gameplay : affrontement du boss Aïcha Kandicha.",
-    "thumbnailUrl": "../assets/images/screenshot-oasis.png",
-    "uploadDate": "2024-11-15",
-    "duration": "PT3M"
-  }
-  </script>
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu principal</a>
@@ -58,10 +45,6 @@
           <li><a class="nav__link" href="telechargement.html">Téléchargement</a></li>
           <li><a class="nav__link" href="about.html">À propos</a></li>
         </ul>
-        <div class="nav__lang" role="group" aria-label="Choix de la langue">
-          <button class="nav__lang-btn is-active" data-lang="fr" aria-pressed="true">FR</button>
-          <button class="nav__lang-btn" data-lang="en" aria-pressed="false">EN</button>
-        </div>
       </nav>
     </div>
   </header>
@@ -70,15 +53,13 @@
 
     <!-- ============ SECTION 1 — HERO ============ -->
     <section class="hero" style="min-height:65svh">
-      <video class="hero__video" autoplay muted loop playsinline poster="../assets/images/screenshot-desert.png">
-        <source src="../assets/videos/boss-fight.mp4" type="video/mp4">
-      </video>
+      <img class="hero__video" src="../assets/screenshots/desert.webp" alt="" aria-hidden="true">
       <div class="hero__overlay" aria-hidden="true"></div>
       <div class="hero__content">
         <p class="hero__tifinagh reveal">ⵜⵉⵣⵉⵔⵉ ⵣ</p>
         <h1 class="hero__title" style="font-size:clamp(3rem,10vw,7rem)">GAMEPLAY</h1>
         <span class="hero__title-line" aria-hidden="true"></span>
-        <p class="hero__subtitle">Explorez, combattez, résolvez</p>
+        <p class="hero__subtitle">Captures du jeu et enregistrement de gameplay</p>
       </div>
     </section>
 
@@ -90,41 +71,76 @@
           <h2 class="section__title">Galerie</h2>
         </div>
 
-        <!-- Filtres par biome -->
-        <div class="tabs__nav reveal" role="group" aria-label="Filtrer par biome">
-          <button class="tabs__btn is-active" data-filter="all">Tous</button>
-          <button class="tabs__btn" data-filter="ksar">Ksar</button>
-          <button class="tabs__btn" data-filter="grottes">Grottes</button>
-          <button class="tabs__btn" data-filter="oasis">Oasis</button>
-          <button class="tabs__btn" data-filter="atlas">Atlas</button>
-          <button class="tabs__btn" data-filter="desert">Désert</button>
+        <!-- Filtres des captures -->
+        <div class="tabs__nav reveal" role="group" aria-label="Filtrer les captures">
+          <button class="tabs__btn is-active" data-filter="all" aria-pressed="true">Tous</button>
+          <button class="tabs__btn" data-filter="ksar" aria-pressed="false">Ksar</button>
+          <button class="tabs__btn" data-filter="oasis" aria-pressed="false">Oasis</button>
+          <button class="tabs__btn" data-filter="desert" aria-pressed="false">Désert</button>
+          <button class="tabs__btn" data-filter="littoral" aria-pressed="false">Littoral</button>
+          <button class="tabs__btn" data-filter="ahaggar" aria-pressed="false">Ahaggar</button>
+          <button class="tabs__btn" data-filter="menu" aria-pressed="false">Menu</button>
         </div>
 
         <div class="gallery__grid stagger-group">
-          <button class="gallery__item" data-biome="ksar" data-caption="Chapitre I — Le Ksar endormi au crépuscule">
+          <button class="gallery__item" data-biome="menu" data-caption="Écran titre">
+            <span class="gallery__tag">MENU</span>
+            <img src="../assets/screenshots/titre.webp" alt="Écran titre du jeu Tiziri : logo et menu principal" loading="lazy">
+          </button>
+          <button class="gallery__item" data-biome="ksar" data-caption="Le Ksar, village de départ">
             <span class="gallery__tag">KSAR</span>
-            <img src="../assets/images/screenshot-ksar.png" alt="Tiziri dans une ruelle de Ksar en terre au crépuscule" loading="lazy">
+            <img src="../assets/screenshots/village.webp" alt="Tiziri dans le village du Ksar, près de la fontaine, avec deux villageois" loading="lazy">
           </button>
-          <button class="gallery__item" data-biome="grottes" data-caption="Chapitre II — Les Grottes peintes">
-            <span class="gallery__tag">GROTTES</span>
-            <img src="../assets/images/screenshot-grottes.png" alt="Grotte aux peintures rupestres éclairée par des torches" loading="lazy">
-          </button>
-          <button class="gallery__item" data-biome="oasis" data-caption="Chapitre III — L'Oasis oubliée">
+          <button class="gallery__item" data-biome="oasis" data-caption="Targa n'Tziri, la région d'oasis">
             <span class="gallery__tag">OASIS</span>
-            <img src="../assets/images/screenshot-oasis.png" alt="Oasis luxuriante avec palmiers et source turquoise" loading="lazy">
+            <img src="../assets/screenshots/oasis.webp" alt="Région Targa n'Tziri : palmier, stèle gravée et chameau dans l'oasis" loading="lazy">
           </button>
-          <button class="gallery__item" data-biome="atlas" data-caption="Chapitre IV — Les Hautes montagnes de l'Atlas">
-            <span class="gallery__tag">ATLAS</span>
-            <img src="../assets/images/screenshot-atlas.png" alt="Sentier de montagne dans l'Atlas enneigé" loading="lazy">
-          </button>
-          <button class="gallery__item" data-biome="desert" data-caption="Chapitre V — La Mer de sable">
+          <button class="gallery__item" data-biome="desert" data-caption="Traversée du désert de Tiniri">
             <span class="gallery__tag">DÉSERT</span>
-            <img src="../assets/images/screenshot-desert.png" alt="Tiziri face aux dunes immenses du désert" loading="lazy">
+            <img src="../assets/screenshots/desert.webp" alt="Traversée du désert : Tiziri face à un gardien en longue robe bleue" loading="lazy">
           </button>
-          <button class="gallery__item" data-biome="ksar" data-caption="Puzzle Tifinagh sur la stèle du Ksar">
-            <span class="gallery__tag">KSAR</span>
-            <img src="../assets/images/screenshot-puzzle.png" alt="Stèle gravée de caractères Tifinagh à déchiffrer" loading="lazy">
+          <button class="gallery__item" data-biome="littoral" data-caption="L'estran : la marée monte">
+            <span class="gallery__tag">LITTORAL</span>
+            <img src="../assets/screenshots/estran.webp" alt="Estran côtier : la marée monte pendant que Tiziri traverse l'eau" loading="lazy">
           </button>
+          <button class="gallery__item" data-biome="ahaggar" data-caption="Le cratère de l'Ahaggar">
+            <span class="gallery__tag">AHAGGAR</span>
+            <img src="../assets/screenshots/cratere.webp" alt="Région Ahaggar : Tiziri éclaire sa lampe au fond du cratère" loading="lazy">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ILLUSTRATIONS D'AMBIANCE ============ -->
+    <section class="section section--alt" id="illustrations-ambiance">
+      <div class="container">
+        <div class="section__head section__head--center reveal">
+          <p class="eyebrow eyebrow--center">Direction artistique</p>
+          <h2 class="section__title">Ambiances du jeu avec Tiziri</h2>
+          <p class="section__lead">Visuels recadrés à partir de captures de la préversion Windows ; Tiziri est la protagoniste jouable.</p>
+        </div>
+        <div class="features__grid features__grid--plain stagger-group">
+          <article class="feature-card">
+            <figure class="presentation__media zoom-hover">
+              <img src="../assets/images/mood-caves.webp" alt="Tiziri dans une grotte, capture recadrée du jeu" width="1280" height="720" loading="lazy">
+              <figcaption class="presentation__caption">Grottes · Capture recadrée</figcaption>
+            </figure>
+            <h3 class="feature-card__title">Tiziri dans les grottes</h3>
+          </article>
+          <article class="feature-card">
+            <figure class="presentation__media zoom-hover">
+              <img src="../assets/images/mood-desert.webp" alt="Tiziri dans le désert de Tiniri, capture recadrée du jeu" width="1280" height="720" loading="lazy">
+              <figcaption class="presentation__caption">Tiniri · Capture recadrée</figcaption>
+            </figure>
+            <h3 class="feature-card__title">Tiziri dans le désert</h3>
+          </article>
+          <article class="feature-card">
+            <figure class="presentation__media zoom-hover">
+              <img src="../assets/images/mood-oasis.webp" alt="Tiziri près d'une stèle à Targa n'Tziri, capture recadrée du jeu" width="1280" height="720" loading="lazy">
+              <figcaption class="presentation__caption">Targa n'Tziri · Capture recadrée</figcaption>
+            </figure>
+            <h3 class="feature-card__title">Tiziri à Targa n'Tziri</h3>
+          </article>
         </div>
       </div>
     </section>
@@ -138,61 +154,23 @@
       <p class="lightbox__caption"></p>
     </div>
 
-    <!-- ============ SECTION 3 — VIDÉOS DE GAMEPLAY ============ -->
-    <section class="section" id="videos" style="background:linear-gradient(180deg,rgba(46,74,123,.12),transparent)">
+    <!-- ============ SECTION 3 — ENREGISTREMENT DE GAMEPLAY ============ -->
+    <section class="section" id="videos">
       <div class="container">
         <div class="section__head section__head--center reveal">
-          <p class="eyebrow eyebrow--center">Extraits joués</p>
-          <h2 class="section__title">Vidéos de gameplay</h2>
+          <p class="eyebrow eyebrow--center">Build Windows · Capture directe</p>
+          <h2 class="section__title">Séquence de gameplay</h2>
+          <p class="section__lead">Enregistrement continu de la build jouable : déplacements et affrontements avec Tiziri. La vidéo est sans son.</p>
         </div>
-
-        <div class="features__grid stagger-group" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
-          <article class="feature-card">
-            <button class="gallery__item" data-video-src="../assets/videos/exploration-ksar.mp4" style="margin-bottom:1rem;border:0">
-              <img src="../assets/images/screenshot-ksar.png" alt="Aperçu : exploration du Ksar" loading="lazy">
-            </button>
-            <h3 class="feature-card__title">Exploration du Ksar</h3>
-            <p class="feature-card__desc">Durée : 2:00 · Chapitre I</p>
-            <button class="btn btn--secondary btn--block" data-video-src="../assets/videos/exploration-ksar.mp4">▶ Lire</button>
-          </article>
-
-          <article class="feature-card">
-            <button class="gallery__item" data-video-src="../assets/videos/boss-aicha.mp4" style="margin-bottom:1rem;border:0">
-              <img src="../assets/images/screenshot-oasis.png" alt="Aperçu : combat contre Aïcha Kandicha" loading="lazy">
-            </button>
-            <h3 class="feature-card__title">Combat contre Aïcha Kandicha</h3>
-            <p class="feature-card__desc">Durée : 3:00 · Boss</p>
-            <button class="btn btn--secondary btn--block" data-video-src="../assets/videos/boss-aicha.mp4">▶ Lire</button>
-          </article>
-
-          <article class="feature-card">
-            <button class="gallery__item" data-video-src="../assets/videos/puzzle-tifinagh.mp4" style="margin-bottom:1rem;border:0">
-              <img src="../assets/images/screenshot-puzzle.png" alt="Aperçu : puzzle Tifinagh" loading="lazy">
-            </button>
-            <h3 class="feature-card__title">Puzzle Tifinagh</h3>
-            <p class="feature-card__desc">Durée : 1:30 · Énigme</p>
-            <button class="btn btn--secondary btn--block" data-video-src="../assets/videos/puzzle-tifinagh.mp4">▶ Lire</button>
-          </article>
-
-          <article class="feature-card">
-            <button class="gallery__item" data-video-src="../assets/videos/traversee-desert.mp4" style="margin-bottom:1rem;border:0">
-              <img src="../assets/images/screenshot-desert.png" alt="Aperçu : traversée du désert" loading="lazy">
-            </button>
-            <h3 class="feature-card__title">Traversée du Désert</h3>
-            <p class="feature-card__desc">Durée : 2:30 · Chapitre V</p>
-            <button class="btn btn--secondary btn--block" data-video-src="../assets/videos/traversee-desert.mp4">▶ Lire</button>
-          </article>
-        </div>
+        <figure class="presentation__media reveal">
+          <video controls playsinline preload="metadata" poster="../assets/images/gameplay-poster.webp" width="1280" height="720" style="display:block;width:100%;height:auto">
+            <source src="../assets/videos/gameplay-recording.mp4" type="video/mp4">
+            Votre navigateur ne prend pas en charge la vidéo HTML5.
+          </video>
+          <figcaption class="presentation__caption">Capture continue de la préversion Windows · 18 s · sans son</figcaption>
+        </figure>
       </div>
     </section>
-
-    <!-- Modale vidéo -->
-    <div class="vmodal" id="videoModal" role="dialog" aria-modal="true" aria-label="Lecteur vidéo">
-      <div class="vmodal__inner">
-        <button class="vmodal__close" aria-label="Fermer la vidéo">&times;</button>
-        <video controls playsinline preload="none"></video>
-      </div>
-    </div>
 
     <!-- ============ SECTION 4 — CARACTÉRISTIQUES DÉTAILLÉES (TABS) ============ -->
     <section class="section" id="details">
@@ -214,17 +192,16 @@
           <div class="tabs__panel" role="tabpanel" id="tab-combat" aria-labelledby="btn-combat">
             <div class="presentation__grid">
               <div>
-                <h3>Un combat en temps réel, récompensant</h3>
-                <p class="presentation__body">Enchaînez les coups au corps à corps, esquivez au dernier moment pour déclencher un <strong>temps ralenti</strong> et débloquez des <strong>sortilèges ancestraux</strong> alimentés par la lumière des Rhennou.</p>
+                <h3>Combattre et esquiver</h3>
+                <p class="presentation__body">Le projet comprend des actions d’attaque, d’esquive et l’utilisation de sorts. Leur disponibilité et leur fonctionnement peuvent évoluer pendant le développement.</p>
                 <ul class="presentation__body" style="color:var(--c-texte-dim)">
-                  <li>▸ 3 armes jouables : khopesh, bâton de berger, arc kabyle</li>
-                  <li>▸ Parade parfaite → contre-attaque critique</li>
-                  <li>▸ Barre de rage « Tamazgha » pour les capacités ultimes</li>
-                  <li>▸ 7 boss avec 2 à 4 phases chacun</li>
+                  <li>▸ Attaque</li>
+                  <li>▸ Roulade ou esquive</li>
+                  <li>▸ Sorts et affrontements de boss</li>
                 </ul>
               </div>
               <figure class="presentation__media zoom-hover">
-                <img src="../assets/images/screenshot-boss.png" alt="Affrontement de boss avec barre de vie et effets lumineux" loading="lazy">
+                <img src="../assets/captures/07-attaque.png" alt="Tiziri en pleine attaque dans une zone de combat du jeu" loading="lazy">
               </figure>
             </div>
           </div>
@@ -233,17 +210,16 @@
           <div class="tabs__panel" role="tabpanel" id="tab-exploration" aria-labelledby="btn-exploration" hidden>
             <div class="presentation__grid">
               <div>
-                <h3>Cinq biomes, une centaine de secrets</h3>
-                <p class="presentation__body">Chaque région possède sa propre identité visuelle, sa météo et sa bande originale. Grimpez aux falaises de l'Atlas, naviguez dans les canaux de l'Oasis ou suivez les étoiles pour traverser la Mer de sable.</p>
+                <h3>Explorer les environnements</h3>
+                <p class="presentation__body">Les captures présentent différents environnements du jeu. L’exploration, les interactions avec le monde et les quêtes font partie des systèmes du projet.</p>
                 <ul class="presentation__body" style="color:var(--c-texte-dim)">
-                  <li>▸ Carte réactive avec marqueurs personnalisés</li>
-                  <li>▸ Jour / nuit dynamique influençant les ennemis</li>
-                  <li>▸ 120 secrets et artefacts à collecter</li>
-                  <li>▸ Fast-travel entre stèles activées</li>
+                  <li>▸ Environnements inspirés de l’univers du jeu</li>
+                  <li>▸ Exploration et interactions</li>
+                  <li>▸ Quêtes</li>
                 </ul>
               </div>
               <figure class="presentation__media zoom-hover">
-                <img src="../assets/images/screenshot-atlas.png" alt="Vue panoramique des montagnes de l'Atlas" loading="lazy">
+                <img src="../assets/captures/14-atlas-a.png" alt="Tiziri dans un paysage montagneux de l'Atlas" loading="lazy">
               </figure>
             </div>
           </div>
@@ -252,16 +228,15 @@
           <div class="tabs__panel" role="tabpanel" id="tab-puzzles" aria-labelledby="btn-puzzles" hidden>
             <div class="presentation__grid">
               <div>
-                <h3>Déchiffrez l'alphabet ancien</h3>
-                <p class="presentation__body">Les stèles sont gravées en <strong>Tifinagh</strong>. Observez les motifs, reproduisez la séquence et les portes de pierre s'ouvriront. Plus les chapitres avancent, plus les énigmes mêlent lumière, ombre et miroirs.</p>
+                <h3>Résoudre des énigmes</h3>
+                <p class="presentation__body">Les énigmes font partie des systèmes du projet. Les captures montrent notamment des motifs en Tifinagh ; les mécaniques et le contenu peuvent évoluer.</p>
                 <ul class="presentation__body" style="color:var(--c-texte-dim)">
-                  <li>▸ 40 puzzles progressifs intégrés à l'exploration</li>
-                  <li>▸ Aide optionnelle pour les joueurs pressés</li>
-                  <li>▸ Codex Tifinagh débloquable en jeu</li>
+                  <li>▸ Énigmes intégrées à l’exploration</li>
+                  <li>▸ Motifs inspirés du Tifinagh</li>
                 </ul>
               </div>
               <figure class="presentation__media zoom-hover">
-                <img src="../assets/images/screenshot-puzzle.png" alt="Puzzle de caractères Tifinagh lumineux" loading="lazy">
+                <img src="../assets/captures/16-sanctuaire-a.png" alt="Tiziri près d'une stèle dans une zone de sanctuaire" loading="lazy">
               </figure>
             </div>
           </div>
@@ -270,17 +245,16 @@
           <div class="tabs__panel" role="tabpanel" id="tab-histoire" aria-labelledby="btn-histoire" hidden>
             <div class="presentation__grid">
               <div>
-                <h3>Une épopée en 5 chapitres</h3>
-                <p class="presentation__body">Tiziri est la dernière gardienne d'un lignage oublié. Entre mythes amazighs, légendes gnawa et récits oraux du Maghreb, son voyage mêle <strong>humour, gravité et réflexion</strong> sur la mémoire et la transmission.</p>
+                <h3>Une aventure narrative</h3>
+                <p class="presentation__body">Le jeu met en scène Tiziri dans un univers inspiré de la culture amazighe et des récits du Maghreb. Dialogues et quêtes font partie des systèmes du projet ; l’histoire est en développement.</p>
                 <ul class="presentation__body" style="color:var(--c-texte-dim)">
-                  <li>▸ 15 heures de jeu principal</li>
-                  <li>▸ Doublage intégral en tamazight (tachelhit)</li>
-                  <li>▸ 40 cinématiques dessinées à la main</li>
-                  <li>▸ Plusieurs issues selon vos choix</li>
+                  <li>▸ Dialogues</li>
+                  <li>▸ Quêtes</li>
+                  <li>▸ Affrontements de boss</li>
                 </ul>
               </div>
               <figure class="presentation__media zoom-hover">
-                <img src="../assets/images/screenshot-cinematique.png" alt="Cinématique : Tiziri face à une stèle lumineuse" loading="lazy">
+                <img src="../assets/captures/02-cinematique-fin.png" alt="Tiziri dans une séquence narrative du jeu" loading="lazy">
               </figure>
             </div>
           </div>
@@ -309,81 +283,19 @@
 
   <!-- ============ FOOTER ============ -->
   <footer class="footer">
-    <div class="container footer__grid">
-      <div class="footer__col">
-        <a href="../index.html" class="footer__logo">TIZIRI</a>
-        <p class="footer__desc">Un jeu d'aventure pixel art HD-2D célébrant la culture amazighe et les mythes du Maghreb ancien.</p>
-      </div>
-      <nav class="footer__col" aria-label="Navigation de pied de page">
-        <h3 class="footer__heading">Navigation</h3>
-        <ul class="footer__links">
-          <li><a href="../index.html">Accueil</a></li>
-          <li><a href="gameplay.html">Gameplay</a></li>
-          <li><a href="telechargement.html">Téléchargement</a></li>
-          <li><a href="about.html">À propos</a></li>
-        </ul>
-      </nav>
-      <div class="footer__col">
-        <h3 class="footer__heading">Communauté</h3>
-        <ul class="footer__social">
-          <li><a href="#" aria-label="Twitter / X"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M18.9 3H22l-7 8 8.2 10h-6.4l-5-6.1L5.9 21H2.7l7.5-8.6L2.4 3h6.6l4.5 5.6L18.9 3z" fill="currentColor"/></svg></a></li>
-          <li><a href="#" aria-label="Discord"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M19.6 5.6A16 16 0 0 0 15.7 4.4l-.2.4a14 14 0 0 1 3.5 1.8c-3.6-1.7-8-1.7-11.9 0A14 14 0 0 1 10.6 4.8l-.2-.4A16 16 0 0 0 6.4 5.6C3.7 9.5 3 13.3 3.3 17a16 16 0 0 0 4.9 2.5l.6-1a10 10 0 0 1-1.7-.8l.4-.3c3.3 1.5 6.9 1.5 10.2 0l.4.3c-.5.3-1.1.6-1.7.8l.6 1A16 16 0 0 0 24 17c.4-4.3-.6-8.1-4.4-11.4zM9.3 14.7c-1 0-1.7-.9-1.7-2s.8-2 1.7-2 1.7.9 1.7 2-.8 2-1.7 2zm5.4 0c-1 0-1.7-.9-1.7-2s.8-2 1.7-2 1.7.9 1.7 2-.8 2-1.7 2z" fill="currentColor"/></svg></a></li>
-          <li><a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M23 12s0-3.6-.5-5.3a2.7 2.7 0 0 0-1.9-1.9C18.9 4.3 12 4.3 12 4.3s-6.9 0-8.6.5a2.7 2.7 0 0 0-1.9 1.9C1 8.4 1 12 1 12s0 3.6.5 5.3c.3 1 1 1.7 1.9 1.9 1.7.5 8.6.5 8.6.5s6.9 0 8.6-.5a2.7 2.7 0 0 0 1.9-1.9c.5-1.7.5-5.3.5-5.3zM9.8 15.3V8.7l5.7 3.3-5.7 3.3z" fill="currentColor"/></svg></a></li>
-          <li><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4a3.9 3.9 0 0 1-1.4-.9 3.9 3.9 0 0 1-.9-1.4c-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4 1.3-.1 1.7-.1 4.8-.1zm0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4z" fill="currentColor"/></svg></a></li>
-        </ul>
-      </div>
-      <div class="footer__col">
-        <h3 class="footer__heading">Newsletter</h3>
-        <p class="footer__desc">Recevez les actualités du développement de Tiziri.</p>
-        <form class="newsletter" id="newsletterForm" novalidate>
-          <label class="sr-only" for="newsletterEmail">Adresse e-mail</label>
-          <input class="newsletter__input" type="email" id="newsletterEmail" placeholder="votre@email.com" required>
-          <label class="newsletter__consent">
-            <input type="checkbox" required>
-            <span>J'accepte de recevoir des nouvelles et j'ai lu la <a href="confidentialite.html">politique de confidentialité</a>.</span>
-          </label>
-          <button class="btn btn--secondary btn--block" type="submit">S'abonner</button>
-          <p class="newsletter__msg" role="status" aria-live="polite"></p>
-        </form>
-      </div>
-    </div>
-    <div class="footer__bottom">
-      <div class="container">
-        <p>© 2024 Tiziri : Échos du Tamazgha. Tous droits réservés.</p>
-        <p class="footer__legal">
-          <a href="mentions-legales.html">Mentions légales</a> |
-          <a href="confidentialite.html">Politique de confidentialité</a> |
-          <a href="rgpd.html">RGPD</a> |
-          <a href="#" id="openCookies">Cookies</a>
-        </p>
-        <p class="footer__credits">Développé avec Unity | Musique par Atelier Imejyan</p>
-      </div>
+    <div class="container footer__bottom" style="padding-top:24px">
+      <p>Tiziri : Échos du Tamazgha</p>
+      <p class="footer__legal">
+        <a href="mentions-legales.html">Mentions légales</a> |
+        <a href="confidentialite.html">Confidentialité</a> |
+        <a href="rgpd.html">Données personnelles</a>
+      </p>
     </div>
   </footer>
 
   <button class="back-to-top" id="backToTop" aria-label="Retour en haut de page" hidden>
     <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 6l-8 8 1.4 1.4L12 8.8l6.6 6.6L20 14z" fill="currentColor"/></svg>
   </button>
-
-  <div class="cookies" id="cookieBanner" role="dialog" aria-labelledby="cookieTitle" hidden>
-    <div class="cookies__inner">
-      <div class="cookies__text">
-        <h2 class="cookies__title" id="cookieTitle">🍪 Cookies &amp; confidentialité</h2>
-        <p>Nous utilisons des cookies pour mesurer l'audience. <a href="confidentialite.html#cookies">En savoir plus</a>.</p>
-      </div>
-      <div class="cookies__actions">
-        <button class="btn btn--primary" data-cookie="all">Tout accepter</button>
-        <button class="btn btn--ghost" data-cookie="none">Tout refuser</button>
-        <button class="btn btn--secondary" data-cookie="custom">Personnaliser</button>
-      </div>
-    </div>
-    <div class="cookies__panel" id="cookiePanel" hidden>
-      <label class="cookies__opt"><input type="checkbox" checked disabled> <span><strong>Essentiels</strong> — requis au fonctionnement du site</span></label>
-      <label class="cookies__opt"><input type="checkbox" id="ckAnalytics"> <span><strong>Mesure d'audience</strong> — statistiques anonymes</span></label>
-      <label class="cookies__opt"><input type="checkbox" id="ckMarketing"> <span><strong>Marketing</strong> — publicité personnalisée</span></label>
-      <button class="btn btn--primary" data-cookie="save">Enregistrer mes choix</button>
-    </div>
-  </div>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>

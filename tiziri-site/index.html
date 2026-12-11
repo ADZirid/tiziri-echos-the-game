@@ -3,33 +3,28 @@
 <head>
   <!-- ============================================================
        TIZIRI : ÉCHOS DU TAMAZGHA — Site vitrine one-page
-       Auteur : Équipe Tiziri
        Personnalisation : voir README.md
        Langue : FR par défaut, traduction EN via js/i18n.js
        ============================================================ -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101216">
 
   <!-- ---------- SEO ---------- -->
-  <title>Tiziri : Échos du Tamazgha — Jeu d'aventure pixel art HD-2D amazigh</title>
-  <meta name="description" content="Tiziri : Échos du Tamazgha est un jeu d'aventure pixel art HD-2D inspiré de la culture amazighe, en développement actif. Découvrez le gameplay, l'univers et l'avancement du projet.">
-  <meta name="keywords" content="jeu vidéo, pixel art, HD-2D, amazigh, berbère, Tamazgha, Maghreb, aventure, Tiziri, indie game">
-  <meta name="author" content="Équipe Tiziri">
+  <title>Tiziri : Échos du Tamazgha — Jeu d'aventure 2D en pixel art</title>
+  <meta name="description" content="Tiziri : Échos du Tamazgha est un jeu d’aventure 2D en vue de dessus et en pixel art, inspiré de la culture amazighe. Le projet est en développement.">
+  <meta name="keywords" content="jeu vidéo, pixel art, amazigh, Tamazgha, Maghreb, aventure, Tiziri">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://tiziri-game.example.com/">
 
   <!-- ---------- Open Graph / Twitter ---------- -->
   <meta property="og:title" content="Tiziri : Échos du Tamazgha">
-  <meta property="og:description" content="Jeu d'aventure pixel art HD-2D inspiré de la culture amazighe. En développement actif.">
+  <meta property="og:description" content="Jeu d’aventure 2D en pixel art inspiré de la culture amazighe. En développement.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://tiziri-game.example.com/">
-  <meta property="og:image" content="assets/images/og-cover.png">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:locale:alternate" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Tiziri : Échos du Tamazgha">
-  <meta name="twitter:description" content="Jeu d'aventure pixel art HD-2D inspiré de la culture amazighe. En développement actif.">
-  <meta name="twitter:image" content="assets/images/og-cover.png">
+  <meta name="twitter:description" content="Jeu d’aventure 2D en pixel art inspiré de la culture amazighe. En développement.">
 
   <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
 
@@ -41,28 +36,9 @@
   <!-- ---------- Feuille de style de la page vitrine ---------- -->
   <link rel="stylesheet" href="css/page.css">
 
-  <!-- ---------- Données structurées (Schema.org) ---------- -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "VideoGame",
-    "name": "Tiziri : Échos du Tamazgha",
-    "alternateName": "Tiziri",
-    "description": "Jeu d'aventure pixel art HD-2D inspiré de la culture amazighe et de la mythologie du Maghreb ancien. En développement actif.",
-    "genre": "Aventure",
-    "gameMode": "Solo",
-    "inLanguage": ["fr", "en"],
-    "author": {
-      "@type": "Organization",
-      "name": "Équipe Tiziri"
-    },
-    "image": "assets/images/og-cover.png",
-    "url": "https://tiziri-game.example.com/"
-  }
-  </script>
 </head>
 
-<body>
+<body data-theme="dark">
   <!-- Lien d'évitement (accessibilité) -->
   <a class="skip-link" href="#contenu" data-i18n="a11y.skip">Aller au contenu principal</a>
 
@@ -118,7 +94,7 @@
         <p class="hero__tifinagh" aria-hidden="true">ⵜⵉⵣⵉⵔⵉ ⵣ ⵜⴰⵎⴰⵣⵖⴰ</p>
         <h1 class="hero__title">TIZIRI</h1>
         <p class="hero__subtitle" data-i18n="hero.subtitle">Échos du Tamazgha</p>
-        <p class="hero__tagline" data-i18n="hero.tagline">Un jeu d'aventure pixel art HD-2D inspiré de la culture amazighe</p>
+        <p class="hero__tagline" data-i18n="hero.tagline">Jeu d’aventure 2D en vue de dessus et en pixel art, inspiré de la culture amazighe</p>
 
         <!-- Bandeau de statut honnête -->
         <p class="hero__badge">
@@ -127,9 +103,10 @@
         </p>
 
         <div class="hero__cta">
-          <a href="#gameplay" class="btn btn--primary" data-i18n="hero.ctaVideo">Regarder le Gameplay</a>
-          <a href="#univers" class="btn btn--ghost" data-i18n="hero.ctaMore">En savoir plus</a>
+          <a href="assets/downloads/Tiziri-Windows-20261211.zip" class="btn btn--primary" download data-i18n="hero.ctaDownload">Télécharger la préversion Windows</a>
+          <a href="#gameplay" class="btn btn--ghost" data-i18n="hero.ctaVideo">Voir le gameplay</a>
         </div>
+        <p class="hero__download-note" data-i18n="hero.downloadNote">Windows 64 bits · Préversion de test · ZIP, 44,2 Mio</p>
       </div>
 
       <a href="#gameplay" class="hero__scroll" data-i18n-aria="a11y.scroll" aria-label="Défiler vers le bas">
@@ -145,17 +122,17 @@
         <header class="section__head reveal">
           <p class="eyebrow" data-i18n="gp.eyebrow">Gameplay</p>
           <h2 class="section__title" data-i18n="gp.title">Le jeu en mouvement</h2>
-          <p class="section__lead" data-i18n="gp.desc">Explorez le Tamazgha ancien en temps réel : exploration libre de région en région, combat au corps à corps et sortilèges, énigmes gravées en Tifinagh et combats de boss spectaculaires. Chaque salle cache des objets, des dialogues et des secrets à déchiffrer. Voici le jeu tel qu'il est aujourd'hui, captures réelles à l'appui.</p>
+          <p class="section__lead" data-i18n="gp.desc">Le projet mêle exploration, combats, dialogues, quêtes, énigmes et affrontements de boss dans un univers inspiré de la culture amazighe. Les systèmes évoluent pendant le développement ; les images ci-dessous sont des captures du jeu.</p>
         </header>
 
-        <!-- Vidéo : slideshow honnête à partir de captures réelles -->
+        <!-- Enregistrement continu de la build Windows -->
         <figure class="video-frame reveal">
           <video class="video-frame__player" controls preload="metadata"
-                 poster="assets/screenshots/titre.webp">
-            <source src="assets/videos/gameplay-slideshow.mp4" type="video/mp4">
+                 poster="assets/images/gameplay-poster.webp">
+            <source src="assets/videos/gameplay-recording.mp4" type="video/mp4">
             <span data-i18n="gp.videoFallback">Votre navigateur ne prend pas en charge la vidéo HTML5.</span>
           </video>
-          <figcaption class="video-frame__caption" data-i18n="gp.videoCaption">Slideshow de 6 captures réelles du jeu (36 s). La bande-annonce complète est en préparation.</figcaption>
+          <figcaption class="video-frame__caption" data-i18n="gp.videoCaption">Enregistrement continu de la build Windows : Tiziri en déplacement et en combat (18 s, sans son).</figcaption>
         </figure>
 
         <!-- Galerie de captures (800×450 WebP, lazy loading, lightbox) -->
@@ -232,41 +209,38 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>
             </span>
             <h3 class="card__title" data-i18n="un.card2Title">Personnages</h3>
-            <p class="card__text" data-i18n="un.card2Text">Tiziri, gardienne du village, et les 25 PNJ du jeu : marchands, anciens et gardiens de stèles, tous écrits en tamazight avec leurs proverbes et leurs légendes.</p>
+            <p class="card__text" data-i18n="un.card2Text">Tiziri et les personnages rencontrés dans l’univers du jeu, entre habitants du village et figures mythologiques.</p>
           </article>
           <article class="card reveal">
             <span class="card__icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
             </span>
             <h3 class="card__title" data-i18n="un.card3Title">Mythologie</h3>
-            <p class="card__text" data-i18n="un.card3Text">Anzar, Gurzil, Tanit, Ifri et les Jnoun, jusqu'aux huit boss du jeu — dont Aïcha Kandicha et Ahilal, seigneur de la lune noire — puisent dans les mythes du Maghreb ancien.</p>
+            <p class="card__text" data-i18n="un.card3Text">Le récit s’inspire des mythes du Maghreb ancien et met en scène des figures comme Anzar, Gurzil, Tanit et Ifri.</p>
           </article>
         </div>
 
         <!-- Galerie « concept art » : illustrations d'ambiance, signalées comme telles -->
         <h3 class="subsection__title reveal" data-i18n="un.artTitle">Illustrations d'ambiance</h3>
-        <p class="subsection__note reveal" data-i18n="un.artNote">Ces images sont des illustrations d'ambiance créées pour le site, pas des captures du jeu.</p>
+        <p class="subsection__note reveal" data-i18n="un.artNote">Ces visuels recadrés proviennent de captures de la préversion Windows et montrent Tiziri, la protagoniste jouable.</p>
         <div class="gallery gallery--art">
           <figure class="gallery__item reveal">
-            <img src="assets/images/screenshot-ksar.png" alt="Illustration : un Ksar de terre au coucher du soleil" data-i18n-alt="un.art1Alt" width="800" height="500" loading="lazy">
-            <figcaption data-i18n="un.art1Cap">Le Ksar au coucher du soleil</figcaption>
+            <img src="assets/images/mood-caves.webp" alt="Tiziri dans une grotte, capture recadrée du jeu" data-i18n-alt="un.art1Alt" width="1280" height="720" loading="lazy">
+            <figcaption data-i18n="un.art1Cap">Tiziri dans les grottes</figcaption>
           </figure>
           <figure class="gallery__item reveal">
-            <img src="assets/images/screenshot-oasis.png" alt="Illustration : une oasis oubliée entre les palmiers" data-i18n-alt="un.art2Alt" width="800" height="500" loading="lazy">
-            <figcaption data-i18n="un.art2Cap">L'oasis oubliée</figcaption>
+            <img src="assets/images/mood-desert.webp" alt="Tiziri dans le désert de Tiniri, capture recadrée du jeu" data-i18n-alt="un.art2Alt" width="1280" height="720" loading="lazy">
+            <figcaption data-i18n="un.art2Cap">Tiziri dans le désert de Tiniri</figcaption>
           </figure>
           <figure class="gallery__item reveal">
-            <img src="assets/images/screenshot-boss.png" alt="Illustration : un boss mythologique dans la pénombre" data-i18n-alt="un.art3Alt" width="800" height="500" loading="lazy">
-            <figcaption data-i18n="un.art3Cap">Un gardien corrompu</figcaption>
+            <img src="assets/images/mood-oasis.webp" alt="Tiziri près d'une stèle à Targa n'Tziri, capture recadrée du jeu" data-i18n-alt="un.art3Alt" width="1280" height="720" loading="lazy">
+            <figcaption data-i18n="un.art3Cap">Tiziri à Targa n'Tziri</figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-    <!-- ============================================================
-         SECTION DÉVELOPPEMENT — statut, technologies, feuille de route
-         (sans plateformes, sans téléchargement — conforme au brief)
-         ============================================================ -->
+    <!-- SECTION DÉVELOPPEMENT — statut, technologies et feuille de route -->
     <section class="section" id="developpement">
       <div class="container">
         <header class="section__head reveal">
@@ -279,7 +253,7 @@
           <span class="status-box__dot" aria-hidden="true"></span>
           <div>
             <p class="status-box__label" data-i18n="dev.statusLabel">Statut du projet</p>
-            <p class="status-box__text" data-i18n="dev.statusText">Tiziri est en développement actif. Aucune date de sortie et aucune plateforme ne sont annoncées pour l'instant : le jeu n'est pas encore téléchargeable.</p>
+            <p class="status-box__text" data-i18n="dev.statusText">Tiziri est en développement actif. Une préversion Windows 64 bits est disponible pour test ; ce n’est pas la version finale et la compatibilité n’est pas validée.</p>
           </div>
         </div>
 
@@ -289,57 +263,21 @@
             <h3 class="dev-block__title" data-i18n="dev.techTitle">Technologies</h3>
             <ul class="dev-list">
               <li data-i18n="dev.tech1">Moteur : Unity 6 (édition 6000.6.4f1)</li>
-              <li data-i18n="dev.tech2">Rendu : Universal Render Pipeline (URP) + Renderer 2D</li>
-              <li data-i18n="dev.tech3">Langage : C#</li>
-              <li data-i18n="dev.tech4">Rendu interne 320 × 180 pixels agrandi en plein écran</li>
-              <li data-i18n="dev.tech5">Animation d'os 2D à partir de fichiers .psb</li>
-              <li data-i18n="dev.tech6">VFX Graph réservé aux combats de boss (prévu)</li>
-              <li data-i18n="dev.tech7">Contenu actuel : 72 salles, 71 dialogues, 25 PNJ, 54 objets, 22 ennemis, 16 cinématiques</li>
+              <li data-i18n="dev.tech2">Genre : jeu d’aventure 2D en vue de dessus et en pixel art</li>
+              <li data-i18n="dev.tech3">Systèmes du projet : exploration, combats, dialogues, quêtes et énigmes</li>
             </ul>
           </div>
 
           <!-- Style + inspiration -->
           <div class="dev-block reveal">
             <h3 class="dev-block__title" data-i18n="dev.styleTitle">Direction artistique</h3>
-            <p class="dev-block__text" data-i18n-html="dev.styleText"><strong>Style :</strong> HD-2D pixel art — un monde 3D profond, des sprites dessinés à la main, inspiré de Sea of Stars.</p>
+            <p class="dev-block__text" data-i18n-html="dev.styleText"><strong>Style :</strong> jeu d’aventure en 2D, en vue de dessus et en pixel art.</p>
             <p class="dev-block__text" data-i18n-html="dev.inspiText"><strong>Inspiration :</strong> la culture amazighe — mythologie du Maghreb ancien, écriture Tifinagh, architecture des ksars, musique gnawa et paroles en tamazight.</p>
-            <p class="dev-block__text" data-i18n-html="dev.musicText"><strong>Musique :</strong> bande originale composée par Atelier Imejyan.</p>
           </div>
         </div>
 
-        <!-- Feuille de route indicative (timeline optionnelle) -->
-        <h3 class="subsection__title reveal" data-i18n="dev.roadTitle">Feuille de route indicative</h3>
-        <ol class="roadmap reveal">
-          <li class="roadmap__item">
-            <span class="roadmap__status roadmap__status--done" data-i18n="dev.stDone">Réalisé</span>
-            <span class="roadmap__label" data-i18n="dev.ph1">Prototype technique et menu de base</span>
-          </li>
-          <li class="roadmap__item">
-            <span class="roadmap__status roadmap__status--done" data-i18n="dev.stDone">Réalisé</span>
-            <span class="roadmap__label" data-i18n="dev.ph2">Interface : HUD, mini-carte, paramètres, pause</span>
-          </li>
-          <li class="roadmap__item">
-            <span class="roadmap__status roadmap__status--wip" data-i18n="dev.stWip">En cours</span>
-            <span class="roadmap__label" data-i18n="dev.ph3">Biome A : le Ksar et ses environs</span>
-          </li>
-          <li class="roadmap__item">
-            <span class="roadmap__status roadmap__status--wip" data-i18n="dev.stWip">En cours</span>
-            <span class="roadmap__label" data-i18n="dev.ph4">Cinématiques et boss Tanit (tentacules jouables)</span>
-          </li>
-          <li class="roadmap__item">
-            <span class="roadmap__status roadmap__status--wip" data-i18n="dev.stWip">En cours</span>
-            <span class="roadmap__label" data-i18n="dev.ph5">Cycle jour/nuit et réglages d'affichage</span>
-          </li>
-          <li class="roadmap__item">
-            <span class="roadmap__status roadmap__status--todo" data-i18n="dev.stTodo">À venir</span>
-            <span class="roadmap__label" data-i18n="dev.ph6">Biome B et boss lunaire Ahilal</span>
-          </li>
-          <li class="roadmap__item">
-            <span class="roadmap__status roadmap__status--todo" data-i18n="dev.stTodo">À venir</span>
-            <span class="roadmap__label" data-i18n="dev.ph7">Relecture culturelle et polish final</span>
-          </li>
-        </ol>
-        <p class="subsection__note reveal" data-i18n="dev.roadNote">Feuille de route indicative, susceptible d'évoluer.</p>
+        <h3 class="subsection__title reveal" data-i18n="dev.roadTitle">Avancement public</h3>
+        <p class="subsection__note reveal" data-i18n="dev.roadNote">Aucune feuille de route datée n’est publiée. La préversion Windows est la seule build proposée ici ; son contenu et sa compatibilité restent à valider.</p>
       </div>
     </section>
 
@@ -362,52 +300,28 @@
     </section>
 
     <!-- ============================================================
-         SECTION CONTACT — formulaire + email + réseaux
+         SECTION CONTACT — coordonnées à fournir
          ============================================================ -->
     <section class="section" id="contact">
       <div class="container">
         <header class="section__head reveal">
           <p class="eyebrow" data-i18n="ct.eyebrow">Contact</p>
-          <h2 class="section__title" data-i18n="ct.title">Écrivez-nous</h2>
-          <p class="section__lead" data-i18n="ct.lead">Une question, une idée, une envie de tester le jeu ? Le formulaire ouvre votre logiciel de messagerie avec le message déjà préparé.</p>
+          <h2 class="section__title" data-i18n="ct.title">Contact</h2>
+          <p class="section__lead" data-i18n="ct.lead">Aucune adresse de contact n’est disponible pour le moment. Aucun message n’est envoyé ou conservé par ce site.</p>
         </header>
 
         <div class="contact-grid">
-          <!-- Formulaire (ouvre un mailto : pas de serveur, donc honnête et fonctionnel) -->
-          <form class="contact-form reveal" id="contactForm" novalidate>
-            <div class="field">
-              <label for="ctName" data-i18n="ct.nameLabel">Nom</label>
-              <input type="text" id="ctName" name="name" required autocomplete="name"
-                     data-i18n-ph="ct.namePh" placeholder="Votre nom">
-            </div>
-            <div class="field">
-              <label for="ctEmail" data-i18n="ct.emailLabel">Adresse e-mail</label>
-              <input type="email" id="ctEmail" name="email" required autocomplete="email"
-                     data-i18n-ph="ct.emailPh" placeholder="votre@email.com">
-            </div>
-            <div class="field">
-              <label for="ctMsg" data-i18n="ct.msgLabel">Message</label>
-              <textarea id="ctMsg" name="message" rows="5" required
-                        data-i18n-ph="ct.msgPh" placeholder="Votre message…"></textarea>
-            </div>
-            <button class="btn btn--primary" type="submit" data-i18n="ct.submit">Envoyer le message</button>
-            <p class="contact-form__msg" id="contactMsg" role="status" aria-live="polite"></p>
-          </form>
+          <div class="contact-form reveal" role="note">
+            <h3 class="contact-aside__title" data-i18n="ct.unavailableTitle">Contact indisponible</h3>
+            <p data-i18n="ct.unavailableText">Les coordonnées de contact restent à fournir avant toute mise en ligne.</p>
+          </div>
 
-          <!-- Email + réseaux -->
           <aside class="contact-aside reveal">
-            <h3 class="contact-aside__title" data-i18n="ct.directTitle">Contact direct</h3>
-            <p class="contact-aside__text">
-              <a href="mailto:contact@tiziri-game.example.com">contact@tiziri-game.example.com</a>
-            </p>
+            <h3 class="contact-aside__title" data-i18n="ct.directTitle">Coordonnées</h3>
+            <p class="contact-aside__text" data-i18n="ct.directText">Aucune adresse de contact n’est configurée.</p>
 
             <h3 class="contact-aside__title" data-i18n="ct.socialTitle">Réseaux sociaux</h3>
-            <p class="contact-aside__text" data-i18n="ct.socialText">Nos chaînes officielles sont en cours de création : les liens seront ajoutés ici dès leur ouverture.</p>
-            <ul class="social-placeholder" aria-hidden="true">
-              <li>X / Twitter</li>
-              <li>Discord</li>
-              <li>YouTube</li>
-            </ul>
+            <p class="contact-aside__text" data-i18n="ct.socialText">Aucun lien officiel vers les réseaux sociaux n’est configuré pour le moment.</p>
           </aside>
         </div>
       </div>
@@ -415,13 +329,13 @@
   </main>
 
   <!-- ============================================================
-       FOOTER — © 2026, mentions légales, Unity, FR|EN
+       FOOTER — mentions légales, moteur, sélection de langue
        ============================================================ -->
   <footer class="footer">
     <div class="container footer__inner">
       <div class="footer__brand">
         <span class="footer__logo">TIZIRI <span class="footer__tifinagh">ⵜⵉⵣⵉⵔⵉ</span></span>
-        <p class="footer__desc" data-i18n="ft.desc">Jeu d'aventure pixel art HD-2D inspiré de la culture amazighe. En développement actif.</p>
+        <p class="footer__desc" data-i18n="ft.desc">Jeu d’aventure 2D en pixel art, inspiré de la culture amazighe. En développement.</p>
       </div>
 
       <nav class="footer__nav" aria-label="Liens légaux">
@@ -430,8 +344,8 @@
       </nav>
 
       <div class="footer__meta">
-        <p data-i18n="ft.rights">© 2026 Tiziri : Échos du Tamazgha. Tous droits réservés.</p>
-        <p data-i18n="ft.engine">Développé avec Unity · Musique par Atelier Imejyan</p>
+        <p data-i18n="ft.rights">Tiziri : Échos du Tamazgha</p>
+        <p data-i18n="ft.engine">Développé avec Unity.</p>
         <!-- Sélecteur de langue du pied de page -->
         <div class="lang-switch lang-switch--footer" role="group" data-i18n-aria="a11y.lang" aria-label="Choix de la langue">
           <button class="lang-switch__btn is-active" data-lang="fr" aria-pressed="true">FR</button>

@@ -6,7 +6,7 @@
    - Parallax du screenshot du hero
    - Apparition des sections au défilement (reveal)
    - Lightbox de la galerie (clavier + boutons)
-   - Formulaires : newsletter (honnête) et contact (mailto)
+   - Aucun formulaire de collecte n'est activé tant que ses services ne sont pas configurés
    ============================================================ */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -141,61 +141,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  /* ---------- 5. Newsletter (honnête : pas de serveur) ---------- */
-  const newsletterForm = document.getElementById('newsletterForm');
-  if (newsletterForm) {
-    newsletterForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const input = document.getElementById('newsletterEmail');
-      const msg = document.getElementById('newsletterMsg');
-      const lang = document.documentElement.lang || 'fr';
-      const t = (typeof translations !== 'undefined') ? translations[lang] : null;
-
-      if (!input.value.trim()) {
-        msg.textContent = t ? t['msg.newsletterEmpty'] : 'Veuillez saisir une adresse e-mail.';
-        input.focus();
-        return;
-      }
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value.trim())) {
-        msg.textContent = t ? t['msg.newsletterInvalid'] : 'Adresse invalide.';
-        input.focus();
-        return;
-      }
-      // Aucun serveur branché : on le dit explicitement au visiteur.
-      msg.textContent = t ? t['msg.newsletterHonest'] : 'Newsletter non connectée.';
-    });
-  }
-
-  /* ---------- 6. Contact : ouverture du logiciel de messagerie ---------- */
-  const contactForm = document.getElementById('contactForm');
-  if (contactForm) {
-    contactForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const name = document.getElementById('ctName');
-      const email = document.getElementById('ctEmail');
-      const body = document.getElementById('ctMsg');
-      const msg = document.getElementById('contactMsg');
-      const lang = document.documentElement.lang || 'fr';
-      const t = (typeof translations !== 'undefined') ? translations[lang] : null;
-
-      if (!name.value.trim() || !email.value.trim() || !body.value.trim()) {
-        msg.textContent = t ? t['msg.contactEmpty'] : 'Veuillez remplir tous les champs.';
-        return;
-      }
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) {
-        msg.textContent = t ? t['msg.contactInvalid'] : 'Adresse e-mail invalide.';
-        email.focus();
-        return;
-      }
-
-      const subject = encodeURIComponent(`[Site Tiziri] Message de ${name.value.trim()}`);
-      const content = encodeURIComponent(`${body.value.trim()}\n\n— ${name.value.trim()} (${email.value.trim()})`);
-      msg.textContent = t ? t['msg.contactOk'] : 'Ouverture de votre messagerie…';
-      window.location.href = `mailto:contact@tiziri-game.example.com?subject=${subject}&body=${content}`;
-    });
-  }
-
-  /* ---------- 7. Lien actif dans la navigation au défilement ---------- */
+  /* ---------- 5. Lien actif dans la navigation au défilement ---------- */
   const sections = ['accueil', 'gameplay', 'univers', 'developpement', 'contact']
     .map((id) => document.getElementById(id))
     .filter(Boolean);

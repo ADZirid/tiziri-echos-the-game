@@ -1,234 +1,186 @@
-# Tiziri : Échos du Tamazgha — Site vitrine
+# Tiziri : Échos du Tamazgha — site vitrine
 
-Site vitrine **one-page**, bilingue **FR / EN**, pour le jeu vidéo
-*Tiziri : Échos du Tamazgha* (jeu d'aventure pixel art HD-2D, culture amazighe).
+Site statique du jeu **Tiziri : Échos du Tamazgha**, une aventure 2D en vue de
+dessus et en pixel art inspirée de la culture amazighe. La page d’accueil
+présente le gameplay, l’univers, l’avancement du jeu et une préversion Windows,
+téléchargeable directement depuis le bouton principal. La page de téléchargement
+explique aussi comment lancer la build après extraction. Les formulaires de
+contact, de newsletter et de demande de données n’envoient aucun message. Le contenu
+principal de l’accueil est proposé en français et en anglais ; les pages
+internes sont en français.
 
-> Stack : **HTML5 sémantique + CSS3 + JavaScript vanilla**, sans dépendance
-> externe (hors Google Fonts). Statique : aucun outil de build.
+La page d’accueil est réalisée en HTML, CSS et JavaScript sans étape de build.
+Elle utilise du JavaScript natif ; Google Fonts fournit les polices. Les pages
+internes sont des HTML distincts et conservent une ancienne feuille de style ;
+certaines chargent aussi GSAP et Three.js depuis des CDN.
 
-**Principe du site : honnêteté totale.** Le jeu est en développement actif.
-Une build de test Windows 64 bits est proposée dans `assets/downloads/` ; elle
-n'est pas la version finale et le parcours complet n'est pas encore validé.
-Les images de la galerie sont de **vraies captures du jeu** ; les seules
-illustrations sont signalées comme telles.
+Les images de la galerie sont des captures du jeu (`assets/screenshots/`). Les
+visuels `assets/images/mood-*.webp` sont des recadrages de captures de la
+préversion Windows et montrent Tiziri, la protagoniste jouable. La vidéo
+`assets/videos/gameplay-recording.mp4` est une captation continue de la build
+Windows (18 s, 1280×720, 30 fps, sans son), pas un diaporama.
 
----
+## Structure
 
-## 1. Lancer en local
+```text
+tiziri-site/
+├── index.html              # Page d’accueil et sections de présentation
+├── pages/                  # Gameplay, téléchargement, à-propos et pages légales
+├── css/                    # Styles de la page et des pages internes
+├── js/                     # Traductions, navigation, galerie et interactions
+├── assets/
+│   ├── downloads/          # Archive de la préversion Windows
+│   ├── screenshots/        # Captures optimisées pour le site
+│   ├── captures/           # Captures source
+│   ├── images/             # Illustrations et éléments graphiques du site
+│   └── videos/             # Captation de gameplay et anciens clips illustratifs
+├── robots.txt / sitemap.xml
+└── check-links.js          # Vérification des liens locaux des pages HTML
+```
+
+Les pages internes utilisent encore l’ancienne charte (`css/main.css`,
+`css/animations.css`, `css/responsive.css`) et, pour la plupart, les scripts
+`js/main.js`, `js/animations.js` et `js/background-3d.js`. Le fichier
+`js/video-player.js` est présent, mais n’est référencé par aucune page HTML.
+Les scripts `gen-*.js` et `gen-*.py` servent au traitement ou à la génération
+de médias ; ils ne sont pas requis pour servir le site.
+
+## Lancer et vérifier en local
+
+Depuis la racine du dépôt :
 
 ```bash
-# Depuis ce dossier (tiziri-site/)
-npx serve .          # puis http://localhost:3000
-# ou
+cd tiziri-site
 python -m http.server 8000
 ```
 
-Aucune build : `index.html` fonctionne aussi en double-clic (la vidéo et le
-lazy loading sont meilleurs via un serveur).
+Ouvrir ensuite <http://localhost:8000>. Aucune installation de dépendances ni
+commande de build n’est nécessaire. `index.html` peut aussi être ouvert
+directement, mais un serveur local est préférable pour tester les médias.
 
----
-
-## 2. Structure du projet
-
-```
-tiziri-site/
-├── index.html               # ONE-PAGE : header, hero, gameplay, univers,
-│                            #   développement, téléchargement, contact, footer
-├── robots.txt / sitemap.xml # SEO
-├── check-links.js           # Vérificateur de liens locaux (node check-links.js)
-├── css/
-│   └── page.css             # Design system de la one-page (palette du brief,
-│                            #   breakpoints 320/768/1024/1440, lightbox…)
-├── js/
-│   ├── i18n.js              # Traductions FR/EN (objet `translations`) + switch
-│   └── page.js              # Menu, parallax, reveal, lightbox, formulaires
-├── pages/                   # Pages internes (légales + à-propos + gameplay)
-│   ├── mentions-legales.html
-│   ├── confidentialite.html
-│   ├── rgpd.html
-│   ├── about.html
-│   ├── gameplay.html
-│   └── telechargement.html  # Build Windows de test + empreinte SHA-256
-├── assets/
-│   ├── downloads/
-│   │   └── Tiziri-Windows-20261211.zip  # Build de test (Windows 64 bits)
-│   ├── screenshots/         # ★ VRAIES captures du jeu, WebP 800×450 (galerie)
-│   │   ├── titre.webp  village.webp  oasis.webp
-│   │   ├── desert.webp  estran.webp  cratere.webp
-│   ├── captures/            # Captures brutes PNG 1600×900 (source des WebP)
-│   ├── images/              # Favicon, og-cover, illustrations d'ambiance
-│   └── videos/
-│       └── gameplay-slideshow.mp4   # Slideshow 36 s à partir des captures
-└── README.md                # Ce fichier
-```
-
-Les fichiers `css/main.css`, `css/animations.css`, `css/responsive.css`,
-`js/main.js`, `js/animations.js`, `js/video-player.js`, `js/background-3d.js`
-et les scripts `gen-*.py/js` sont conservés pour les **pages internes** et la
-régénération des anciens placeholders. La one-page n'utilise que
-`css/page.css` + `js/i18n.js` + `js/page.js`.
-
----
-
-## 3. Personnalisation
-
-### Couleurs et typographie — `css/page.css` (variables `:root`)
-
-```css
---c-ocre:    #D4A574;   /* Ocre     */
---c-indigo:  #2E4A7B;   /* Indigo   */
---c-garance: #C8464C;   /* Garance  */
---c-or:      #D4AF37;   /* Or       */
---c-fond:    #F5F5DC;   /* Fond     */
---c-texte:   #1A1A1A;   /* Texte    */
---f-titre:   "Playfair Display";   /* titres  */
---f-corps:   "Inter";              /* corps   */
-```
-
-### Textes
-
-- **FR** : directement dans `index.html` (attributs `data-i18n` = clé).
-- **EN** : uniquement dans `js/i18n.js`, section `en`.
-- Ne jamais éditer un texte côté HTML sans vérifier la clé correspondante
-  dans les deux langues (voir `## 5. Traductions`).
-
-### Statut / honnêteté
-
-- Statut du projet : `data-i18n="status.badge"` (hero) et
-  `data-i18n="dev.statusText"` (section Développement).
-- Le lien de téléchargement pointe vers
-  `assets/downloads/Tiziri-Windows-20261211.zip`, inclus dans ce dossier statique.
-- Cette archive est une préversion, pas une version finale. Vérifier son SHA-256
-  (`7EA51429A136703BEF32CBFAF9613010D937921785C4B3CD973AF75FCC6C9585`)
-  après toute copie ou régénération.
-- Une présence dans les fichiers du dépôt ne signifie pas que le site est en
-  ligne : la publication et la destination d'hébergement restent à configurer.
-
----
-
-## 4. Guide d'intégration des captures et de la vidéo
-
-### Nouvelles captures d'écran
-
-1. Capturer le jeu en **1600×900** (zone client, DPI awareness).
-2. Placer le PNG dans `assets/captures/`.
-3. Convertir en **WebP 800×450 ≤ 500 Ko** (Pillow) :
-
-```python
-from PIL import Image
-im = Image.open("assets/captures/ma-capture.png").convert("RGB")
-im = im.resize((800, 450), Image.LANCZOS)
-im.save("assets/screenshots/mon-nom.webp", "WEBP", quality=80, method=6)
-```
-
-4. Ajouter une `<figure class="gallery__item">` dans `index.html`
-   (section Gameplay) avec :
-   - `src` + `data-full` = chemin du WebP,
-   - `alt` **et** `data-i18n-alt` (FR dans le HTML, EN dans i18n.js),
-   - `<figcaption data-i18n="cap.xxx">` + clé FR **et** EN.
-5. Vérifier : `node check-links.js` et la cohérence des clés (voir §5).
-
-### Vidéo
-
-- La one-page affiche `assets/videos/gameplay-slideshow.mp4`
-  (slideshow **honhête** : 6 captures réelles, 36 s, 1280×720, ~2,8 Mo).
-- **Remplacer par une vraie vidéo** (bande-annonce 1-2 min) :
-  déposer le fichier dans `assets/videos/` puis changer le `<source>` et la
-  légende `data-i18n="gp.videoCaption"` (FR + EN).
-- Tant que la vidéo n'est pas prête, ne rien promettre de plus que le
-  slideshow : pas de faux « trailer ».
-
----
-
-## 5. Traductions (FR / EN)
-
-Tout est dans **`js/i18n.js`** :
-
-- `translations.fr` et `translations.en` : 113 clés chacun, en miroir.
-- Sélecteur **FR | EN** dans le header **et** le pied de page.
-- Langue détectée via `navigator.language`, mémorisée dans
-  `localStorage["tiziri-lang"]`.
-- Les noms propres amazighs (Tiziri, Targa n'Tziri, Ahaggar, Tifinagh,
-  Tamazgha…) **restent identiques** en anglais.
-- Balisage : `data-i18n` (texte), `data-i18n-html` (avec `<strong>`),
-  `data-i18n-alt`, `data-i18n-ph` (placeholder), `data-i18n-aria`.
-
-**Contrôle rapide** (cohérence HTML ↔ FR ↔ EN) : le script de contrôle
-utilise régulièrement `data-i18n*` de `index.html` et compare aux deux
-dictionnaires ; toute clé manquante ou orpheline doit être corrigée avant
-mise en ligne.
-
----
-
-## 6. Accessibilité & performance (conformes au brief)
-
-- Lien d'évitement, `:focus-visible`, ARIA (`aria-expanded`, `aria-pressed`,
-  `aria-live`, `role="dialog"`), lightbox clavier (Échap / ← / →).
-- Contraste AA : texte `#1A1A1A` sur `#F5F5DC`, blanc sur indigo/garance.
-- `prefers-reduced-motion` : parallax, reveal et pulsations désactivés.
-- Perf : 0 librairie JS externe (ancien GSAP/Three retiré), scripts `defer`,
-  images `loading="lazy"` + WebP, polices via `preconnect`.
-- Cible Lighthouse : > 90 (audit à refaire après déploiement réel).
-
----
-
-## 7. Checklist avant mise en ligne
-
-- [ ] Remplacer `tiziri-game.example.com` par le domaine réel
-      (`index.html` : canonical, og:url, Schema.org ; `robots.txt`,
-      `sitemap.xml`).
-- [ ] Remplacer `contact@tiziri-game.example.com` par l'adresse réelle
-      (`index.html` section Contact + `js/page.js` (mailto) + `js/i18n.js`
-      (messages)).
-- [ ] Connecter la newsletter à un backend réel (aujourd'hui le formulaire
-      **dit honnêtement** qu'il n'est pas branché).
-- [ ] Brancher le formulaire de contact sur un service d'envoi réel
-      (aujourd'hui : ouverture du logiciel de messagerie via `mailto:`).
-- [ ] Compléter les pages légales (SIRET/éditeur, hébergeur, DPO réels).
-- [ ] Ajouter les vrais liens réseaux sociaux (section Contact, aujourd'hui
-      annoncés « en cours de création »).
-- [ ] Harmoniser les pages internes avec la nouvelle charte
-      (`css/page.css`) — elles utilisent encore l'ancien `main.css`.
-- [ ] Mettre à jour les pages `about.html` / `gameplay.html` (contenus
-      d'exemple : équipe, timeline) pour refléter la réalité du projet.
-- [ ] Remplacer le slideshow par la bande-annonce quand elle existe.
-- [ ] Minifier `css/page.css`, `js/i18n.js`, `js/page.js` pour la production
-      (`npx csso-cli css/page.css -o css/page.min.css`, `npx terser js/*.js -c -m`).
-- [ ] Tests : 320 / 768 / 1024 / 1440 px, clavier seul, NVDA/VoiceOver,
-      Lighthouse > 90, `node check-links.js` = 0 lien cassé.
-- [ ] Vérifier `sitemap.xml` (lastmod) avant chaque déploiement.
-
----
-
-## 8. Mise à jour du contenu (tâches courantes)
-
-| Quoi | Où |
-|---|---|
-| Texte FR d'une section | `index.html` (attribut `data-i18n`) |
-| Texte EN correspondant | `js/i18n.js` → `en` |
-| Ajouter une capture | §4 de ce fichier |
-| Changer la vidéo | `<source>` de la figure `.video-frame` + légende FR/EN |
-| Statut du projet / roadmap | `index.html` section Développement (`dev.ph*`, `dev.st*`) |
-| Couleurs / typo | `css/page.css` → `:root` |
-| Pages légales | `pages/mentions-legales.html`, `confidentialite.html`, `rgpd.html` |
-| Liens du site (SEO) | `sitemap.xml`, `robots.txt`, canonical/og:url |
-
-Après chaque modification : `node check-links.js` + contrôle des clés
-d' traduction + test visuel en local.
-
----
-
-## 9. Déploiement
-
-Statique pur — compatible **GitHub Pages / Netlify / Vercel** :
+Pour vérifier les liens locaux des pages HTML :
 
 ```bash
-# Netlify (glisser-déposer le dossier sur app.netlify.com/drop, ou) :
-netlify deploy --prod --dir .
-
-# GitHub Pages : pousser le dossier puis activer Pages (branche main)
+node check-links.js
 ```
 
----
+## Déploiement sur Vercel
 
-© 2026 Tiziri : Échos du Tamazgha. Tous droits réservés.
+Le site est statique et ne nécessite pas de compilation. Configurer le projet
+Vercel avec :
+
+- **Root Directory** : `tiziri-site`
+- **Framework Preset** : `Other`
+- **Build Command** : aucune
+- **Output Directory** : `.`
+
+Il n’y a pas de `vercel.json` ni de configuration de déploiement versionnée
+dans ce dossier. Ces réglages décrivent la configuration à choisir dans
+Vercel ; ils ne prouvent pas qu’un déploiement ou un domaine est déjà actif.
+
+## Langues, thème et accessibilité
+
+La page d’accueil contient les textes français dans `index.html` et les
+traductions dans `js/i18n.js`. Son sélecteur propose FR et EN ; la langue est
+d’abord lue dans `localStorage["tiziri-lang"]`, puis détectée avec
+`navigator.language` (français par défaut). Les clés référencées par le HTML
+doivent exister dans les dictionnaires concernés ; ne pas supposer qu’un
+contrôle automatique des traductions est fourni. Les pages internes n’affichent
+pas de sélecteur de langue.
+
+Attributs de traduction employés : `data-i18n`, `data-i18n-html`,
+`data-i18n-alt`, `data-i18n-ph` et `data-i18n-aria`. Les noms propres amazighs
+restent inchangés entre les langues.
+
+La palette de base dans `css/page.css` utilise l’ocre `#D4A574`, l’indigo
+`#2E4A7B`, la garance `#C8464C` et l’or `#D4AF37`. La page d’accueil active le
+thème sombre (`data-theme="dark"`), qui remplace notamment le fond par
+`#101216`, le texte par `#F5F2E8`, l’indigo par `#8EABD6` et la garance par
+`#E8797E`. Les titres utilisent Playfair Display et le corps du texte Inter.
+
+La page d’accueil inclut un lien d’évitement, des états de focus visibles, des
+attributs ARIA et une lightbox navigable au clavier (Échap, flèches gauche et
+droite). Le parallax et les animations d’apparition tiennent compte de
+`prefers-reduced-motion`. Les captures de la galerie sont chargées à la demande
+et utilisent le format WebP. Ces fonctionnalités ne remplacent pas un audit
+d’accessibilité ou de performance.
+
+## Modifier le contenu
+
+| Modification | Fichiers concernés |
+|---|---|
+| Texte français de la page d’accueil | `index.html` |
+| Traduction et libellés accessibles | `js/i18n.js` |
+| Palette, typographie et styles de la page d’accueil | `css/page.css` |
+| Pages de contenu et pages légales | `pages/` |
+| Domaine, référencement et robots | `index.html`, `robots.txt`, `sitemap.xml` |
+| Galerie de captures | `index.html`, `assets/screenshots/`, `js/i18n.js` |
+| Vidéo de gameplay et sa légende | `index.html`, `assets/videos/`, `js/i18n.js` |
+| Statut et feuille de route affichés | `index.html`, `js/i18n.js` |
+
+### Ajouter une capture
+
+1. Conserver la capture source dans `assets/captures/`. Les sources existantes
+   n’ont pas toutes les mêmes dimensions.
+2. Recadrer sans déformer et exporter une version WebP de 800 × 450 dans
+   `assets/screenshots/` (objectif de taille : moins de 500 Ko).
+   Avec Pillow, l’image peut être recadrée et convertie ainsi :
+
+   ```python
+   from PIL import Image, ImageOps
+
+   source = Image.open("assets/captures/ma-capture.png").convert("RGB")
+   galerie = ImageOps.fit(source, (800, 450), method=Image.Resampling.LANCZOS)
+   galerie.save("assets/screenshots/ma-capture.webp", "WEBP", quality=80, method=6)
+   ```
+
+3. Ajouter une `<figure class="gallery__item">` dans la galerie de
+   `index.html`, avec un déclencheur `.gallery__trigger` et son `data-full`.
+   L’image doit avoir un `alt` français et `data-i18n-alt`; la légende doit
+   référencer une clé `data-i18n`.
+4. Ajouter ou vérifier les clés correspondantes dans `js/i18n.js` en français
+   et en anglais, pour la légende et le texte alternatif. Le vérificateur de
+   liens ne contrôle pas les clés de traduction.
+5. Lancer `node check-links.js`, puis vérifier la galerie dans un navigateur.
+
+### Remplacer la vidéo de gameplay
+
+Les pages d’accueil et Gameplay utilisent `assets/videos/gameplay-recording.mp4`,
+une captation directe et continue de la préversion Windows. La vidéo doit rester
+une véritable capture du jeu, et non un montage d’images fixes ou une animation
+illustrative. Pour la remplacer, déposer une nouvelle capture dans
+`assets/videos/`, mettre à jour les éléments `<source>` et leurs affiches
+(`poster`) dans `index.html` et `pages/gameplay.html`, puis modifier la clé
+`gp.videoCaption` dans `js/i18n.js` en français et en anglais.
+
+## État et vérifications avant publication
+
+- Le jeu est en développement. La préversion Windows n’est pas une version
+  finale ; le parcours complet et la compatibilité sur toutes les machines ne
+  sont pas validés.
+- L’archive proposée est `assets/downloads/Tiziri-Windows-20261211.zip`.
+  SHA-256 : `7EA51429A136703BEF32CBFAF9613010D937921785C4B3CD973AF75FCC6C9585`.
+- Les pages « À propos » et « Gameplay » ont été limitées aux informations de
+  projet vérifiables ici ; les noms, chiffres, partenaires et fonctionnalités
+  non confirmés ne doivent pas être réintroduits sans validation.
+- Aucun domaine de production n’est configuré dans les métadonnées. `robots.txt`
+  ne déclare pas de sitemap et `sitemap.xml` reste vide jusqu’à confirmation du
+  domaine canonique.
+- Les formulaires de contact, de newsletter et de demande relative aux données
+  ne disposent pas de service d’envoi ; ils ont été remplacés par des avis.
+- Les mentions légales, l’avis de confidentialité et la page sur les demandes
+  relatives aux données sont des documents provisoires. L’éditeur, ses
+  coordonnées, l’hébergeur, les traitements réels et les modalités de contact
+  restent à confirmer avant production. Les services tiers chargés par les pages
+  doivent aussi être évalués.
+- Aucun déploiement de production ni domaine actif n’est confirmé par les
+  fichiers du dépôt. La configuration Vercel n’est pas versionnée ; vérifier
+  le tableau de bord du compte avant toute publication.
+
+Avant un déploiement, fournir et vérifier le domaine et les coordonnées réels,
+finaliser les documents légaux selon l’activité et la juridiction applicables,
+et confirmer l’hébergeur et les services tiers. Vérifier ensuite les traductions,
+les liens locaux et le rendu sur plusieurs tailles d’écran (les styles prévoient
+notamment des seuils autour de 400, 767, 1023 et 1440 px). Tester aussi la
+navigation clavier et le réglage de réduction des animations ; ne pas annoncer
+un score Lighthouse ou un niveau de contraste sans audit réel.

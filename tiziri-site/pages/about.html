@@ -3,39 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>À propos — L'histoire derrière Tiziri : Échos du Tamazgha</title>
-  <meta name="description" content="Découvrez la genèse de Tiziri : Échos du Tamazgha, l'équipe de développement, les inspirations culturelles amazighes et les objectifs du projet.">
+  <title>À propos — Tiziri : Échos du Tamazgha</title>
+  <meta name="description" content="Présentation du projet de jeu Tiziri : Échos du Tamazgha et de son état de développement.">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://tiziri-game.example.com/pages/about.html">
   <meta property="og:title" content="À propos — Tiziri : Échos du Tamazgha">
-  <meta property="og:description" content="L'histoire derrière Tiziri.">
+  <meta property="og:description" content="Découvrez le projet Tiziri et son état de développement.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="../assets/images/og-cover.png">
   <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Open+Sans:wght@400;600&family=Noto+Sans+Tifinagh:wght@400;500;700&family=Press+Start+2P&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="../css/main.css">
   <link rel="stylesheet" href="../css/animations.css">
   <link rel="stylesheet" href="../css/responsive.css">
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Équipe Tiziri",
-    "url": "https://tiziri-game.example.com",
-    "description": "Studio indépendant créateur de Tiziri : Échos du Tamazgha."
-  }
-  </script>
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu principal</a>
   <div class="progress-bar" id="progressBar" aria-hidden="true"><span></span></div>
 
-  <!-- ============ NAVIGATION ============ -->
   <header class="nav is-scrolled" id="nav">
     <div class="nav__inner">
       <a href="../index.html" class="nav__logo" id="logoTiziri" aria-label="Tiziri — Accueil">
@@ -56,17 +41,11 @@
           <li><a class="nav__link" href="telechargement.html">Téléchargement</a></li>
           <li><a class="nav__link is-active" href="about.html" aria-current="page">À propos</a></li>
         </ul>
-        <div class="nav__lang" role="group" aria-label="Choix de la langue">
-          <button class="nav__lang-btn is-active" data-lang="fr" aria-pressed="true">FR</button>
-          <button class="nav__lang-btn" data-lang="en" aria-pressed="false">EN</button>
-        </div>
       </nav>
     </div>
   </header>
 
   <main id="contenu">
-
-    <!-- ============ SECTION 1 — HERO ============ -->
     <section class="hero" style="min-height:60svh">
       <img class="hero__video" src="../assets/images/hero-poster.png" alt="" aria-hidden="true">
       <div class="hero__overlay" aria-hidden="true"></div>
@@ -74,290 +53,64 @@
         <p class="hero__tifinagh reveal">ⵜⴰⵎⴰⵣⵖⴰ</p>
         <h1 class="hero__title" style="font-size:clamp(3rem,9vw,6rem)">À PROPOS</h1>
         <span class="hero__title-line" aria-hidden="true"></span>
-        <p class="hero__subtitle">L'histoire derrière Tiziri</p>
+        <p class="hero__subtitle">Le projet Tiziri</p>
       </div>
     </section>
 
-    <!-- ============ SECTION 2 — HISTOIRE DU PROJET ============ -->
-    <section class="section" id="histoire">
+    <section class="section" id="projet">
       <div class="container" style="max-width:840px">
         <div class="section__head reveal">
-          <p class="eyebrow">Notre histoire · ⵣ</p>
-          <h2 class="section__title">La genèse du projet</h2>
+          <p class="eyebrow">Le projet · ⵣ</p>
+          <h2 class="section__title">Tiziri : Échos du Tamazgha</h2>
         </div>
-
-        <div class="timeline reveal">
-          <article class="timeline__item">
-            <span class="timeline__date">2022 — L'étincelle</span>
-            <h3 class="timeline__title">Une idée née d'un voyage</h3>
-            <p class="timeline__body">Lors d'un séjour dans les Ksars du Sud tunisien, le studio imagine un héros capable de faire vivre les récits transmis par les grands-mères : celui d'une gardienne de lumière face à l'oubli.</p>
-          </article>
-
-          <article class="timeline__item">
-            <span class="timeline__date">2023 — Inspiration</span>
-            <h3 class="timeline__title">Culture amazighe &amp; mythologie</h3>
-            <p class="timeline__body">Deux années de recherche : collecte orale d'archivistes, étude des motifs géométriques kabyles, apprentissage du Tifinagh et collaboration avec des musiciens gnawa pour la bande originale.</p>
-          </article>
-
-          <article class="timeline__item">
-            <span class="timeline__date">2023 — Développement</span>
-            <h3 class="timeline__title">Le pipeline HD-2D</h3>
-            <p class="timeline__body">Mise en place d'un rendu <em>pixel art dans un monde 3D profond</em> sous Unity : profondeur de champ, éclairage volumétrique et sprites à la main animés à 12 images/seconde.</p>
-          </article>
-
-          <article class="timeline__item">
-            <span class="timeline__date">2024 — Défis techniques</span>
-            <h3 class="timeline__title">Ce qui nous a challengés</h3>
-            <p class="timeline__body">Adapter le moteur de combat à 60 FPS sur mobile, gérer les caractères Tifinagh dans l'interface (sens de lecture, rendu bitmap) et optimiser les ombres dynamiques pour rester sous le budget GPU.</p>
-          </article>
-
-          <article class="timeline__item">
-            <span class="timeline__date">2025 — Objectifs</span>
-            <h3 class="timeline__title">La suite de l'aventure</h3>
-            <p class="timeline__body">Mode coopératif à deux joueurs, éditeur de puzzles communautaire, traduction en tamazight (taqbaylit) et un chapitre additionnel gratuit après le lancement.</p>
-          </article>
+        <div class="feature-card reveal">
+          <p>Tiziri est un jeu d’aventure en 2D, en vue de dessus et en pixel art. Son univers s’inspire de la culture amazighe et des récits du Maghreb.</p>
+          <p>Le projet Unity comprend des systèmes d’exploration, de combat, de dialogues, de quêtes, d’énigmes et d’affrontements de boss. Ces éléments sont en développement ; leur présence sur cette page ne garantit pas qu’ils soient tous disponibles dans la préversion.</p>
+          <p>Les noms de l’équipe, les partenaires et les crédits ne sont pas publiés ici.</p>
         </div>
       </div>
     </section>
 
-    <!-- ============ SECTION 3 — L'ÉQUIPE ============ -->
-    <section class="section" id="equipe" style="background:linear-gradient(180deg,rgba(46,74,123,.12),transparent)">
-      <div class="container">
-        <div class="section__head section__head--center reveal">
-          <p class="eyebrow eyebrow--center">Quatre artisans</p>
-          <h2 class="section__title">L'équipe</h2>
-        </div>
-
-        <div class="features__grid features__grid--plain stagger-group" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
-          <article class="feature-card" style="text-align:center">
-            <span class="avatar" aria-hidden="true">AB</span>
-            <h3 class="feature-card__title">Amina B.</h3>
-            <p class="feature-card__desc" style="color:var(--c-ocre)">Game Designer</p>
-            <p class="feature-card__desc">Conçoit les boucles de jeu et l'équilibrage du combat. Passionnée de jeux d'aventure narratifs.</p>
-          </article>
-          <article class="feature-card" style="text-align:center">
-            <span class="avatar" aria-hidden="true">YK</span>
-            <h3 class="feature-card__title">Yacine K.</h3>
-            <p class="feature-card__desc" style="color:var(--c-ocre)">Lead Developer</p>
-            <p class="feature-card__desc">Architecture du moteur HD-2D, optimisation multiplateforme et outils internes.</p>
-          </article>
-          <article class="feature-card" style="text-align:center">
-            <span class="avatar" aria-hidden="true">ST</span>
-            <h3 class="feature-card__title">Salima T.</h3>
-            <p class="feature-card__desc" style="color:var(--c-ocre)">Artiste Pixel</p>
-            <p class="feature-card__desc">Sprites, tilesets et cinématiques. Spécialiste des motifs géométriques amazighs.</p>
-          </article>
-          <article class="feature-card" style="text-align:center">
-            <span class="avatar" aria-hidden="true">KO</span>
-            <h3 class="feature-card__title">Karim O.</h3>
-            <p class="feature-card__desc" style="color:var(--c-ocre)">Compositeur</p>
-            <p class="feature-card__desc">Bande originale au bendir, luth et ney. Référent culturel du projet.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ SECTION 4 — INSPIRATIONS ============ -->
-    <section class="section" id="inspirations">
-      <div class="container">
-        <div class="section__head section__head--center reveal">
-          <p class="eyebrow eyebrow--center">Ce qui nous nourrit</p>
-          <h2 class="section__title">Inspirations</h2>
-        </div>
-
-        <ul class="features__grid features__grid--plain stagger-group" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
-          <li class="feature-card" style="text-align:center">
-            <span class="ornament" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
-            </span>
-            <h3 class="feature-card__title">Sea of Stars</h3>
-            <p class="feature-card__desc">Son approche du pixel art lumineux et de la profondeur de champ.</p>
-          </li>
-          <li class="feature-card" style="text-align:center">
-            <span class="ornament" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>
-            </span>
-            <h3 class="feature-card__title">Journey</h3>
-            <p class="feature-card__desc">Le voyage silencieux, le sable et l'émotion par l'ambiance.</p>
-          </li>
-          <li class="feature-card" style="text-align:center">
-            <span class="ornament" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v14H6.5A2.5 2.5 0 0 0 4 19.5z"/><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20v4H6.5A2.5 2.5 0 0 1 4 19.5z"/></svg>
-            </span>
-            <h3 class="feature-card__title">Contes des mille et une nuits</h3>
-            <p class="feature-card__desc">La structure en histoires imbriquées et les divinités du désert.</p>
-          </li>
-          <li class="feature-card" style="text-align:center">
-            <span class="ornament" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="15" rx="8" ry="3.6"/><path d="M4 15v2.2c0 2 3.6 3.6 8 3.6s8-1.6 8-3.6V15"/><path d="M7.5 3.5l3.5 6.5M16.5 3.5L13 10"/></svg>
-            </span>
-            <h3 class="feature-card__title">Musique gnawa</h3>
-            <p class="feature-card__desc">Les rythmes du bendir et les transe guérissantes du Maghreb.</p>
-          </li>
-          <li class="feature-card" style="text-align:center">
-            <span class="ornament" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9a8 8 0 0 1 16 0v12"/><path d="M2.5 21h19"/><path d="M9 21v-6a3 3 0 0 1 6 0v6"/></svg>
-            </span>
-            <h3 class="feature-card__title">Ksars du Sud</h3>
-            <p class="feature-card__desc">L'architecture en pisé de Ghardaïa, Tataouine et Aït-Ben-Haddou.</p>
-          </li>
-          <li class="feature-card" style="text-align:center">
-            <span class="ornament" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="3" width="15" height="18" rx="1.5"/><path d="M12 7.5v9M9 10.5L12 7.5l3 3"/></svg>
-            </span>
-            <h3 class="feature-card__title">Tifinagh</h3>
-            <p class="feature-card__desc">L'alphabet millénaire des Touaregs, source de tous nos puzzles.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============ SECTION 5 — REMERCIEMENTS ============ -->
-    <section class="section" id="remerciements" style="background:linear-gradient(180deg,transparent,rgba(200,155,107,.07))">
-      <div class="container" style="max-width:760px">
+    <section class="section" id="etat" style="background:linear-gradient(180deg,rgba(46,74,123,.12),transparent)">
+      <div class="container" style="max-width:840px">
         <div class="section__head reveal">
-          <p class="eyebrow">Avec gratitude</p>
-          <h2 class="section__title">Remerciements</h2>
+          <p class="eyebrow">État du projet</p>
+          <h2 class="section__title">Une préversion de développement</h2>
         </div>
-
-        <ul class="stagger-group" style="display:grid;gap:1rem">
-          <li class="feature-card" style="display:flex;gap:1.25rem;align-items:flex-start">
-            <span class="ornament" style="margin:0;flex-shrink:0;width:32px;height:32px" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.5-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.5 12 20 12 20z"/></svg>
-            </span>
-            <div>
-              <h3 class="feature-card__title">Les archiveurs oraux</h3>
-              <p class="feature-card__desc">Merci aux familles qui nous ont confié leurs récits, leur hospitalité et leurs proverbes.</p>
-            </div>
-          </li>
-          <li class="feature-card" style="display:flex;gap:1.25rem;align-items:flex-start">
-            <span class="ornament" style="margin:0;flex-shrink:0;width:32px;height:32px" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6"/><path d="M5 10v10h14V10"/><path d="M9.5 20v-5h5v5"/></svg>
-            </span>
-            <div>
-              <h3 class="feature-card__title">Institut Culturel Amazigh</h3>
-              <p class="feature-card__desc">Pour la relecture des textes en tamazight et la validation des glyphes Tifinagh.</p>
-            </div>
-          </li>
-          <li class="feature-card" style="display:flex;gap:1.25rem;align-items:flex-start">
-            <span class="ornament" style="margin:0;flex-shrink:0;width:32px;height:32px" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg>
-            </span>
-            <div>
-              <h3 class="feature-card__title">Atelier Imejyan</h3>
-              <p class="feature-card__desc">Pour la direction musicale et l'enregistrement au studio de Casablanca.</p>
-            </div>
-          </li>
-          <li class="feature-card" style="display:flex;gap:1.25rem;align-items:flex-start">
-            <span class="ornament" style="margin:0;flex-shrink:0;width:32px;height:32px" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9.5" r="2.5"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M15.5 20a5 5 0 0 1 5.5-4.5"/></svg>
-            </span>
-            <div>
-              <h3 class="feature-card__title">La communauté</h3>
-              <p class="feature-card__desc">Aux 12 000 testeurs de la bêta, merci pour vos retours et votre patience.</p>
-            </div>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- CTA -->
-    <section class="cta-final">
-      <canvas class="cta-final__particles" id="ctaParticles" aria-hidden="true"></canvas>
-      <div class="container cta-final__content">
-        <h2 class="cta-final__title reveal">Rejoignez l'aventure</h2>
-        <p class="cta-final__sub reveal">Une question, une idée, un bug ? Venez nous voir.</p>
-        <div class="cta-final__actions reveal">
-          <a href="telechargement.html" class="btn btn--primary btn--xl">Télécharger la build Windows de test</a>
-          <a href="#" class="btn btn--link">Rejoindre le Discord</a>
+        <div class="feature-card reveal">
+          <p>Une préversion pour Windows 64 bits est proposée à des fins de test. Ce n’est pas une version finale ; le parcours complet et la compatibilité générale restent à valider. Aucune date de sortie n’est annoncée.</p>
+          <a href="telechargement.html" class="btn btn--primary">Consulter la page de téléchargement</a>
         </div>
       </div>
     </section>
-    <!-- Bande tifinagh — grand format -->
-    <section class="tifinagh-band" aria-label="Tiziri en écriture tifinagh">
-      <p class="tifinagh-band__text">ⵜⵉⵣⵉⵔⵉ ⵣ</p>
-      <p class="tifinagh-band__caption">L'équipe derrière le jeu</p>
-    </section>
 
+    <section class="section" id="contact">
+      <div class="container" style="max-width:840px">
+        <div class="section__head reveal">
+          <p class="eyebrow">Informations publiques</p>
+          <h2 class="section__title">Contact et réseaux</h2>
+        </div>
+        <div class="feature-card reveal">
+          <p>Aucune adresse de contact ni aucun lien officiel vers les réseaux sociaux ne sont configurés sur ce site. Ils seront ajoutés lorsque les coordonnées correspondantes seront confirmées.</p>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <!-- ============ FOOTER ============ -->
   <footer class="footer">
-    <div class="container footer__grid">
-      <div class="footer__col">
-        <a href="../index.html" class="footer__logo">TIZIRI</a>
-        <p class="footer__desc">Un jeu d'aventure pixel art HD-2D célébrant la culture amazighe et les mythes du Maghreb ancien.</p>
-      </div>
-      <nav class="footer__col" aria-label="Navigation de pied de page">
-        <h3 class="footer__heading">Navigation</h3>
-        <ul class="footer__links">
-          <li><a href="../index.html">Accueil</a></li>
-          <li><a href="gameplay.html">Gameplay</a></li>
-          <li><a href="telechargement.html">Téléchargement</a></li>
-          <li><a href="about.html">À propos</a></li>
-        </ul>
-      </nav>
-      <div class="footer__col">
-        <h3 class="footer__heading">Communauté</h3>
-        <ul class="footer__social">
-          <li><a href="#" aria-label="Twitter / X"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M18.9 3H22l-7 8 8.2 10h-6.4l-5-6.1L5.9 21H2.7l7.5-8.6L2.4 3h6.6l4.5 5.6L18.9 3z" fill="currentColor"/></svg></a></li>
-          <li><a href="#" aria-label="Discord"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M19.6 5.6A16 16 0 0 0 15.7 4.4l-.2.4a14 14 0 0 1 3.5 1.8c-3.6-1.7-8-1.7-11.9 0A14 14 0 0 1 10.6 4.8l-.2-.4A16 16 0 0 0 6.4 5.6C3.7 9.5 3 13.3 3.3 17a16 16 0 0 0 4.9 2.5l.6-1a10 10 0 0 1-1.7-.8l.4-.3c3.3 1.5 6.9 1.5 10.2 0l.4.3c-.5.3-1.1.6-1.7.8l.6 1A16 16 0 0 0 24 17c.4-4.3-.6-8.1-4.4-11.4zM9.3 14.7c-1 0-1.7-.9-1.7-2s.8-2 1.7-2 1.7.9 1.7 2-.8 2-1.7 2zm5.4 0c-1 0-1.7-.9-1.7-2s.8-2 1.7-2 1.7.9 1.7 2-.8 2-1.7 2z" fill="currentColor"/></svg></a></li>
-          <li><a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M23 12s0-3.6-.5-5.3a2.7 2.7 0 0 0-1.9-1.9C18.9 4.3 12 4.3 12 4.3s-6.9 0-8.6.5a2.7 2.7 0 0 0-1.9 1.9C1 8.4 1 12 1 12s0 3.6.5 5.3c.3 1 1 1.7 1.9 1.9 1.7.5 8.6.5 8.6.5s6.9 0 8.6-.5a2.7 2.7 0 0 0 1.9-1.9c.5-1.7.5-5.3.5-5.3zM9.8 15.3V8.7l5.7 3.3-5.7 3.3z" fill="currentColor"/></svg></a></li>
-          <li><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4a3.9 3.9 0 0 1-1.4-.9 3.9 3.9 0 0 1-.9-1.4c-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4 1.3-.1 1.7-.1 4.8-.1zm0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4z" fill="currentColor"/></svg></a></li>
-        </ul>
-      </div>
-      <div class="footer__col">
-        <h3 class="footer__heading">Newsletter</h3>
-        <p class="footer__desc">Recevez les actualités du développement de Tiziri.</p>
-        <form class="newsletter" id="newsletterForm" novalidate>
-          <label class="sr-only" for="newsletterEmail">Adresse e-mail</label>
-          <input class="newsletter__input" type="email" id="newsletterEmail" placeholder="votre@email.com" required>
-          <label class="newsletter__consent">
-            <input type="checkbox" required>
-            <span>J'accepte de recevoir des nouvelles et j'ai lu la <a href="confidentialite.html">politique de confidentialité</a>.</span>
-          </label>
-          <button class="btn btn--secondary btn--block" type="submit">S'abonner</button>
-          <p class="newsletter__msg" role="status" aria-live="polite"></p>
-        </form>
-      </div>
-    </div>
-    <div class="footer__bottom">
-      <div class="container">
-        <p>© 2024 Tiziri : Échos du Tamazgha. Tous droits réservés.</p>
-        <p class="footer__legal">
-          <a href="mentions-legales.html">Mentions légales</a> |
-          <a href="confidentialite.html">Politique de confidentialité</a> |
-          <a href="rgpd.html">RGPD</a> |
-          <a href="#" id="openCookies">Cookies</a>
-        </p>
-        <p class="footer__credits">Développé avec Unity | Musique par Atelier Imejyan</p>
-      </div>
+    <div class="container footer__bottom" style="padding-top:24px">
+      <p>Tiziri : Échos du Tamazgha</p>
+      <p class="footer__legal">
+        <a href="mentions-legales.html">Mentions légales</a> |
+        <a href="confidentialite.html">Confidentialité</a> |
+        <a href="rgpd.html">Données personnelles</a>
+      </p>
     </div>
   </footer>
 
   <button class="back-to-top" id="backToTop" aria-label="Retour en haut de page" hidden>
     <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 6l-8 8 1.4 1.4L12 8.8l6.6 6.6L20 14z" fill="currentColor"/></svg>
   </button>
-
-  <div class="cookies" id="cookieBanner" role="dialog" aria-labelledby="cookieTitle" hidden>
-    <div class="cookies__inner">
-      <div class="cookies__text">
-        <h2 class="cookies__title" id="cookieTitle">🍪 Cookies &amp; confidentialité</h2>
-        <p>Nous utilisons des cookies pour mesurer l'audience. <a href="confidentialite.html#cookies">En savoir plus</a>.</p>
-      </div>
-      <div class="cookies__actions">
-        <button class="btn btn--primary" data-cookie="all">Tout accepter</button>
-        <button class="btn btn--ghost" data-cookie="none">Tout refuser</button>
-        <button class="btn btn--secondary" data-cookie="custom">Personnaliser</button>
-      </div>
-    </div>
-    <div class="cookies__panel" id="cookiePanel" hidden>
-      <label class="cookies__opt"><input type="checkbox" checked disabled> <span><strong>Essentiels</strong> — requis au fonctionnement du site</span></label>
-      <label class="cookies__opt"><input type="checkbox" id="ckAnalytics"> <span><strong>Mesure d'audience</strong> — statistiques anonymes</span></label>
-      <label class="cookies__opt"><input type="checkbox" id="ckMarketing"> <span><strong>Marketing</strong> — publicité personnalisée</span></label>
-      <button class="btn btn--primary" data-cookie="save">Enregistrer mes choix</button>
-    </div>
-  </div>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>

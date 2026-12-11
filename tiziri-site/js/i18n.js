@@ -31,17 +31,18 @@ const translations = {
 
     /* ---------- Hero ---------- */
     'hero.subtitle': 'Échos du Tamazgha',
-    'hero.tagline': 'Un jeu d\'aventure pixel art HD-2D inspiré de la culture amazighe',
+    'hero.tagline': 'Jeu d’aventure 2D en vue de dessus et en pixel art, inspiré de la culture amazighe',
     'status.badge': 'En développement actif',
-    'hero.ctaVideo': 'Regarder le Gameplay',
-    'hero.ctaMore': 'En savoir plus',
+    'hero.ctaDownload': 'Télécharger la préversion Windows',
+    'hero.ctaVideo': 'Voir le gameplay',
+    'hero.downloadNote': 'Windows 64 bits · Préversion de test · ZIP, 44,2 Mio',
 
     /* ---------- Gameplay ---------- */
     'gp.eyebrow': 'Gameplay',
     'gp.title': 'Le jeu en mouvement',
-    'gp.desc': 'Explorez le Tamazgha ancien en temps réel : exploration libre de région en région, combat au corps à corps et sortilèges, énigmes gravées en Tifinagh et combats de boss spectaculaires. Chaque salle cache des objets, des dialogues et des secrets à déchiffrer. Voici le jeu tel qu\'il est aujourd\'hui, captures réelles à l\'appui.',
+    'gp.desc': 'Le projet mêle exploration, combats, dialogues, quêtes, énigmes et affrontements de boss dans un univers inspiré de la culture amazighe. Les systèmes évoluent pendant le développement ; les images ci-dessous sont des captures du jeu.',
     'gp.videoFallback': 'Votre navigateur ne prend pas en charge la vidéo HTML5.',
-    'gp.videoCaption': 'Slideshow de 6 captures réelles du jeu (36 s). La bande-annonce complète est en préparation.',
+    'gp.videoCaption': 'Enregistrement continu de la build Windows : Tiziri en déplacement et en combat (18 s, sans son).',
     'gp.galleryTitle': 'Captures d\'écran',
 
     /* ---------- Galerie de captures ---------- */
@@ -65,49 +66,34 @@ const translations = {
     'un.lore2': 'Tiziri, jeune gardienne du village, part retrouver les divinités oubliées — Anzar, maître de la pluie ; Gurzil au taureau d\'or ; Tanit, gardienne des cieux ; et Ifri des cavernes — pour réveiller les Rhennou, gardiens de lumière. Chaque région traversée, du Ksar de terre au Targa n\'Tziri, des dunes de Tiniri aux grottes peintes et à l\'estran, raconte un pan de la mythologie amazighe : proverbes, noms de lieux en tamazight et stèles gravées en Tifinagh.',
     'un.lore3': 'Sur la route, la gardienne affronte les gardiens corrompus — Aïcha Kandicha, la Sirène, Antée, puis Tanit elle-même et Ahilal, seigneur de la lune noire. Le silence menace de devenir définitif : à Tiziri de réveiller la lumière avant que la mer ne recouvre les souvenirs du monde.',
     'un.card1Title': 'Biomes',
-    'un.card1Text': 'Le Ksar de terre, l\'oasis du Targa n\'Tziri, les dunes de Tiniri, les grottes peintes, l\'estran et le cratère de l\'Ahaggar : chaque région a sa lumière, ses secrets et sa bande originale.',
+    'un.card1Text': 'L’univers du jeu parcourt des environnements variés, des ksars et oasis aux paysages désertiques et côtiers.',
     'un.card2Title': 'Personnages',
-    'un.card2Text': 'Tiziri, gardienne du village, et les 25 PNJ du jeu : marchands, anciens et gardiens de stèles, tous écrits en tamazight avec leurs proverbes et leurs légendes.',
+    'un.card2Text': 'Tiziri et les personnages rencontrés dans l’univers du jeu, entre habitants du village et figures mythologiques.',
     'un.card3Title': 'Mythologie',
-    'un.card3Text': 'Anzar, Gurzil, Tanit, Ifri et les Jnoun, jusqu\'aux huit boss du jeu — dont Aïcha Kandicha et Ahilal, seigneur de la lune noire — puisent dans les mythes du Maghreb ancien.',
-    'un.artTitle': 'Illustrations d\'ambiance',
-    'un.artNote': 'Ces images sont des illustrations d\'ambiance créées pour le site, pas des captures du jeu.',
-    'un.art1Cap': 'Le Ksar au coucher du soleil',
-    'un.art1Alt': 'Illustration : un Ksar de terre au coucher du soleil',
-    'un.art2Cap': 'L\'oasis oubliée',
-    'un.art2Alt': 'Illustration : une oasis oubliée entre les palmiers',
-    'un.art3Cap': 'Un gardien corrompu',
-    'un.art3Alt': 'Illustration : un boss mythologique dans la pénombre',
+    'un.card3Text': 'Le récit s’inspire des mythes du Maghreb ancien et met en scène des figures comme Anzar, Gurzil, Tanit et Ifri.',
+    'un.artTitle': 'Ambiances du jeu avec Tiziri',
+    'un.artNote': 'Ces visuels recadrés proviennent de captures de la préversion Windows et montrent Tiziri, la protagoniste jouable.',
+    'un.art1Cap': 'Tiziri dans les grottes',
+    'un.art1Alt': 'Tiziri dans une grotte, capture recadrée du jeu',
+    'un.art2Cap': 'Tiziri dans le désert de Tiniri',
+    'un.art2Alt': 'Tiziri dans le désert de Tiniri, capture recadrée du jeu',
+    'un.art3Cap': 'Tiziri à Targa n\'Tziri',
+    'un.art3Alt': 'Tiziri près d\'une stèle à Targa n\'Tziri, capture recadrée du jeu',
 
     /* ---------- Développement ---------- */
     'dev.eyebrow': 'Développement',
     'dev.title': 'En cours de fabrication',
     'dev.statusLabel': 'Statut du projet',
     'dev.statusText': 'Tiziri est en développement actif. Aucune date de sortie n\'est annoncée. Une build de test Windows 64 bits est disponible ; ce n\'est pas la version finale.',
-    'dev.techTitle': 'Technologies',
+    'dev.techTitle': 'Projet',
     'dev.tech1': 'Moteur : Unity 6 (édition 6000.6.4f1)',
-    'dev.tech2': 'Rendu : Universal Render Pipeline (URP) + Renderer 2D',
-    'dev.tech3': 'Langage : C#',
-    'dev.tech4': 'Rendu interne 320 × 180 pixels agrandi en plein écran',
-    'dev.tech5': 'Animation d\'os 2D à partir de fichiers .psb',
-    'dev.tech6': 'VFX Graph réservé aux combats de boss (prévu)',
-    'dev.tech7': 'Contenu actuel : 72 salles, 71 dialogues, 25 PNJ, 54 objets, 22 ennemis, 16 cinématiques',
+    'dev.tech2': 'Genre : jeu d’aventure 2D en vue de dessus et en pixel art',
+    'dev.tech3': 'Systèmes du projet : exploration, combats, dialogues, quêtes et énigmes',
     'dev.styleTitle': 'Direction artistique',
-    'dev.styleText': '<strong>Style :</strong> HD-2D pixel art — un monde 3D profond, des sprites dessinés à la main, inspiré de Sea of Stars.',
-    'dev.inspiText': '<strong>Inspiration :</strong> la culture amazighe — mythologie du Maghreb ancien, écriture Tifinagh, architecture des ksars, musique gnawa et paroles en tamazight.',
-    'dev.musicText': '<strong>Musique :</strong> bande originale composée par Atelier Imejyan.',
-    'dev.roadTitle': 'Feuille de route indicative',
-    'dev.stDone': 'Réalisé',
-    'dev.stWip': 'En cours',
-    'dev.stTodo': 'À venir',
-    'dev.ph1': 'Prototype technique et menu de base',
-    'dev.ph2': 'Interface : HUD, mini-carte, paramètres, pause',
-    'dev.ph3': 'Monde : 8 régions et 72 salles',
-    'dev.ph4': 'Systèmes de combat et gardiens principaux',
-    'dev.ph5': 'Build Windows de test et vérifications de lancement',
-    'dev.ph6': 'Tests du parcours complet et compatibilité',
-    'dev.ph7': 'Relecture culturelle du Tifinagh et polish final',
-    'dev.roadNote': 'Feuille de route indicative, susceptible d\'évoluer.',
+    'dev.styleText': '<strong>Style :</strong> jeu d’aventure en 2D, en vue de dessus et en pixel art.',
+    'dev.inspiText': '<strong>Inspiration :</strong> culture amazighe et récits du Maghreb.',
+    'dev.roadTitle': 'Avancement public',
+    'dev.roadNote': 'Aucune feuille de route datée n’est publiée. La préversion Windows est la seule build proposée ici ; son contenu et sa compatibilité restent à valider.',
 
     /* ---------- Téléchargement ---------- */
     'dl.eyebrow': 'Téléchargement',
@@ -119,33 +105,21 @@ const translations = {
 
     /* ---------- Contact ---------- */
     'ct.eyebrow': 'Contact',
-    'ct.title': 'Écrivez-nous',
-    'ct.lead': 'Une question, une idée, une envie de tester le jeu ? Le formulaire ouvre votre logiciel de messagerie avec le message déjà préparé.',
-    'ct.nameLabel': 'Nom',
-    'ct.namePh': 'Votre nom',
-    'ct.emailLabel': 'Adresse e-mail',
-    'ct.emailPh': 'votre@email.com',
-    'ct.msgLabel': 'Message',
-    'ct.msgPh': 'Votre message…',
-    'ct.submit': 'Envoyer le message',
-    'ct.directTitle': 'Contact direct',
+    'ct.title': 'Contact',
+    'ct.lead': 'Aucune adresse de contact n’est disponible pour le moment. Aucun message n’est envoyé ou conservé par ce site.',
+    'ct.unavailableTitle': 'Contact indisponible',
+    'ct.unavailableText': 'Les coordonnées de contact restent à fournir avant toute mise en ligne.',
+    'ct.directTitle': 'Coordonnées',
+    'ct.directText': 'Aucune adresse de contact n’est configurée.',
     'ct.socialTitle': 'Réseaux sociaux',
-    'ct.socialText': 'Nos chaînes officielles sont en cours de création : les liens seront ajoutés ici dès leur ouverture.',
+    'ct.socialText': 'Aucun lien officiel vers les réseaux sociaux n’est configuré pour le moment.',
 
     /* ---------- Pied de page ---------- */
-    'ft.desc': 'Jeu d\'aventure pixel art HD-2D inspiré de la culture amazighe. En développement actif.',
+    'ft.desc': 'Jeu d’aventure 2D en pixel art, inspiré de la culture amazighe. En développement.',
     'ft.legal': 'Mentions légales',
     'ft.privacy': 'Confidentialité',
-    'ft.rights': '© 2026 Tiziri : Échos du Tamazgha. Tous droits réservés.',
-    'ft.engine': 'Développé avec Unity · Musique par Atelier Imejyan',
-
-    /* ---------- Messages JS ---------- */
-    'msg.newsletterEmpty': 'Veuillez saisir une adresse e-mail.',
-    'msg.newsletterInvalid': 'Cette adresse e-mail semble invalide.',
-    'msg.newsletterHonest': 'La newsletter n\'est pas encore reliée à un serveur : votre adresse n\'a pas été enregistrée. Écrivez-nous à contact@tiziri-game.example.com pour être prévenu.',
-    'msg.contactEmpty': 'Veuillez remplir tous les champs.',
-    'msg.contactInvalid': 'L\'adresse e-mail saisie semble invalide.',
-    'msg.contactOk': 'Votre logiciel de messagerie va s\'ouvrir avec le message préparé. Si rien ne se passe, écrivez à contact@tiziri-game.example.com.'
+    'ft.rights': 'Tiziri : Échos du Tamazgha',
+    'ft.engine': 'Développé avec Unity.',
   },
 
   en: {
@@ -168,17 +142,18 @@ const translations = {
 
     /* ---------- Hero ---------- */
     'hero.subtitle': 'Echoes of the Tamazgha',
-    'hero.tagline': 'A pixel-art HD-2D adventure game inspired by Amazigh culture',
+    'hero.tagline': 'A 2D top-down pixel-art adventure inspired by Amazigh culture',
     'status.badge': 'In active development',
-    'hero.ctaVideo': 'Watch the Gameplay',
-    'hero.ctaMore': 'Learn more',
+    'hero.ctaDownload': 'Download the Windows preview',
+    'hero.ctaVideo': 'See the gameplay',
+    'hero.downloadNote': '64-bit Windows · Test preview · ZIP, 44.2 MiB',
 
     /* ---------- Gameplay ---------- */
     'gp.eyebrow': 'Gameplay',
     'gp.title': 'The game in motion',
-    'gp.desc': 'Explore the ancient Tamazgha in real time: free exploration from region to region, melee combat and spells, puzzles carved in Tifinagh and spectacular boss fights. Every room hides items, dialogues and secrets to decipher. Here is the game as it stands today, with real screenshots to prove it.',
+    'gp.desc': 'The project brings together exploration, combat, dialogue, quests, puzzles and boss encounters in a world inspired by Amazigh culture. These systems are evolving during development; the images below are captures from the game.',
     'gp.videoFallback': 'Your browser does not support HTML5 video.',
-    'gp.videoCaption': 'Slideshow of 6 real screenshots from the game (36 s). The full trailer is in preparation.',
+    'gp.videoCaption': 'Continuous recording from the Windows build: Tiziri moving and fighting (18 s, no audio).',
     'gp.galleryTitle': 'Screenshots',
 
     /* ---------- Screenshot gallery ---------- */
@@ -198,53 +173,38 @@ const translations = {
     /* ---------- World ---------- */
     'un.eyebrow': 'World',
     'un.title': 'The world of Tiziri',
-    'un.lore1': 'In the ancient Tamazgha, guardian spirits watch over the fountains, the harvests and the caravans\' paths. Lately, an shadow rising from the sea has corrupted the standing stones: waters climb where they should no longer rise, the wind turns salty, and the Jnoun whisper through the sleeping ksars.',
+    'un.lore1': 'In the ancient Tamazgha, guardian spirits watch over the fountains, the harvests and the caravans\' paths. Lately, a shadow rising from the sea has corrupted the standing stones: waters climb where they should no longer rise, the wind turns salty, and the Jnoun whisper through the sleeping ksars.',
     'un.lore2': 'Tiziri, a young guardian from the village, sets out to find the forgotten deities — Anzar, master of rain; Gurzil of the golden bull; Tanit, keeper of the skies; and Ifri of the caves — to awaken the Rhennou, guardians of light. Each region crossed, from the earthen Ksar to Targa n\'Tziri, from the dunes of Tiniri to the painted caves and the shore, tells a piece of Amazigh mythology: proverbs, place names in Tamazight and stones carved in Tifinagh.',
     'un.lore3': 'On the road, the guardian faces the corrupted wardens — Aïcha Kandicha, the Siren, Antaeus, then Tanit herself and Ahilal, lord of the black moon. The silence risks becoming final: it falls to Tiziri to wake the light before the sea covers the world\'s memories.',
     'un.card1Title': 'Biomes',
-    'un.card1Text': 'The earthen Ksar, the Targa n\'Tziri oasis, the dunes of Tiniri, the painted caves, the shore and the Ahaggar crater: each region has its own light, its secrets and its own soundtrack.',
+    'un.card1Text': 'The game world moves through varied settings, from ksars and oases to desert and coastal landscapes.',
     'un.card2Title': 'Characters',
-    'un.card2Text': 'Tiziri, guardian of the village, and the game\'s 25 NPCs: merchants, elders and stela keepers, all written in Tamazight with their proverbs and legends.',
+    'un.card2Text': 'Tiziri and the characters encountered in the game world, from village residents to mythological figures.',
     'un.card3Title': 'Mythology',
-    'un.card3Text': 'Anzar, Gurzil, Tanit, Ifri and the Jnoun, up to the game\'s eight bosses — including Aïcha Kandicha and Ahilal, lord of the black moon — drawn from the myths of the ancient Maghreb.',
-    'un.artTitle': 'Mood illustrations',
-    'un.artNote': 'These images are mood illustrations created for the website, not screenshots of the game.',
-    'un.art1Cap': 'The Ksar at sunset',
-    'un.art1Alt': 'Illustration: an earthen Ksar at sunset',
-    'un.art2Cap': 'The forgotten oasis',
-    'un.art2Alt': 'Illustration: a forgotten oasis among the palm trees',
-    'un.art3Cap': 'A corrupted warden',
-    'un.art3Alt': 'Illustration: a mythological boss in the shadows',
+    'un.card3Text': 'The story draws on myths of the Maghreb and features figures such as Anzar, Gurzil, Tanit and Ifri.',
+    'un.artTitle': 'In-game atmospheres featuring Tiziri',
+    'un.artNote': 'These cropped visuals come from the Windows test build and show Tiziri, the playable protagonist.',
+    'un.art1Cap': 'Tiziri in the caves',
+    'un.art1Alt': 'Tiziri in a cave, cropped from a gameplay capture',
+    'un.art2Cap': 'Tiziri in the Tiniri desert',
+    'un.art2Alt': 'Tiziri in the Tiniri desert, cropped from a gameplay capture',
+    'un.art3Cap': 'Tiziri at Targa n\'Tziri',
+    'un.art3Alt': 'Tiziri beside a stone marker at Targa n\'Tziri, cropped from a gameplay capture',
 
     /* ---------- Development ---------- */
     'dev.eyebrow': 'Development',
     'dev.title': 'Under construction',
     'dev.statusLabel': 'Project status',
     'dev.statusText': 'Tiziri is in active development. No release date has been announced. A 64-bit Windows test build is available; it is not the final release.',
-    'dev.techTitle': 'Technologies',
+    'dev.techTitle': 'Project',
     'dev.tech1': 'Engine: Unity 6 (edition 6000.6.4f1)',
-    'dev.tech2': 'Rendering: Universal Render Pipeline (URP) + 2D Renderer',
-    'dev.tech3': 'Language: C#',
-    'dev.tech4': 'Internal 320 × 180 pixel render, upscaled fullscreen',
-    'dev.tech5': '2D bone animation from .psb files',
-    'dev.tech6': 'VFX Graph reserved for boss fights (planned)',
-    'dev.tech7': 'Current content: 72 rooms, 71 dialogues, 25 NPCs, 54 items, 22 enemies, 16 cutscenes',
+    'dev.tech2': 'Genre: 2D top-down adventure game in pixel art',
+    'dev.tech3': 'Project systems: exploration, combat, dialogue, quests and puzzles',
     'dev.styleTitle': 'Art direction',
-    'dev.styleText': '<strong>Style:</strong> HD-2D pixel art — a deep 3D world with hand-drawn sprites, inspired by Sea of Stars.',
-    'dev.inspiText': '<strong>Inspiration:</strong> Amazigh culture — mythology of the ancient Maghreb, Tifinagh script, ksar architecture, gnawa music and lyrics in Tamazight.',
-    'dev.musicText': '<strong>Music:</strong> original soundtrack composed by Atelier Imejyan.',
-    'dev.roadTitle': 'Indicative roadmap',
-    'dev.stDone': 'Done',
-    'dev.stWip': 'In progress',
-    'dev.stTodo': 'Next',
-    'dev.ph1': 'Technical prototype and basic menu',
-    'dev.ph2': 'UI: HUD, mini-map, settings, pause',
-    'dev.ph3': 'World: 8 regions and 72 rooms',
-    'dev.ph4': 'Combat systems and main guardians',
-    'dev.ph5': 'Windows test build and launch checks',
-    'dev.ph6': 'Full playthrough and compatibility testing',
-    'dev.ph7': 'Tifinagh cultural review and final polish',
-    'dev.roadNote': 'Indicative roadmap, subject to change.',
+    'dev.styleText': '<strong>Style:</strong> 2D top-down adventure game in pixel art.',
+    'dev.inspiText': '<strong>Inspiration:</strong> Amazigh culture and stories of the Maghreb.',
+    'dev.roadTitle': 'Public progress',
+    'dev.roadNote': 'No dated roadmap is published. The Windows preview is the only build offered here; its content and compatibility still need validation.',
 
     /* ---------- Download ---------- */
     'dl.eyebrow': 'Download',
@@ -256,33 +216,21 @@ const translations = {
 
     /* ---------- Contact ---------- */
     'ct.eyebrow': 'Contact',
-    'ct.title': 'Write to us',
-    'ct.lead': 'A question, an idea, a wish to try the game? The form opens your e-mail client with the message already prepared.',
-    'ct.nameLabel': 'Name',
-    'ct.namePh': 'Your name',
-    'ct.emailLabel': 'E-mail address',
-    'ct.emailPh': 'your@email.com',
-    'ct.msgLabel': 'Message',
-    'ct.msgPh': 'Your message…',
-    'ct.submit': 'Send message',
-    'ct.directTitle': 'Direct contact',
+    'ct.title': 'Contact',
+    'ct.lead': 'No contact address is available yet. This site does not send or store messages.',
+    'ct.unavailableTitle': 'Contact unavailable',
+    'ct.unavailableText': 'Contact details must be provided before publication.',
+    'ct.directTitle': 'Contact details',
+    'ct.directText': 'No contact address is configured.',
     'ct.socialTitle': 'Social media',
-    'ct.socialText': 'Our official channels are being created: links will be added here as soon as they open.',
+    'ct.socialText': 'No official social media links are configured at this time.',
 
     /* ---------- Footer ---------- */
-    'ft.desc': 'A pixel-art HD-2D adventure game inspired by Amazigh culture. In active development.',
+    'ft.desc': 'A 2D top-down pixel-art adventure game inspired by Amazigh culture. In development.',
     'ft.legal': 'Legal notice',
     'ft.privacy': 'Privacy',
-    'ft.rights': '© 2026 Tiziri: Echoes of the Tamazgha. All rights reserved.',
-    'ft.engine': 'Built with Unity · Music by Atelier Imejyan',
-
-    /* ---------- JS messages ---------- */
-    'msg.newsletterEmpty': 'Please enter an e-mail address.',
-    'msg.newsletterInvalid': 'That e-mail address looks invalid.',
-    'msg.newsletterHonest': 'The newsletter is not connected to a server yet: your address was not saved. Write to contact@tiziri-game.example.com to be notified.',
-    'msg.contactEmpty': 'Please fill in all fields.',
-    'msg.contactInvalid': 'The e-mail address you entered looks invalid.',
-    'msg.contactOk': 'Your e-mail client will open with the message prepared. If nothing happens, write to contact@tiziri-game.example.com.'
+    'ft.rights': 'Tiziri: Echoes of the Tamazgha',
+    'ft.engine': 'Built with Unity.',
   }
 };
 
@@ -317,7 +265,7 @@ function applyLanguage(lang) {
     if (dict[key] !== undefined) el.setAttribute('aria-label', dict[key]);
   });
 
-  // État des boutons de langue (header + pied de page)
+  // État du sélecteur de langue de la page d’accueil
   document.querySelectorAll('[data-lang]').forEach((btn) => {
     const active = btn.getAttribute('data-lang') === lang;
     btn.classList.toggle('is-active', active);
@@ -327,7 +275,7 @@ function applyLanguage(lang) {
   // Mémorisation
   try { localStorage.setItem('tiziri-lang', lang); } catch (e) { /* stockage indisponible */ }
 
-  // Événement pour les autres scripts (lightbox, formulaires…)
+  // Signale le changement de langue aux scripts de la page
   document.dispatchEvent(new CustomEvent('tiziri:lang', { detail: { lang } }));
 }
 

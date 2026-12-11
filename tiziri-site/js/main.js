@@ -1,6 +1,6 @@
 /* ============================================================
    TIZIRI — main.js
-   Navigation, cookies RGPD, newsletter, micro-interactions,
+   Navigation, micro-interactions,
    easter egg, barre de progression, retour en haut.
    ============================================================ */
 (function () {
@@ -145,122 +145,7 @@
   });
 
   /* ----------------------------------------------------------
-     8. BANDEAU COOKIES (RGPD — stockage localStorage)
-     ---------------------------------------------------------- */
-  const cookieBanner = document.getElementById('cookieBanner');
-  const cookiePanel = document.getElementById('cookiePanel');
-  const CONSENT_KEY = 'tiziri_cookie_consent';
-
-  function showCookieBanner() {
-    if (!cookieBanner) return;
-    if (!localStorage.getItem(CONSENT_KEY)) {
-      cookieBanner.hidden = false;
-      // Petite temporisation pour permettre la transition CSS
-      requestAnimationFrame(() => cookieBanner.classList.add('is-visible'));
-    }
-  }
-
-  function saveConsent(value) {
-    localStorage.setItem(CONSENT_KEY, JSON.stringify({
-      ...value,
-      date: new Date().toISOString(),
-      version: 1
-    }));
-    if (cookieBanner) {
-      cookieBanner.classList.remove('is-visible');
-      setTimeout(() => { cookieBanner.hidden = true; }, 500);
-    }
-  }
-
-  if (cookieBanner) {
-    // Attendre 800ms pour laisser respirer le hero
-    setTimeout(showCookieBanner, 800);
-
-    cookieBanner.addEventListener('click', (e) => {
-      const action = e.target.getAttribute('data-cookie');
-      if (!action) return;
-      if (action === 'all')   saveConsent({ essential: true, analytics: true,  marketing: true  });
-      if (action === 'none')  saveConsent({ essential: true, analytics: false, marketing: false });
-      if (action === 'custom') {
-        if (cookiePanel) cookiePanel.hidden = !cookiePanel.hidden;
-      }
-      if (action === 'save') {
-        saveConsent({
-          essential: true,
-          analytics:  !!document.getElementById('ckAnalytics')?.checked,
-          marketing:  !!document.getElementById('ckMarketing')?.checked
-        });
-      }
-    });
-  }
-
-  // Réouverture depuis le footer
-  const openCookies = document.getElementById('openCookies');
-  if (openCookies) {
-    openCookies.addEventListener('click', (e) => {
-      e.preventDefault();
-      if (!cookieBanner) return;
-      cookieBanner.hidden = false;
-      requestAnimationFrame(() => cookieBanner.classList.add('is-visible'));
-    });
-  }
-
-  /* ----------------------------------------------------------
-     9. NEWSLETTER (double opt-in simulé côté client)
-     ---------------------------------------------------------- */
-  const newsletter = document.getElementById('newsletterForm');
-  if (newsletter) {
-    newsletter.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const email = document.getElementById('newsletterEmail');
-      const consent = document.getElementById('newsletterConsent');
-      const msg = newsletter.querySelector('.newsletter__msg');
-      const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim());
-
-      // Réinitialise les états
-      email.classList.remove('input-error', 'input-success');
-      msg.classList.remove('is-ok', 'is-err');
-
-      if (!emailOk) {
-        email.classList.add('input-error');
-        msg.textContent = 'Veuillez saisir une adresse e-mail valide.';
-        msg.classList.add('is-err');
-        email.focus();
-        return;
-      }
-      if (!consent.checked) {
-        msg.textContent = 'Vous devez accepter de recevoir des nouvelles.';
-        msg.classList.add('is-err');
-        consent.focus();
-        return;
-      }
-
-      // Ici : brancher votre endpoint d'inscription (double opt-in)
-      email.classList.add('input-success');
-      msg.textContent = '✓ Merci ! Un e-mail de confirmation vous a été envoyé.';
-      msg.classList.add('is-ok');
-      newsletter.reset();
-    });
-  }
-
-  /* ----------------------------------------------------------
-     10. SÉLECTEUR DE LANGUE (bonus — stocke le choix)
-     ---------------------------------------------------------- */
-  document.querySelectorAll('.nav__lang-btn').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('.nav__lang-btn').forEach((b) => {
-        b.classList.remove('is-active');
-        b.setAttribute('aria-pressed', 'false');
-      });
-      btn.classList.add('is-active');
-      btn.setAttribute('aria-pressed', 'true');
-      localStorage.setItem('tiziri_lang', btn.dataset.lang);
-      // Pour brancher une vraie traduction : déclencher i18n.load(btn.dataset.lang)
-    });
-  });
-
-  /* ----------------------------------------------------------
-     11. EASTER EGG : cliquer 5 fois sur le logo
+     8. EASTER EGG : cliquer 5 fois sur le logo
      ---------------------------------------------------------- */
   const logo = document.getElementById('logoTiziri');
   let logoClicks = 0, logoTimer = null;
@@ -287,8 +172,7 @@
       <div>
         <p class="easter-egg__title">ⴰⵣⵓⵍ ⴰⵍⵍⵉ ⵡⴰⵏ !</p>
         <p style="color:var(--c-texte-dim);max-width:45ch;margin-inline:auto">
-          Tu as trouvé le secret des stèles. « Ce qui est gravé dans la pierre
-          ne meurt jamais. » — Proverbe amazigh
+          Tu as trouvé le secret des stèles.
         </p>
         <button class="btn btn--primary" style="margin-top:1.5rem">Continuer l'aventure</button>
       </div>`;
@@ -301,7 +185,7 @@
   }
 
   /* ----------------------------------------------------------
-     12. FILTRES DE GALERIE (page gameplay)
+     9. FILTRES DE GALERIE (page gameplay)
      ---------------------------------------------------------- */
   const filterBtns = document.querySelectorAll('[data-filter]');
   if (filterBtns.length) {
@@ -325,7 +209,7 @@
   }
 
   /* ----------------------------------------------------------
-     13. ACCORDÉON FAQ
+     10. ACCORDÉON FAQ
      ---------------------------------------------------------- */
   document.querySelectorAll('.accordion__btn').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -349,7 +233,7 @@
   });
 
   /* ----------------------------------------------------------
-     14. TABS / ONGLETS
+     11. TABS / ONGLETS
      ---------------------------------------------------------- */
   const tabBtns = document.querySelectorAll('.tabs__btn');
   if (tabBtns.length) {
@@ -366,7 +250,7 @@
   }
 
   /* ----------------------------------------------------------
-     15. LIGHTBOX GALERIE (navigation clavier + clic)
+     12. LIGHTBOX GALERIE (navigation clavier + clic)
      ---------------------------------------------------------- */
   const lightbox = document.getElementById('lightbox');
   if (lightbox) {
@@ -416,7 +300,7 @@
   }
 
   /* ----------------------------------------------------------
-     16. MODAL VIDÉO (page gameplay)
+     13. MODAL VIDÉO (page gameplay)
      ---------------------------------------------------------- */
   const vmodal = document.getElementById('videoModal');
   if (vmodal) {
@@ -445,35 +329,7 @@
   }
 
   /* ----------------------------------------------------------
-     17. FORMULAIRE RGPD — exercer ses droits
-     ---------------------------------------------------------- */
-  const rgpdForm = document.getElementById('rgpdForm');
-  if (rgpdForm) {
-    rgpdForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const msg = rgpdForm.querySelector('.newsletter__msg');
-      const required = rgpdForm.querySelectorAll('[required]');
-      let valid = true;
-
-      required.forEach((field) => {
-        const ok = field.type === 'checkbox' ? field.checked : field.value.trim() !== '';
-        field.classList.toggle('input-error', !ok);
-        if (!ok) valid = false;
-      });
-
-      if (!valid) {
-        msg.textContent = 'Veuillez remplir tous les champs obligatoires.';
-        msg.className = 'newsletter__msg is-err';
-        return;
-      }
-      msg.textContent = '✓ Votre demande a été enregistrée. Réponse sous 30 jours maximum.';
-      msg.className = 'newsletter__msg is-ok';
-      rgpdForm.reset();
-    });
-  }
-
-  /* ----------------------------------------------------------
-     18. INITIALISATION
+     14. INITIALISATION
      ---------------------------------------------------------- */
   onScroll();
 })();
